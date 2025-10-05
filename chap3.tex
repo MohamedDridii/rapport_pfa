@@ -1,0 +1,245 @@
+\chapter{Sprint 0 – Admin Management Features}
+
+\section{Introduction}
+
+In this chapter, we will cover the identification and refinement of the Sprint 0 backlog, the system's design, and the creation of the global use case diagram.
+
+\section{Identification of Sprint 0 Backlog}
+
+Table 3.1 presents the Product Backlog for Sprint 0:
+
+\begin{table}[H]
+  \centering
+  \caption{Product Backlog For Sprint 0}
+  \label{tab:product_backlog}
+  \small
+  \begin{tabular}{|p{9cm}|c|c|c|}
+  \hline
+  \textbf{User Story} & \textbf{Priority} & \textbf{Est.} & \textbf{Sprint} \\
+  \hline
+  As an Administrator, I can manage users & 1 & Strong & Sprint 0 \\
+  \hline
+  As an Administrator, I can manage boats & 1 & Strong & Sprint 0 \\
+  \hline
+  As an Administrator, I can view test history & 1 & Strong & Sprint 0 \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\section{Refinement of Sprint 0}
+
+In this section, we focus on the following use cases:
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Manage Users:} Add, edit, or delete platform users.
+    \item \textbf{Manage Boats:} Add, edit, or delete boats to be tested.
+    \item \textbf{View Test History:} Consult the history of electrical tests performed on the boats.
+\end{itemize}
+
+\subsection{Refinement of « Manage Users » Use Case}
+
+Below, we illustrate the « Manage Users » use case diagram on the figure 3.1.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{Images/manage_users.png}
+  \caption{« Manage Users » Use case diagram}
+  \label{fig:manage_users}
+\end{figure}
+
+Table 3.2 presents the refinement of the « Manage Users » use case:
+
+\begin{table}[H]
+  \centering
+  \caption{Refinement of « Manage Users » Use Case}
+  \label{tab:manage_users}
+  \small
+  \begin{tabular}{|p{3.5cm}|p{10cm}|}
+  \hline
+  \textbf{Use case} & Manage Users \\
+  \hline
+  \textbf{Actor} & Administrator \\
+  \hline
+  \textbf{Precondition} & 
+  - The system is operational \newline
+  - The administrator is authenticated \newline
+  - The administrator has appropriate permissions \\
+  \hline
+  \textbf{Post-condition} & 
+  The administrator successfully manages user accounts (add, edit, or delete). \\
+  \hline
+  \textbf{Description of the Main Scenario} & 
+  - The administrator accesses the admin dashboard. \newline
+  - The administrator selects "Manage Users". \newline
+  - The system displays the list of users. \newline
+  - The administrator adds, edits, or deletes a user. \newline
+  - The system saves the changes and displays a confirmation. \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\subsection{Refinement of « Manage Boats » Use Case}
+
+Below, we illustrate the « Manage Boats » use case diagram on the figure 3.2.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{Images/manage_boats.png}
+  \caption{« Manage Boats » Use case diagram}
+  \label{fig:manage_boats}
+\end{figure}
+
+Table 3.3 presents the refinement of the « Manage Boats » use case:
+
+\begin{table}[H]
+  \centering
+  \caption{Refinement of « Manage Boats » Use Case}
+  \label{tab:manage_boats}
+  \small
+  \begin{tabular}{|p{3.5cm}|p{10cm}|}
+  \hline
+  \textbf{Use case} & Manage Boats \\
+  \hline
+  \textbf{Actor} & Administrator \\
+  \hline
+  \textbf{Precondition} & 
+  - The system is operational \newline
+  - The administrator is authenticated \newline
+  - The administrator has appropriate permissions \\
+  \hline
+  \textbf{Post-condition} & 
+  The administrator successfully manages boat records (add, edit, or delete). \\
+  \hline
+  \textbf{Description of the Main Scenario} & 
+  - The administrator accesses the admin dashboard. \newline
+  - The administrator selects "Manage Boats". \newline
+  - The system displays the list of boats. \newline
+  - The administrator adds a new boat, edits boat information, or deletes a boat. \newline
+  - The system saves the changes and displays a confirmation. \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\subsection{Refinement of « View Test History » Use Case}
+
+Below, we illustrate the « View Test History » use case diagram on the figure 3.3.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{Images/view_test_history.png}
+  \caption{« View Test History » Use case diagram}
+  \label{fig:view_test_history}
+\end{figure}
+
+Table 3.4 presents the refinement of the « View Test History » use case:
+
+\begin{table}[H]
+  \centering
+  \caption{Refinement of « View Test History » Use Case}
+  \label{tab:view_test_history}
+  \small
+  \begin{tabular}{|p{3.5cm}|p{10cm}|}
+  \hline
+  \textbf{Use case} & View Test History \\
+  \hline
+  \textbf{Actor} & Administrator \\
+  \hline
+  \textbf{Precondition} & 
+  - The system is operational \newline
+  - The administrator is authenticated \newline
+  - Test records exist in the database \\
+  \hline
+  \textbf{Post-condition} & 
+  The administrator successfully views the history of electrical tests performed on boats. \\
+  \hline
+  \textbf{Description of the Main Scenario} & 
+  - The administrator accesses the admin dashboard. \newline
+  - The administrator selects "View complete history". \newline
+  - The system displays the list of all tests with details. \newline
+  - The administrator can filter tests by date, boat, operator, or test ID. \newline
+  - The administrator selects a test to view full details and can download the PDF report. \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\section{Conception of Sprint 0}
+
+Conception is a significant activity aimed at comprehending the development of a system to make it more reliable and aligned with the client's needs. Therefore, we will specify our system before developing it.
+
+\subsection{Conception of « Manage Users » Use Case}
+
+The diagram below represents the Class Diagram related to the « Manage Users » use case on the figure 3.4:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert class diagram for Manage Users use case
+  % \includegraphics[width=0.8\textwidth]{Images/class_manage_users.png}
+  \caption{Class Diagram for the « Manage Users » Use Case}
+  \label{fig:class_manage_users}
+\end{figure}
+
+The diagram below represents the Sequence Diagram for the « Manage Users » Use Case on the figure 3.5:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert sequence diagram for Manage Users use case
+  % \includegraphics[width=0.9\textwidth]{Images/sequence_manage_users.png}
+  \caption{Sequence Diagram for the « Manage Users » Use Case}
+  \label{fig:sequence_manage_users}
+\end{figure}
+
+\subsection{Conception of « Manage Boats » Use Case}
+
+The diagram below represents the Class Diagram related to the « Manage Boats » use case on the figure 3.6:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert class diagram for Manage Boats use case
+  % \includegraphics[width=0.8\textwidth]{Images/class_manage_boats.png}
+  \caption{Class Diagram for the « Manage Boats » Use Case}
+  \label{fig:class_manage_boats}
+\end{figure}
+
+The diagram below represents the Sequence Diagram for the « Manage Boats » Use Case on the figure 3.7:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert sequence diagram for Manage Boats use case
+  % \includegraphics[width=0.9\textwidth]{Images/sequence_manage_boats.png}
+  \caption{Sequence Diagram for the « Manage Boats » Use Case}
+  \label{fig:sequence_manage_boats}
+\end{figure}
+
+\subsection{Conception of « View Test History » Use Case}
+
+The diagram below represents the Class Diagram related to the « View Test History » use case on the figure 3.8:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert class diagram for View Test History use case
+  % \includegraphics[width=0.8\textwidth]{Images/class_view_test_history.png}
+  \caption{Class Diagram for the « View Test History » Use Case}
+  \label{fig:class_view_test_history}
+\end{figure}
+
+The diagram below represents the Sequence Diagram for the « View Test History » Use Case on the figure 3.9:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert sequence diagram for View Test History use case
+  % \includegraphics[width=0.9\textwidth]{Images/sequence_view_test_history.png}
+  \caption{Sequence Diagram for the « View Test History » Use Case}
+  \label{fig:sequence_view_test_history}
+\end{figure}
+
+\subsection{Global Class Diagram}
+
+The figure 3.10 illustrates the global class diagram for Sprint 0:
+
+\begin{figure}[H]
+  \centering
+  % TODO: Insert global class diagram for Sprint 0
+  % \includegraphics[width=1\textwidth]{Images/global_class_diagram_sprint0.png}
+  \caption{Global Class Diagram for Sprint 0}
+  \label{fig:global_class_diagram}
+\end{figure}

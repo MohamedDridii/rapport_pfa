@@ -1,0 +1,532 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  7 OCT 2025 23:07
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/douaa/Bureau/Summer_Intern_Report__1_./report.tex
+(/home/douaa/Bureau/Summer_Intern_Report__1_./report.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(/usr/share/texlive/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2023/05/17 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count187
+\c@chapter=\count188
+\c@section=\count189
+\c@subsection=\count190
+\c@subsubsection=\count191
+\c@paragraph=\count192
+\c@subparagraph=\count193
+\c@figure=\count194
+\c@table=\count195
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen141
+\Gin@req@width=\dimen142
+) (/usr/share/texlive/texmf-dist/tex/latex/subfigure/subfigure.sty
+Package: subfigure 2002/03/15 v2.1.5 subfigure package
+\subfigtopskip=\skip50
+\subfigcapskip=\skip51
+\subfigcaptopadj=\dimen143
+\subfigbottomskip=\skip52
+\subfigcapmargin=\dimen144
+\subfiglabelskip=\skip53
+\c@subfigure=\count196
+\c@lofdepth=\count197
+\c@subtable=\count198
+\c@lotdepth=\count199
+
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/share/texlive/texmf-dist/tex/latex/subfigure/subfigure.cfg)
+\subfig@top=\skip54
+\subfig@bottom=\skip55
+) (/usr/share/texlive/texmf-dist/tex/latex/base/latexsym.sty
+Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
+) (./cappar.sty
+\capbox=\box51
+\capl=\count266
+) (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks18
+\symAMSa=\mathgroup5
+\symAMSb=\mathgroup6
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2024/01/07 v24.1 The Babel package
+\babel@savecnt=\count267
+\U@D=\dimen145
+\l@unhyphenated=\language89
+ (/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count268
+ (/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language24). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language24). Reported on input line 108.
+) (/usr/share/texlive/texmf-dist/tex/generic/babel-french/french.ldf
+Language: french 2023-12-19 v3.5r French support from the babel system
+Package babel Info: Hyphen rules for 'acadian' set to \l@french
+(babel)             (\language42). Reported on input line 91.
+Package babel Info: Hyphen rules for 'canadien' set to \l@french
+(babel)             (\language42). Reported on input line 92.
+\FB@stdchar=\count269
+Package babel Info: Making : an active character on input line 420.
+Package babel Info: Making ; an active character on input line 421.
+Package babel Info: Making ! an active character on input line 422.
+Package babel Info: Making ? an active character on input line 423.
+\FBguill@level=\count270
+\FBold@everypar=\toks19
+\FB@Mht=\dimen146
+\mc@charclass=\count271
+\mc@charfam=\count272
+\mc@charslot=\count273
+\std@mcc=\count274
+\dec@mcc=\count275
+\FB@parskip=\dimen147
+\listindentFB=\dimen148
+\descindentFB=\dimen149
+\labelindentFB=\dimen150
+\labelwidthFB=\dimen151
+\leftmarginFB=\dimen152
+\parindentFFN=\dimen153
+\FBfnindent=\dimen154
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex
+Package babel Info: Importing font and identification data for french
+(babel)             from babel-fr.ini. Reported on input line 11.
+) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 11.
+) (/usr/share/texlive/texmf-dist/tex/latex/carlisle/scalefnt.sty) (/usr/share/texlive/texmf-dist/tex/latex/lettrine/lettrine.sty
+File: lettrine.sty 2024-01-20 v2.60 (Daniel Flipo)
+ (/usr/share/texlive/texmf-dist/tex/latex/l3packages/xfp/xfp.sty (/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2024-01-22 L3 programming layer (loader) 
+ (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count276
+\l__pdf_internal_box=\box52
+))
+Package: xfp 2023-10-10 L3 Floating point unit
+)
+\c@DefaultLines=\count277
+\c@DefaultDepth=\count278
+\DefaultFindent=\dimen155
+\DefaultNindent=\dimen156
+\DefaultSlope=\dimen157
+\DiscardVskip=\dimen158
+\L@lettrine=\box53
+\L@lbox=\box54
+\L@tbox=\box55
+\c@L@lines=\count279
+\c@L@depth=\count280
+\L@Pindent=\dimen159
+\L@Findent=\dimen160
+\L@Nindent=\dimen161
+\L@lraise=\dimen162
+\L@first=\dimen163
+\L@next=\dimen164
+\L@slope=\dimen165
+\L@height=\dimen166
+\L@novskip=\dimen167
+\L@ruleht=\dimen168
+\L@target@ht=\dimen169
+\L@target@dp=\dimen170
+\L@target@tht=\dimen171
+\LettrineWidth=\dimen172
+\LettrineHeight=\dimen173
+\LettrineDepth=\dimen174
+
+Loading lettrine.cfg
+(/usr/share/texlive/texmf-dist/tex/latex/lettrine/lettrine.cfg)
+\Llist@everypar=\toks20
+) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+) (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count281
+\float@exts=\toks21
+\float@box=\box56
+\@float@everytoks=\toks22
+\@floatcapt=\box57
+) (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks23
+\inpenc@posthook=\toks24
+) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/palatino.sty
+Package: palatino 2020/03/25 PSNFSS-v9.3 (SPQR) 
+) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/dvipsnam.def
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+) (/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip56
+\enit@outerparindent=\dimen175
+\enit@toks=\toks25
+\enit@inbox=\box58
+\enit@count@id=\count282
+\enitdp@description=\count283
+) (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+) (/usr/share/texlive/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2023/10/27 v2.16 Sectioning titles
+\ttl@box=\box59
+\beforetitleunit=\skip57
+\aftertitleunit=\skip58
+\ttl@plus=\dimen176
+\ttl@minus=\dimen177
+\ttl@toksa=\toks26
+\titlewidth=\dimen178
+\titlewidthlast=\dimen179
+\titlewidthfirst=\dimen180
+) (./fancyhdr.sty
+\fancy@headwidth=\skip59
+\f@ncyO@elh=\skip60
+\f@ncyO@erh=\skip61
+\f@ncyO@olh=\skip62
+\f@ncyO@orh=\skip63
+\f@ncyO@elf=\skip64
+\f@ncyO@erf=\skip65
+\f@ncyO@olf=\skip66
+\f@ncyO@orf=\skip67
+) (/usr/share/texlive/texmf-dist/tex/latex/ncctools/nccrules.sty
+Package: nccrules 2005/05/13 v1.0 More rules (NCC)
+ (/usr/share/texlive/texmf-dist/tex/latex/ncctools/mboxfill.sty
+Package: mboxfill 2005/05/13 v1.0 Fill space with mbox (NCC)
+)
+LaTeX Info: Redefining \dashrule on input line 30.
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks27
+\verbatim@line=\toks28
+\verbatim@in@stream=\read3
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
+Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
+\multirow@colwidth=\skip68
+\multirow@cntb=\count284
+\multirow@dima=\skip69
+\bigstrutjot=\dimen181
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2023-11-01 v4.19 Multi-page Table package (DPC)
+\LTleft=\skip70
+\LTright=\skip71
+\LTpre=\skip72
+\LTpost=\skip73
+\LTchunksize=\count285
+\LTcapwidth=\dimen182
+\LT@head=\box60
+\LT@firsthead=\box61
+\LT@foot=\box62
+\LT@lastfoot=\box63
+\LT@gbox=\box64
+\LT@cols=\count286
+\LT@rows=\count287
+\c@LT@tables=\count288
+\c@LT@chunks=\count289
+\LT@p@ftn=\toks29
+) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/pifont.sty
+Package: pifont 2020/03/25 PSNFSS-v9.3 Pi font support (SPQR) 
+LaTeX Font Info:    Trying to load font information for U+pzd on input line 63.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/upzd.fd
+File: upzd.fd 2001/06/04 font definitions for U/pzd.
+)
+LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/upsy.fd
+File: upsy.fd 2001/06/04 font definitions for U/psy.
+))
+LaTeX Font Info:    Trying to load font information for T1+ppl on input line 66.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ppl.fd
+File: t1ppl.fd 2001/06/04 font definitions for T1/ppl.
+) (./report.aux
+
+LaTeX Warning: Label `tab:product_backlog' multiply defined.
+
+)
+\openout1 = `report.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 66.
+LaTeX Font Info:    ... okay on input line 66.
+ (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count290
+\scratchdimen=\dimen183
+\scratchbox=\box65
+\nofMPsegments=\count291
+\nofMParguments=\count292
+\everyMPshowfont=\toks30
+\MPscratchCnt=\count293
+\MPscratchDim=\dimen184
+\MPnumerator=\count294
+\makeMPintoPDFobject=\count295
+\everyMPtoPDFconversion=\toks31
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+LaTeX Info: Redefining \degres on input line 66.
+Package french.ldf Info: Setting StandardItemizeEnv=true for
+(french.ldf)             compatibility with enumitem package,
+(french.ldf)             reported on input line 66.
+Package french.ldf Info: Setting StandardEnumerateEnv=true for
+(french.ldf)             compatibility with enumitem package,
+(french.ldf)             reported on input line 66.
+LaTeX Info: Redefining \up on input line 66.
+ (./PageDeGarde.tex
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 8.
+ (/usr/share/texlive/texmf-dist/tex/latex/base/ulasy.fd
+File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
+)
+LaTeX Font Info:    Trying to load font information for U+msa on input line 8.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 8.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+<Images/logo_universite.png, id=1, 181.67876pt x 151.56625pt>
+File: Images/logo_universite.png Graphic file (type png)
+<use Images/logo_universite.png>
+Package pdftex.def Info: Images/logo_universite.png  used on input line 9.
+(pdftex.def)             Requested size: 99.58464pt x 83.07953pt.
+<Images/logo_ministere.png, id=2, 197.73875pt x 191.71625pt>
+File: Images/logo_ministere.png Graphic file (type png)
+<use Images/logo_ministere.png>
+Package pdftex.def Info: Images/logo_ministere.png  used on input line 19.
+(pdftex.def)             Requested size: 99.58464pt x 96.5512pt.
+
+Overfull \hbox (7.54729pt too wide) in paragraph at lines 8--21
+ [][] 
+ []
+
+<Images/logo_orbit.png, id=3, 211.79124pt x 148.555pt>
+File: Images/logo_orbit.png Graphic file (type png)
+<use Images/logo_orbit.png>
+Package pdftex.def Info: Images/logo_orbit.png  used on input line 45.
+(pdftex.def)             Requested size: 113.81102pt x 79.82861pt.
+[1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc} <./Images/logo_universite.png> <./Images/logo_ministere.png> <./Images/logo_orbit.png>]) (./acknowledgments.tex) [1
+
+] (./report.toc)
+\tf@toc=\write3
+\openout3 = `report.toc'.
+
+ [2
+
+] [3] (./report.lof)
+\tf@lof=\write4
+\openout4 = `report.lof'.
+
+ [4
+
+] (./report.lot)
+\tf@lot=\write5
+\openout5 = `report.lot'.
+
+ [5
+
+] (./introduction.tex
+LaTeX Font Info:    Trying to load font information for TS1+ppl on input line 30.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ppl.fd
+File: ts1ppl.fd 2001/06/04 font definitions for TS1/ppl.
+)) (./chap1.tex [1
+
+]
+Chapter 1.
+File: Images/logo_orbit.png Graphic file (type png)
+<use Images/logo_orbit.png>
+Package pdftex.def Info: Images/logo_orbit.png  used on input line 19.
+(pdftex.def)             Requested size: 136.5746pt x 95.80023pt.
+[2
+
+] [3]) (./chap2.tex [4]
+Chapter 2.
+[5
+
+]
+<Images/actors.png, id=46, 230.8625pt x 85.31876pt>
+File: Images/actors.png Graphic file (type png)
+<use Images/actors.png>
+Package pdftex.def Info: Images/actors.png  used on input line 49.
+(pdftex.def)             Requested size: 153.9831pt x 56.9055pt.
+ [6 <./Images/actors.png (PNG copy)>]
+<Images/current_transformer.png, id=50, 298.02061pt x 284.6097pt>
+File: Images/current_transformer.png Graphic file (type png)
+<use Images/current_transformer.png>
+Package pdftex.def Info: Images/current_transformer.png  used on input line 88.
+(pdftex.def)             Requested size: 119.17429pt x 113.81102pt.
+<Images/pzem004t.png, id=51, 863.225pt x 863.225pt>
+File: Images/pzem004t.png Graphic file (type png)
+<use Images/pzem004t.png>
+Package pdftex.def Info: Images/pzem004t.png  used on input line 97.
+(pdftex.def)             Requested size: 113.80379pt x 113.81102pt.
+<Images/esp32.png, id=52, 501.875pt x 376.40625pt>
+File: Images/esp32.png Graphic file (type png)
+<use Images/esp32.png>
+Package pdftex.def Info: Images/esp32.png  used on input line 106.
+(pdftex.def)             Requested size: 151.75064pt x 113.81102pt.
+ [7 <./Images/current_transformer.png (PNG copy)> <./Images/pzem004t.png>]
+<Images/arduino_ide.png, id=58, 501.875pt x 358.33875pt>
+File: Images/arduino_ide.png Graphic file (type png)
+<use Images/arduino_ide.png>
+Package pdftex.def Info: Images/arduino_ide.png  used on input line 114.
+(pdftex.def)             Requested size: 159.39331pt x 113.81102pt.
+<Images/vscode_logo.png, id=59, 321.2pt x 321.2pt>
+File: Images/vscode_logo.png Graphic file (type png)
+<use Images/vscode_logo.png>
+Package pdftex.def Info: Images/vscode_logo.png  used on input line 126.
+(pdftex.def)             Requested size: 71.12982pt x 71.13188pt.
+<Images/react_logo.png, id=60, 501.875pt x 501.875pt>
+File: Images/react_logo.png Graphic file (type png)
+<use Images/react_logo.png>
+Package pdftex.def Info: Images/react_logo.png  used on input line 133.
+(pdftex.def)             Requested size: 113.80533pt x 113.81102pt.
+ [8 <./Images/esp32.png> <./Images/arduino_ide.png> <./Images/vscode_logo.png>]
+<Images/nodejs_logo.png, id=67, 501.875pt x 308.15125pt>
+File: Images/nodejs_logo.png Graphic file (type png)
+<use Images/nodejs_logo.png>
+Package pdftex.def Info: Images/nodejs_logo.png  used on input line 140.
+(pdftex.def)             Requested size: 92.67694pt x 56.9055pt.
+<Images/mongodb_logo.png, id=68, 427.5975pt x 306.14375pt>
+File: Images/mongodb_logo.png Graphic file (type png)
+<use Images/mongodb_logo.png>
+Package pdftex.def Info: Images/mongodb_logo.png  used on input line 147.
+(pdftex.def)             Requested size: 158.95892pt x 113.81102pt.
+<Images/postman_logo.png, id=69, 501.875pt x 501.875pt>
+File: Images/postman_logo.png Graphic file (type png)
+<use Images/postman_logo.png>
+Package pdftex.def Info: Images/postman_logo.png  used on input line 154.
+(pdftex.def)             Requested size: 71.12737pt x 71.13188pt.
+ [9 <./Images/react_logo.png> <./Images/nodejs_logo.png> <./Images/mongodb_logo.png> <./Images/postman_logo.png>]
+<Images/github_logo.png, id=77, 501.875pt x 501.875pt>
+File: Images/github_logo.png Graphic file (type png)
+<use Images/github_logo.png>
+Package pdftex.def Info: Images/github_logo.png  used on input line 161.
+(pdftex.def)             Requested size: 56.89883pt x 56.9055pt.
+<Images/use_case_diagram.png, id=78, 348.30125pt x 288.07625pt>
+File: Images/use_case_diagram.png Graphic file (type png)
+<use Images/use_case_diagram.png>
+Package pdftex.def Info: Images/use_case_diagram.png  used on input line 179.
+(pdftex.def)             Requested size: 227.62204pt x 188.26273pt.
+ [10 <./Images/github_logo.png> <./Images/use_case_diagram.png (PNG copy)>]) (./chap3.tex [11]
+Chapter 3.
+<Images/manage_users.png, id=85, 301.125pt x 85.31876pt>
+File: Images/manage_users.png Graphic file (type png)
+<use Images/manage_users.png>
+Package pdftex.def Info: Images/manage_users.png  used on input line 45.
+(pdftex.def)             Requested size: 204.85844pt x 58.04591pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 71--71
+[]\T1/ppl/b/n/10 Description of the
+ []
+
+[12
+
+ <./Images/manage_users.png (PNG copy)>]
+<Images/manage_boats.png, id=89, 302.12875pt x 85.31876pt>
+File: Images/manage_boats.png Graphic file (type png)
+<use Images/manage_boats.png>
+Package pdftex.def Info: Images/manage_boats.png  used on input line 87.
+(pdftex.def)             Requested size: 204.85844pt x 57.85063pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]\T1/ppl/b/n/10 Description of the
+ []
+
+<Images/view_test_history.png, id=90, 316.18124pt x 85.31876pt>
+File: Images/view_test_history.png Graphic file (type png)
+<use Images/view_test_history.png>
+Package pdftex.def Info: Images/view_test_history.png  used on input line 129.
+(pdftex.def)             Requested size: 204.85844pt x 55.27946pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--155
+[]\T1/ppl/b/n/10 Description of the
+ []
+
+[13 <./Images/manage_boats.png (PNG copy)> <./Images/view_test_history.png (PNG copy)>] [14]) [15] (./report.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+ ***********
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 6574 strings out of 474222
+ 106442 string characters out of 5748733
+ 1937975 words of memory out of 5000000
+ 28668 multiletter control sequences out of 15000+600000
+ 586108 words of font info for 98 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 79i,12n,93p,666b,489s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
+Output written on report.pdf (21 pages, 1401069 bytes).
+PDF statistics:
+ 117 PDF objects out of 1000 (max. 8388607)
+ 59 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 91 words of extra memory for PDF output out of 10000 (max. 10000000)
+

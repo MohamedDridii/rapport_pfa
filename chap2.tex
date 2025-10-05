@@ -1,0 +1,219 @@
+\chapter{Requirements Analysis}
+
+\section{Introduction}
+In this chapter, we define the key requirements for the Zodiac Nautic electrical test monitoring project. 
+We focus on both functional and non-functional aspects, identify the system's actors, present a global use case diagram, and outline the product backlog detailing tasks and priorities. 
+Additionally, we provide an overview of the work environment, the development tools used, and describe the working methodology and planning guiding the project's execution.
+
+\section{Requirements Analysis}
+The requirements analysis phase is a critical step in defining the needs and expectations for the Zodiac Nautic electrical test monitoring system. 
+This phase ensures that the system meets operational, quality, and safety standards while providing a clear understanding of stakeholder expectations. 
+Functional requirements specify the system's capabilities, while non-functional requirements address performance, reliability, usability, security, and maintainability. 
+Identifying key stakeholders ensures that all perspectives and responsibilities are considered in the design and implementation process.
+
+\subsection{Functional Requirements}
+Functional requirements define the core actions and services the system must provide to achieve project objectives. These include:
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Real-time measurement of electrical currents:} The system must accurately measure currents in multiple circuits, including navigation lights, bilge pumps, and other critical electrical components, using current transformers.
+    \item \textbf{Centralized data storage:} All measurements must be stored in a centralized database and associated with a unique boat ID to ensure traceability and easy retrieval.
+    \item \textbf{Automatic validation of test results:} The system must automatically compare measured values against predefined thresholds to determine if the test passes or fails.
+    \item \textbf{Generation of printable reports:} For each boat, a standardized PDF report must be generated, summarizing all measurements, validations, and relevant comments.
+    \item \textbf{Operator interface:} A user-friendly interface must allow operators to visualize real-time data, validate or reject tests, and interact with the measurement system efficiently.
+    \item \textbf{Remote monitoring and trend analysis:} Authorized personnel should be able to access historical data and trends through a secure web interface for quality analysis and predictive maintenance.
+    \item \textbf{Alert notifications:} The system should provide automatic notifications or warnings when anomalies or critical values are detected during testing.
+\end{itemize}
+
+\subsection{Non-functional Requirements}
+Non-functional requirements ensure quality, reliability, and usability beyond basic functionality. Key aspects include:
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{User Experience:} The interface must be intuitive and easy to use for operators, minimizing training time and reducing errors.
+    \item \textbf{Performance:} Data acquisition, display, and reporting must occur in real-time with minimal latency to ensure accurate monitoring.
+    \item \textbf{Robustness:} The system must withstand marine environmental conditions such as humidity, vibrations, temperature variations, and electrical noise.
+    \item \textbf{Security:} The system must enforce access control, data integrity, and secure transmission to prevent unauthorized access or data loss.
+    \item \textbf{Scalability:} The system should support future expansion, including additional circuits, new boats, or extended monitoring features.
+    \item \textbf{Compatibility:} The solution should operate across web and local applications, providing flexibility for deployment and maintenance.
+    \item \textbf{Maintainability:} The system should be modular and easy to update, allowing for quick bug fixes and functional enhancements.
+    \item \textbf{Reliability:} Continuous operation without unexpected downtime, with automated backups and recovery procedures.
+\end{itemize}
+
+\subsection{Identification of Actors}
+Actors represent external entities interacting with the system. 
+For the electrical test monitoring system, key actors include the following:
+
+\vspace{0.7cm} 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=2 cm]{Images/actors.png}
+    \caption{Actors of the Electrical Test Monitoring System}
+\end{figure}
+
+\vspace{0.8cm} 
+
+Table~2.1 presents the roles of the actors.
+
+\begin{table}[H]
+    \centering
+    \caption{Actors and their Use Cases}
+    \label{tab:actors_usecases}
+    \vspace{0.3em}
+    \begin{tabular}{|l|p{10cm}|}
+    \hline
+    \textbf{Actor} & \textbf{Use Cases} \\
+    \hline
+    Administrator & 
+    - Manage users \newline
+    - Manage boats \newline
+    - View test history \\
+    \hline
+    Operator & 
+    - Perform test workflow\\
+    \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Work Environment}
+The development environment for this project combines hardware and software tools to ensure efficient implementation. Hardware tools enable measurement and data acquisition, while software tools support development, testing, and version control.
+
+\subsubsection{Hardware Environment}
+The hardware setup includes the following components:
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Current transformers:} High-precision sensors designed to measure electrical currents flowing through different circuits without physical contact. These non-invasive devices provide accurate real-time measurements essential for monitoring the electrical performance of navigation lights, bilge pumps, and other critical boat systems.
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[height=4cm]{Images/current_transformer.png}
+        \caption{Current Transformer}
+        \label{fig:current_transformer}
+    \end{figure}
+    
+    \item \textbf{PZEM-004T:} Advanced energy monitoring module capable of measuring voltage, current, power consumption, and energy usage. This module interfaces directly with the ESP32 microcontroller to provide comprehensive electrical parameter monitoring with high accuracy and reliability in marine environments.
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[height=4cm]{Images/pzem004t.png}
+        \caption{PZEM-004T Energy Monitoring Module}
+        \label{fig:pzem004t}
+    \end{figure}
+    
+    \item \textbf{ESP32 microcontroller:} Powerful dual-core processor with built-in Wi-Fi and Bluetooth capabilities. The ESP32 serves as the central data acquisition unit, handling sensor communications, performing preliminary data processing, and transmitting measurements to the central database. Its low power consumption and robust architecture make it ideal for continuous monitoring applications.
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[height=4cm]{Images/esp32.png}
+        \caption{ESP32 Microcontroller}
+        \label{fig:esp32}
+    \end{figure}
+    
+    \item \textbf{Arduino IDE:} Integrated development environment used to program and configure the ESP32 microcontroller. This platform provides comprehensive libraries for sensor integration, serial communication, and wireless connectivity, enabling efficient firmware development and real-time debugging capabilities.
+    
+    \begin{center}
+        \includegraphics[height=4cm]{Images/arduino_ide.png}\\
+        \textit{Arduino IDE}
+        \end{center}
+\end{itemize}
+
+\subsubsection{Software Environment}
+The software environment includes the following tools:
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Visual Studio Code:} Modern, lightweight, and highly extensible code editor that serves as the primary development environment for both front-end and back-end programming. With integrated terminal, debugging tools, and extensive plugin ecosystem, VS Code streamlines the development workflow and supports multiple programming languages seamlessly.
+    
+    \begin{center}
+    \includegraphics[height=2.5cm]{Images/vscode_logo.png}\\
+    \textit{Visual Studio Code}
+    \end{center}
+    
+    \item \textbf{Front-end: React.js:} Industry-leading JavaScript library for building dynamic and responsive user interfaces. React's component-based architecture enables the creation of reusable UI elements, efficient state management, and real-time data visualization, providing operators with an intuitive and interactive dashboard for monitoring electrical tests.
+    
+    \begin{center}
+    \includegraphics[height=4cm]{Images/react_logo.png}\\
+    \textit{React.js Library}
+    \end{center}
+    
+    \item \textbf{Back-end: Node.js \& Express.js:} Node.js provides a high-performance JavaScript runtime environment for server-side application development, while Express.js offers a minimal and flexible web application framework. Together, they enable the creation of robust RESTful APIs, efficient data processing, and seamless communication between the front-end interface and the database.
+    
+    \begin{center}
+    \includegraphics[height=2cm]{Images/nodejs_logo.png}\\
+    \textit{Node.js Runtime Environment}
+    \end{center}
+    
+    \item \textbf{Database: MongoDB:} Scalable NoSQL database system optimized for storing large volumes of measurement data with flexible schema design. MongoDB's document-oriented structure allows efficient storage of test results, boat information, and historical trends, while supporting complex queries and real-time analytics for quality management and predictive maintenance.
+    
+    \begin{center}
+    \includegraphics[height=4cm]{Images/mongodb_logo.png}\\
+    \textit{MongoDB Database}
+    \end{center}
+    
+    \item \textbf{API Testing: Postman:} Comprehensive API development and testing platform used to design, test, and document RESTful endpoints. Postman enables systematic verification of backend functionality, automated testing workflows, and collaborative API documentation, ensuring reliability and consistency across all system interfaces.
+    
+    \begin{center}
+    \includegraphics[height=2.5cm]{Images/postman_logo.png}\\
+    \textit{Postman API Testing Platform}
+    \end{center}
+    
+    \item \textbf{Version Control: GitHub:} Cloud-based version control platform built on Git, facilitating collaborative software development, code review, and project management. GitHub provides secure repository hosting, branching strategies, pull request workflows, and continuous integration capabilities, ensuring code quality and team coordination throughout the development lifecycle.
+    
+    \begin{center}
+    \includegraphics[height=2cm]{Images/github_logo.png}\\
+    \textit{GitHub Version Control Platform}
+    \end{center}
+\end{itemize}
+
+By implementing Scrum, we were able to remain agile, adaptable, and highly collaborative, resulting in a dynamic project environment that embraced continuous improvement and focused on delivering value to the end user.
+
+\subsection{Global Use Case Diagram}
+The use case diagram aims to determine what each user expects from the system. 
+It represents the interactions between the system's two main actors, the \textbf{Operator} 
+and the \textbf{Administrator}, and the future functions they will perform. 
+
+Figure~2.2 presents the Global Use Case Diagram.
+
+\vspace*{0.4cm}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Images/use_case_diagram.png}
+    \caption{Use Case Diagram - Zodiac Platform}
+    \label{fig:use_case_diagram}
+\end{figure}
+
+\subsection{Product Backlog}
+
+The \textbf{Product Backlog} is a structured and prioritized list of user stories derived from the project’s functional requirements. 
+It guides the development team by ensuring that the most valuable features are developed first while allowing flexibility for evolving needs.
+
+Each user story follows the format \textit{“As a [role], I can [action/feature]”}, emphasizing the user’s perspective and expected functionality. 
+Priorities are defined based on \textbf{business value}, \textbf{technical dependencies}, and \textbf{stakeholder feedback} — with \textbf{Priority 1} items forming the \textbf{MVP} and \textbf{Priority 2} items enhancing usability.
+
+The backlog also includes \textbf{effort estimations} (Strong, Medium, Weak) and \textbf{sprint planning} details, providing clear visibility over workload distribution and project progress. 
+
+Table~2.2 presents the Product Backlog.
+
+\begin{table}[H]
+    \centering
+    \caption{Product Backlog - Zodiac Platform}
+    \label{tab:product_backlog}
+    \small
+    \begin{tabular}{|p{9cm}|c|c|c|}
+    \hline
+    \textbf{User Story} & \textbf{Priority} & \textbf{Est.} & \textbf{Sprint} \\
+    \hline
+    As an Administrator, I can manage users & 1 & Strong & Sprint 0 \\
+    \hline
+    As an Administrator, I can manage boats & 1 & Strong & Sprint 0 \\
+    \hline
+    As an Administrator, I can view test history & 1 & Strong & Sprint 0 \\
+    \hline
+    As an Operator, I can perform test workflow & 1 & Strong & Sprint 1 \\
+    \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Conclusion}
+In this chapter, we outlined the functional and non-functional requirements, identified key actors, and presented the global use case diagram. We also introduced the product backlog and detailed the prioritized tasks for development. Additionally, we provided an overview of the work environment and the development tools used, followed by an explanation of the working methodology and planning approach adopted for this project. This comprehensive analysis has laid a solid foundation for understanding the system's functionality, user interactions, and technical setup.
+
+With this groundwork complete, we now proceed to the next chapter, which will focus on Sprint 0, covering backlog refinement, conception, and the implementation of the system's core components.
