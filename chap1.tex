@@ -1,76 +1,78 @@
-\chapter{Project Overview}
+\chapter{Aperçu du Projet}
 
 \section{Introduction}
-This chapter introduces the hosting organization where the project was carried out. 
-It then presents the project, its context, the study of the existing system, its limitations, and the proposed solution. 
-The aim is to provide a comprehensive understanding of the project's background and objectives, setting the foundation for the following chapters.
+Ce chapitre présente l'organisation d'accueil où le projet a été réalisé. 
+Il présente ensuite le projet, son contexte, l'étude du système existant, ses limitations, et la solution proposée. 
+L'objectif est de fournir une compréhension complète du contexte et des objectifs du projet, établissant les bases pour les chapitres suivants.
 
-\section{Presentation of the Hosting Organization}
-In this section, the hosting organization is presented along with an overview of its main activities and areas of expertise.
+\section{Présentation de l'Organisation d'Accueil}
+Dans cette section, l'organisation d'accueil est présentée avec un aperçu de ses principales activités et domaines d'expertise.
 
-\subsection{Hosting Organization}
-\textbf{Orbit Engineering Solutions} is a company specializing in the development of digital solutions for cloud-based IoT smart energy management and sustainability. 
-By combining real-time data monitoring with electrical analysis capabilities, the company provides IoT solutions adapted for both industrial and commercial applications. 
+\subsection{Organisation d'Accueil}
+\textbf{FullStack Web and Mobile Agency} est une agence spécialisée dans le développement web, mobile et design UI/UX. 
+L'agence combine expertise technique et créativité pour réaliser des projets de développement sur-mesure pour des clients de tous secteurs d'activité. 
 
-Founded in 2018 and located at the Business Incubator of Borj Cedria, Ben Arous, Tunisia, Orbit Engineering Solutions employs between 11 and 50 staff members. 
-Its main fields of expertise include IoT, energy management, digital transformation, electrical engineering, and Industry 4.0.
-
+Fondée en 2010, FullStack dispose d'une équipe créative et experte qui réalise des projets de toutes sortes et de toutes tailles. 
+L'agence se distingue par sa vision axée sur l'excellence technique et l'innovation, offrant un environnement propice à l'apprentissage et au développement professionnel des stagiaires.t 
 \begin{center}
-    \includegraphics[width=0.3\textwidth]{Images/logo_orbit.png} % Logo inséré sans légende numérotée
+    \includegraphics[width=0.3\textwidth]{Images/FullStack_logo.png} % Logo inséré sans légende numérotée
 \end{center}
 
-\subsection{Areas of Activity}
-Orbit Engineering Solutions operates in several domains, including:
+\subsection{Domaines d'Activité}
+FullStack Web and Mobile Agency opère dans plusieurs domaines, notamment :
 \begin{itemize}[label=\textbullet]
-    \item Development of IoT solutions for industrial and commercial energy management,
-    \item Real-time monitoring and electrical data analysis,
-    \item Digital tools for improving operational efficiency and sustainability.
+    \item Développement web : prise en charge complète des projets depuis le cahier des charges jusqu'à la mise en service,
+    \item Développement mobile : applications iOS et Android natives et hybrides,
+    \item Conception graphique : création de logos, identités visuelles, supports marketing,
+    \item Maintenance et support : équipe dédiée pour la maintenance des sites et applications,
+    \item Sécurité : protection des actifs numériques et défense robuste,
+    \item Référencement SEO : optimisation de la visibilité en ligne.
 \end{itemize}
 
-\section{Project Presentation}
-This section introduces the context of the project, the study of the existing system, its limitations, and the proposed solution.
+\section{Présentation du Projet}
+Cette section présente le contexte du projet, l'étude du système existant, ses limitations, et la solution proposée.
 
-\subsection{Project Context}
-The project was developed for \textbf{Zodiac Nautic Group}, a company operating in the maritime sector. 
-The client required a reliable system to monitor and record electrical tests on boats before their release from the factory. 
-Ensuring proper electrical functioning is essential for safety, reliability, and quality assurance.  
+\subsection{Contexte du Projet}
+Le projet a été développé dans le cadre de la création d'un \textbf{site e-commerce moderne et performant}. 
+L'objectif était de concevoir et développer une plateforme de vente en ligne complète, offrant une expérience utilisateur optimale et des fonctionnalités avancées de gestion commerciale.
 
-The existing process lacked a fully integrated digital solution, relying instead on manual recording, which led to potential errors and reduced traceability. 
-An IoT-based system was therefore considered necessary to automate measurements, monitoring, and reporting.
+Le projet nécessitait une approche full-stack, intégrant à la fois le développement front-end pour l'interface utilisateur et le développement back-end pour la gestion des données, des commandes et des paiements. 
+Une solution moderne et évolutive était donc nécessaire pour répondre aux besoins actuels du commerce électronique.
 
-\subsection{Study of the Existing System}
-The current electrical testing process is based on manual or semi-automated measurements. 
-Data is recorded in a decentralized way, often on paper or spreadsheets, which prevents centralized storage and limits the possibility of systematic analysis.  
-This approach results in time-consuming procedures, limited reliability, and difficulties in long-term monitoring.
+\subsection{Étude du Système Existant}
+L'analyse préliminaire a révélé l'absence d'une plateforme e-commerce adaptée aux besoins spécifiques du client. 
+Les solutions existantes sur le marché présentaient soit des limitations fonctionnelles, soit des coûts prohibitifs pour les fonctionnalités désirées.  
+Cette situation nécessitait le développement d'une solution sur-mesure, parfaitement adaptée aux exigences du projet.
 
-\subsection{Critique of the Existing System}
-The analysis of the existing process highlights several limitations:
+\subsection{Critique du Système Existant}
+L'analyse des solutions e-commerce disponibles a mis en évidence plusieurs limitations :
 \begin{itemize}[label=\textbullet]
-    \item Manual recording increases the risk of human error and inconsistencies,
-    \item Test results are not centralized, which complicates data retrieval and traceability,
-    \item Historical analysis and trend identification are difficult, reducing predictive capabilities,
-    \item Reporting lacks standardization and requires additional manual effort,
-    \item Remote access and monitoring are not possible, limiting efficiency in quality control.
+    \item Manque de personnalisation et de flexibilité dans les solutions préfabriquées,
+    \item Coûts élevés des licences pour les plateformes enterprise,
+    \item Limitations dans l'intégration avec des systèmes tiers spécifiques,
+    \item Interface utilisateur non optimisée pour l'expérience client souhaitée,
+    \item Fonctionnalités de gestion limitées pour les besoins administratifs.
 \end{itemize}
-These shortcomings justify the development of an integrated digital solution.
+Ces limitations justifient le développement d'une solution e-commerce sur-mesure.
 
-\subsection{Proposed Solution}
-The proposed solution is a \textbf{smart electrical test monitoring system} that combines reliable hardware with an intuitive software platform. 
-The system is designed to simplify and automate the measurement, storage, and analysis of electrical tests for boats. 
+\subsection{Solution Proposée}
+La solution proposée est un \textbf{site e-commerce complet et moderne} qui combine une interface utilisateur intuitive avec une plateforme de gestion robuste. 
+Le système est conçu pour simplifier et automatiser les processus de vente en ligne, de gestion des stocks et de traitement des commandes.
 
-Key features of the solution include:
+Les fonctionnalités clés de la solution incluent :
 \begin{itemize}[label=\textbullet]
-    \item Use of sensors and current transformers to measure electrical currents accurately across multiple circuits,
-    \item Real-time visualization of test data through a user-friendly interface,
-    \item Automated recording and centralized storage of measurements in a database, ensuring traceability and long-term archiving,
-    \item Generation of standardized reports that can be printed or stored digitally for each boat,
-    \item Simplified validation process for test results to quickly identify potential issues.
+    \item Interface front-end responsive et moderne pour une expérience utilisateur optimale,
+    \item Système de gestion des produits avec catégorisation avancée et recherche intelligente,
+    \item Panier d'achat intuitif avec gestion des sessions utilisateurs,
+    \item Système de paiement sécurisé intégrant plusieurs méthodes de paiement,
+    \item Panel d'administration complet pour la gestion des commandes, stocks et clients,
+    \item Système de notifications et de suivi des commandes en temps réel.
 \end{itemize}
 
-By integrating these features, the system enhances the accuracy, efficiency, and reliability of the electrical testing process while providing operators with a practical and easy-to-use tool.
+En intégrant ces fonctionnalités, le système améliore l'efficacité des ventes en ligne tout en fournissant aux administrateurs un outil pratique et facile à utiliser.
 
 \section{Conclusion}
-In this chapter, the hosting organization, Orbit Engineering Solutions, was introduced along with its main fields of activity. 
-The project developed for Zodiac Nautic Group was presented, with an emphasis on its context, the limitations of the existing system, and the smart IoT-based solution that was proposed.  
+Dans ce chapitre, l'organisation d accueil, FullStack Web and Mobile Agency, a été présentée avec ses principaux domaines d'activité. 
+Le projet de développement d'un site e-commerce a été présenté, en mettant l'accent sur son contexte, les limitations des solutions existantes, et la solution sur-mesure qui a été proposée.  
 
-The next chapter will focus on the \textbf{Requirements Analysis}, including functional and non-functional requirements, identification of key actors, and the methodology adopted for the project.
+Le chapitre suivant se concentrera sur l'\textbf{Analyse des Exigences}, incluant les exigences fonctionnelles et non-fonctionnelles, l'identification des acteurs clés, et la méthodologie adoptée pour le projet.

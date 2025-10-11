@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  7 OCT 2025 23:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  11 OCT 2025 17:16
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/douaa/Bureau/Summer_Intern_Report__1_./report.tex
-(/home/douaa/Bureau/Summer_Intern_Report__1_./report.tex
+**/home/mohamed/Bureau/pfa/report.tex
+(/home/mohamed/Bureau/pfa/report.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/report.cls
@@ -92,15 +92,15 @@ Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
 (babel)             (\language0). Reported on input line 102.
 Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
-(babel)             (\language24). Reported on input line 105.
+(babel)             (\language71). Reported on input line 105.
 Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
-(babel)             (\language24). Reported on input line 108.
+(babel)             (\language71). Reported on input line 108.
 ) (/usr/share/texlive/texmf-dist/tex/generic/babel-french/french.ldf
 Language: french 2023-12-19 v3.5r French support from the babel system
 Package babel Info: Hyphen rules for 'acadian' set to \l@french
-(babel)             (\language42). Reported on input line 91.
+(babel)             (\language84). Reported on input line 91.
 Package babel Info: Hyphen rules for 'canadien' set to \l@french
-(babel)             (\language42). Reported on input line 92.
+(babel)             (\language84). Reported on input line 92.
 \FB@stdchar=\count269
 Package babel Info: Making : an active character on input line 420.
 Package babel Info: Making ; an active character on input line 421.
@@ -332,41 +332,41 @@ Package french.ldf Info: Setting StandardEnumerateEnv=true for
 (french.ldf)             reported on input line 66.
 LaTeX Info: Redefining \up on input line 66.
  (./PageDeGarde.tex
-LaTeX Font Info:    Trying to load font information for U+lasy on input line 8.
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 10.
  (/usr/share/texlive/texmf-dist/tex/latex/base/ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 8.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 10.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 8.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 10.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 <Images/logo_universite.png, id=1, 181.67876pt x 151.56625pt>
 File: Images/logo_universite.png Graphic file (type png)
 <use Images/logo_universite.png>
-Package pdftex.def Info: Images/logo_universite.png  used on input line 9.
+Package pdftex.def Info: Images/logo_universite.png  used on input line 11.
 (pdftex.def)             Requested size: 99.58464pt x 83.07953pt.
 <Images/logo_ministere.png, id=2, 197.73875pt x 191.71625pt>
 File: Images/logo_ministere.png Graphic file (type png)
 <use Images/logo_ministere.png>
-Package pdftex.def Info: Images/logo_ministere.png  used on input line 19.
+Package pdftex.def Info: Images/logo_ministere.png  used on input line 21.
 (pdftex.def)             Requested size: 99.58464pt x 96.5512pt.
 
-Overfull \hbox (7.54729pt too wide) in paragraph at lines 8--21
+Overfull \hbox (7.54729pt too wide) in paragraph at lines 10--23
  [][] 
  []
 
-<Images/logo_orbit.png, id=3, 211.79124pt x 148.555pt>
-File: Images/logo_orbit.png Graphic file (type png)
-<use Images/logo_orbit.png>
-Package pdftex.def Info: Images/logo_orbit.png  used on input line 45.
-(pdftex.def)             Requested size: 113.81102pt x 79.82861pt.
+<Images/FullStack_logo.png, id=3, 402.50375pt x 93.34875pt>
+File: Images/FullStack_logo.png Graphic file (type png)
+<use Images/FullStack_logo.png>
+Package pdftex.def Info: Images/FullStack_logo.png  used on input line 53.
+(pdftex.def)             Requested size: 142.26378pt x 32.99303pt.
 [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc} <./Images/logo_universite.png> <./Images/logo_ministere.png> <./Images/logo_orbit.png>]) (./acknowledgments.tex) [1
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc} <./Images/logo_universite.png> <./Images/logo_ministere.png> <./Images/FullStack_logo.png>]) (./acknowledgments.tex) [1
 
 ] (./report.toc)
 \tf@toc=\write3
@@ -394,10 +394,10 @@ File: ts1ppl.fd 2001/06/04 font definitions for TS1/ppl.
 
 ]
 Chapter 1.
-File: Images/logo_orbit.png Graphic file (type png)
-<use Images/logo_orbit.png>
-Package pdftex.def Info: Images/logo_orbit.png  used on input line 19.
-(pdftex.def)             Requested size: 136.5746pt x 95.80023pt.
+File: Images/FullStack_logo.png Graphic file (type png)
+<use Images/FullStack_logo.png>
+Package pdftex.def Info: Images/FullStack_logo.png  used on input line 18.
+(pdftex.def)             Requested size: 136.5746pt x 31.67404pt.
 [2
 
 ] [3]) (./chap2.tex [4]
@@ -405,23 +405,23 @@ Chapter 2.
 [5
 
 ]
-<Images/actors.png, id=46, 230.8625pt x 85.31876pt>
+<Images/actors.png, id=47, 230.8625pt x 85.31876pt>
 File: Images/actors.png Graphic file (type png)
 <use Images/actors.png>
 Package pdftex.def Info: Images/actors.png  used on input line 49.
 (pdftex.def)             Requested size: 153.9831pt x 56.9055pt.
  [6 <./Images/actors.png (PNG copy)>]
-<Images/current_transformer.png, id=50, 298.02061pt x 284.6097pt>
+<Images/current_transformer.png, id=51, 298.02061pt x 284.6097pt>
 File: Images/current_transformer.png Graphic file (type png)
 <use Images/current_transformer.png>
 Package pdftex.def Info: Images/current_transformer.png  used on input line 88.
 (pdftex.def)             Requested size: 119.17429pt x 113.81102pt.
-<Images/pzem004t.png, id=51, 863.225pt x 863.225pt>
+<Images/pzem004t.png, id=52, 863.225pt x 863.225pt>
 File: Images/pzem004t.png Graphic file (type png)
 <use Images/pzem004t.png>
 Package pdftex.def Info: Images/pzem004t.png  used on input line 97.
 (pdftex.def)             Requested size: 113.80379pt x 113.81102pt.
-<Images/esp32.png, id=52, 501.875pt x 376.40625pt>
+<Images/esp32.png, id=53, 501.875pt x 376.40625pt>
 File: Images/esp32.png Graphic file (type png)
 <use Images/esp32.png>
 Package pdftex.def Info: Images/esp32.png  used on input line 106.
@@ -516,14 +516,14 @@ LaTeX Warning: There were multiply-defined labels.
  ) 
 Here is how much of TeX's memory you used:
  6574 strings out of 474222
- 106442 string characters out of 5748733
+ 106410 string characters out of 5748733
  1937975 words of memory out of 5000000
  28668 multiletter control sequences out of 15000+600000
  586108 words of font info for 98 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 79i,12n,93p,666b,489s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 79i,12n,93p,646b,489s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on report.pdf (21 pages, 1401069 bytes).
+Output written on report.pdf (21 pages, 1406304 bytes).
 PDF statistics:
  117 PDF objects out of 1000 (max. 8388607)
  59 compressed objects within 1 object stream
