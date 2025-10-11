@@ -33,85 +33,41 @@ FullStack Web and Mobile Agency opère dans plusieurs domaines, notamment :
 Cette section présente le contexte du projet, l'étude du système existant, ses limitations, et la solution proposée.
 
 \subsection{Contexte du Projet}
-Le projet a été développé dans le cadre de la création d'une \textbf{plateforme e-commerce multi-magasins moderne et performante}. 
-L'objectif était de concevoir et développer une solution de vente en ligne complète permettant aux propriétaires de boutiques de gérer plusieurs points de vente physiques à travers une interface web centralisée, tout en offrant aux clients une expérience d'achat fluide et intuitive.
+Le projet consiste en la conception et le développement d’une \textbf{plateforme e-commerce multi-magasins moderne et performante}, nommée \textbf{Orbex Store}.  
+L’objectif est de permettre aux propriétaires de gérer plusieurs points de vente physiques depuis une interface web centralisée, tout en offrant aux clients une expérience d’achat fluide, intuitive et sécurisée.
 
-Le projet nécessitait une architecture multi-tenant robuste, capable de gérer simultanément plusieurs magasins avec leurs stocks respectifs, leurs commandes et leurs facturations. La solution devait également intégrer un système de gestion des stocks par localisation, un processus de commande avec sélection de point de retrait, et une génération automatique de factures PDF. 
-Une plateforme moderne, sécurisée et évolutive était donc nécessaire pour répondre aux besoins spécifiques de ce modèle commercial.
+Cette plateforme repose sur une architecture multi-tenant robuste capable de gérer plusieurs magasins avec leurs produits, stocks, commandes et factures.  
+Le besoin principal était de proposer une solution évolutive, efficace et adaptée aux exigences du commerce électronique moderne.
 
-\subsection{Étude du Système Existant}
-L'analyse préliminaire du secteur du commerce électronique a révélé que les solutions existantes se divisent en deux catégories principales :
-
-\textbf{Solutions SaaS (Software as a Service)} telles que Shopify, WooCommerce ou PrestaShop, qui offrent des fonctionnalités e-commerce standards mais avec des limitations importantes :
+\subsection{Étude et Critique du Système Existant}
+L’étude des solutions e-commerce existantes (Shopify, WooCommerce, PrestaShop) a mis en évidence plusieurs limites :
 \begin{itemize}[label=\textbullet]
-    \item Gestion multi-magasins limitée ou inexistante,
-    \item Absence de synchronisation des stocks entre points de vente physiques,
-    \item Personnalisation restreinte de l'interface et des fonctionnalités,
-    \item Coûts récurrents élevés pour les modules additionnels.
+    \item Absence de véritable gestion multi-magasins avec synchronisation des stocks,
+    \item Personnalisation restreinte et dépendance à des modules payants,
+    \item Interfaces administratives souvent complexes,
+    \item Coûts mensuels élevés pour les fonctionnalités avancées.
 \end{itemize}
 
-\textbf{Développements sur-mesure} qui nécessitent des investissements importants et des délais de développement longs, sans garantie d'évolutivité et de maintenabilité à long terme.
-
-Cette situation nécessitait le développement d'une solution innovante, parfaitement adaptée aux exigences spécifiques d'un modèle commercial multi-magasins avec gestion centralisée des stocks.
-
-\subsection{Critique du Système Existant}
-L'analyse approfondie des solutions e-commerce disponibles a mis en évidence plusieurs limitations majeures :
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Gestion des stocks :} Absence de système de gestion des stocks par localisation géographique avec synchronisation en temps réel,
-    \item \textbf{Architecture multi-tenant :} Manque de support natif pour la gestion de plusieurs magasins indépendants sur une seule plateforme,
-    \item \textbf{Processus de commande :} Impossibilité de permettre aux clients de sélectionner un point de retrait spécifique lors de la commande,
-    \item \textbf{Gestion des rôles :} Systèmes de permissions rigides ne permettant pas de distinguer clairement les rôles Propriétaire et Client,
-    \item \textbf{Expérience utilisateur :} Interfaces administratives complexes et peu intuitives, nécessitant une formation approfondie,
-    \item \textbf{Facturation :} Génération de factures PDF souvent absente ou nécessitant des plugins payants supplémentaires,
-    \item \textbf{Coûts :} Frais mensuels élevés pour les fonctionnalités avancées et limitations sur le nombre de produits ou de transactions.
-\end{itemize}
-Ces limitations justifient le développement d'une solution e-commerce sur-mesure répondant précisément aux besoins identifiés.
+Les solutions sur mesure, quant à elles, nécessitent souvent un investissement important et manquent de flexibilité.  
+Ces constats ont motivé la conception d’une solution e-commerce personnalisée et centralisée, adaptée à un modèle multi-magasins.
 
 \subsection{Solution Proposée}
-La solution proposée est une \textbf{plateforme e-commerce multi-magasins complète} nommée \textbf{Orbex Store}, développée avec le framework Symfony 6.4. 
-Le système combine une interface utilisateur moderne avec une architecture backend robuste, permettant une gestion centralisée et efficace de plusieurs points de vente.
+\textbf{Orbex Store} répond à ces limites en proposant une solution complète basée sur le framework \textbf{Symfony 6.4}, combinant performance, sécurité et modularité.  
+Le système repose sur une architecture MVC claire, avec Doctrine ORM pour la gestion des données et une interface moderne inspirée des standards UX actuels.
 
-L'architecture repose sur le modèle MVC (Model-View-Controller) avec Doctrine ORM pour la gestion de la base de données, garantissant maintenabilité, extensibilité et performances optimales.
-
-Les fonctionnalités clés de la solution incluent :
-
-\textbf{Pour les Propriétaires de Magasins :}
+\textbf{Principales fonctionnalités :}
 \begin{itemize}[label=\textbullet]
-    \item Gestion complète des produits (création, modification, suppression) avec support des images locales et externes,
-    \item Système multi-magasins permettant la création et la gestion de plusieurs points de vente avec localisation géographique,
-    \item Gestion des stocks par magasin avec suivi en temps réel des quantités disponibles et alertes de stock faible,
-    \item Tableau de bord avec statistiques en temps réel (stock total, commandes du jour, profit journalier),
-    \item Consultation des commandes clients avec filtres et recherche avancée,
-    \item Génération automatique de factures PDF professionnelles pour chaque commande,
-    \item Interface d'administration moderne avec mode sombre et navigation intuitive.
+    \item Gestion multi-magasins,
+    \item Tableau de bord de suivi des ventes et des stocks en temps réel,
+    \item Catalogue de produits dynamique avec recherche et filtres,
+    \item Processus de commande simplifié avec choix du point de retrait,
+    \item Génération automatique de factures PDF,
+    \item Authentification sécurisée avec rôles distincts (Propriétaire, Client),
+    \item Interface responsive avec mode clair/sombre et design adaptatif.
 \end{itemize}
 
-\textbf{Pour les Clients :}
-\begin{itemize}[label=\textbullet]
-    \item Catalogue de produits responsive avec recherche et filtrage par catégorie,
-    \item Système de panier intelligent avec vérification de stock en temps réel et calcul automatique des totaux,
-    \item Processus de commande simplifié avec sélection du magasin de retrait,
-    \item Historique complet des commandes passées avec possibilité de téléchargement des factures,
-    \item Interface utilisateur moderne avec mode sombre, animations fluides et design adaptatif,
-    \item Page de profil pour la gestion des informations personnelles.
-\end{itemize}
-
-\textbf{Fonctionnalités Techniques :}
-\begin{itemize}[label=\textbullet]
-    \item Authentification sécurisée avec gestion des rôles (ROLE\_OWNER, ROLE\_CLIENT) et redirections automatiques,
-    \item Architecture MVC avec séparation claire des responsabilités,
-    \item Base de données relationnelle optimisée avec migrations Doctrine,
-    \item Validation robuste des données côté serveur avec règles métier strictes,
-    \item Protection CSRF, hachage des mots de passe et sécurisation des sessions,
-    \item Design responsive mobile-first compatible avec tous les appareils,
-    \item Mode sombre/clair avec persistance des préférences utilisateur.
-\end{itemize}
-
-En intégrant ces fonctionnalités dans une architecture cohérente et performante, le système améliore considérablement l'efficacité de la gestion commerciale multi-magasins tout en offrant une expérience utilisateur exceptionnelle aux clients. La plateforme constitue une solution complète, évolutive et facilement maintenable pour le commerce électronique moderne.
+Cette solution vise à offrir un outil de gestion centralisé et intuitif pour les commerçants tout en améliorant l’expérience utilisateur des clients.
 
 \section{Conclusion}
-Dans ce chapitre, le contexte du projet de plateforme e-commerce multi-magasins Orbex Store a été présenté avec ses objectifs et son positionnement. 
-Les limitations des solutions e-commerce existantes ont été analysées, mettant en évidence l'absence de systèmes adaptés à la gestion multi-magasins avec stocks localisés. 
-La solution proposée, basée sur Symfony 6.4, a été détaillée avec ses fonctionnalités principales pour les propriétaires et les clients.
-
-Le chapitre suivant se concentrera sur l'\textbf{Analyse des Exigences}, incluant les exigences fonctionnelles et non-fonctionnelles détaillées, l'identification des acteurs du système, les diagrammes de cas d'utilisation, ainsi que la présentation de l'environnement de développement et de la méthodologie Scrum adoptée pour le projet.
+Ce chapitre a présenté le contexte et la motivation du projet Orbex Store, en soulignant les limites des solutions existantes et les apports de la plateforme proposée.  
+Le prochain chapitre portera sur l’\textbf{Analyse des Exigences}, détaillant les besoins fonctionnels et non fonctionnels, les acteurs du système et les différents cas d’utilisation.

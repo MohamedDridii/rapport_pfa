@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  11 OCT 2025 18:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  11 OCT 2025 18:22
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -374,17 +374,17 @@ Package pdftex.def Info: Images/FullStack_logo.png  used on input line 53.
 
  [2
 
-] [3] (./report.lof)
+] (./report.lof)
 \tf@lof=\write4
 \openout4 = `report.lof'.
 
- [4
+ [3
 
 ] (./report.lot)
 \tf@lot=\write5
 \openout5 = `report.lot'.
 
- [5
+ [4
 
 ] (./introduction.tex
 Overfull \hbox (1.97406pt too wide) in paragraph at lines 9--10
@@ -404,88 +404,83 @@ Package pdftex.def Info: Images/FullStack_logo.png  used on input line 18.
 (pdftex.def)             Requested size: 136.5746pt x 31.67404pt.
 [3
 
-] [4]
-Overfull \hbox (0.78958pt too wide) in paragraph at lines 74--75
-[]\T1/ppl/m/n/10.95 L'architecture re-pose sur le mod-èle MVC (Model-View-Controller) avec Doc-trine ORM pour
+]
+Overfull \hbox (1.35925pt too wide) in paragraph at lines 39--41
+[]\T1/ppl/m/n/10.95 Cette plate-forme re-pose sur une ar-chi-tec-ture multi-tenant ro-buste ca-pa-ble de gérer plusieurs
  []
 
-[5])
-Overfull \hbox (10.77052pt too wide) in paragraph at lines 117--135
-\T1/ppl/m/n/10.95 tion-nelles et non-fonctionnelles dé-tail-lées, l'identification des ac-teurs du sys-tème, les di-a-grammes
- []
-
-(./chap2.tex [6]
+) (./chap2.tex [4]
 Chapter 2.
-[7
+[5
 
 ]
-<Images/actors.png, id=54, 230.8625pt x 85.31876pt>
+<Images/actors.png, id=44, 230.8625pt x 85.31876pt>
 File: Images/actors.png Graphic file (type png)
 <use Images/actors.png>
 Package pdftex.def Info: Images/actors.png  used on input line 49.
 (pdftex.def)             Requested size: 153.9831pt x 56.9055pt.
- [8 <./Images/actors.png (PNG copy)>]
-<Images/current_transformer.png, id=58, 298.02061pt x 284.6097pt>
+ [6 <./Images/actors.png (PNG copy)>]
+<Images/current_transformer.png, id=48, 298.02061pt x 284.6097pt>
 File: Images/current_transformer.png Graphic file (type png)
 <use Images/current_transformer.png>
 Package pdftex.def Info: Images/current_transformer.png  used on input line 88.
 (pdftex.def)             Requested size: 119.17429pt x 113.81102pt.
-<Images/pzem004t.png, id=59, 863.225pt x 863.225pt>
+<Images/pzem004t.png, id=49, 863.225pt x 863.225pt>
 File: Images/pzem004t.png Graphic file (type png)
 <use Images/pzem004t.png>
 Package pdftex.def Info: Images/pzem004t.png  used on input line 97.
 (pdftex.def)             Requested size: 113.80379pt x 113.81102pt.
-<Images/esp32.png, id=60, 501.875pt x 376.40625pt>
+<Images/esp32.png, id=50, 501.875pt x 376.40625pt>
 File: Images/esp32.png Graphic file (type png)
 <use Images/esp32.png>
 Package pdftex.def Info: Images/esp32.png  used on input line 106.
 (pdftex.def)             Requested size: 151.75064pt x 113.81102pt.
- [9 <./Images/current_transformer.png (PNG copy)> <./Images/pzem004t.png>]
-<Images/arduino_ide.png, id=64, 501.875pt x 358.33875pt>
+ [7 <./Images/current_transformer.png (PNG copy)> <./Images/pzem004t.png>]
+<Images/arduino_ide.png, id=54, 501.875pt x 358.33875pt>
 File: Images/arduino_ide.png Graphic file (type png)
 <use Images/arduino_ide.png>
 Package pdftex.def Info: Images/arduino_ide.png  used on input line 114.
 (pdftex.def)             Requested size: 159.39331pt x 113.81102pt.
-<Images/vscode_logo.png, id=65, 321.2pt x 321.2pt>
+<Images/vscode_logo.png, id=55, 321.2pt x 321.2pt>
 File: Images/vscode_logo.png Graphic file (type png)
 <use Images/vscode_logo.png>
 Package pdftex.def Info: Images/vscode_logo.png  used on input line 126.
 (pdftex.def)             Requested size: 71.12982pt x 71.13188pt.
-<Images/react_logo.png, id=66, 501.875pt x 501.875pt>
+<Images/react_logo.png, id=56, 501.875pt x 501.875pt>
 File: Images/react_logo.png Graphic file (type png)
 <use Images/react_logo.png>
 Package pdftex.def Info: Images/react_logo.png  used on input line 133.
 (pdftex.def)             Requested size: 113.80533pt x 113.81102pt.
- [10 <./Images/esp32.png> <./Images/arduino_ide.png> <./Images/vscode_logo.png>]
-<Images/nodejs_logo.png, id=73, 501.875pt x 308.15125pt>
+ [8 <./Images/esp32.png> <./Images/arduino_ide.png> <./Images/vscode_logo.png>]
+<Images/nodejs_logo.png, id=64, 501.875pt x 308.15125pt>
 File: Images/nodejs_logo.png Graphic file (type png)
 <use Images/nodejs_logo.png>
 Package pdftex.def Info: Images/nodejs_logo.png  used on input line 140.
 (pdftex.def)             Requested size: 92.67694pt x 56.9055pt.
-<Images/mongodb_logo.png, id=74, 427.5975pt x 306.14375pt>
+<Images/mongodb_logo.png, id=65, 427.5975pt x 306.14375pt>
 File: Images/mongodb_logo.png Graphic file (type png)
 <use Images/mongodb_logo.png>
 Package pdftex.def Info: Images/mongodb_logo.png  used on input line 147.
 (pdftex.def)             Requested size: 158.95892pt x 113.81102pt.
-<Images/postman_logo.png, id=75, 501.875pt x 501.875pt>
+<Images/postman_logo.png, id=66, 501.875pt x 501.875pt>
 File: Images/postman_logo.png Graphic file (type png)
 <use Images/postman_logo.png>
 Package pdftex.def Info: Images/postman_logo.png  used on input line 154.
 (pdftex.def)             Requested size: 71.12737pt x 71.13188pt.
- [11 <./Images/react_logo.png> <./Images/nodejs_logo.png> <./Images/mongodb_logo.png> <./Images/postman_logo.png>]
-<Images/github_logo.png, id=83, 501.875pt x 501.875pt>
+ [9 <./Images/react_logo.png> <./Images/nodejs_logo.png> <./Images/mongodb_logo.png> <./Images/postman_logo.png>]
+<Images/github_logo.png, id=74, 501.875pt x 501.875pt>
 File: Images/github_logo.png Graphic file (type png)
 <use Images/github_logo.png>
 Package pdftex.def Info: Images/github_logo.png  used on input line 161.
 (pdftex.def)             Requested size: 56.89883pt x 56.9055pt.
-<Images/use_case_diagram.png, id=84, 348.30125pt x 288.07625pt>
+<Images/use_case_diagram.png, id=75, 348.30125pt x 288.07625pt>
 File: Images/use_case_diagram.png Graphic file (type png)
 <use Images/use_case_diagram.png>
 Package pdftex.def Info: Images/use_case_diagram.png  used on input line 179.
 (pdftex.def)             Requested size: 227.62204pt x 188.26273pt.
- [12 <./Images/github_logo.png> <./Images/use_case_diagram.png (PNG copy)>]) (./chap3.tex [13]
+ [10 <./Images/github_logo.png> <./Images/use_case_diagram.png (PNG copy)>]) (./chap3.tex [11]
 Chapter 3.
-<Images/manage_users.png, id=92, 301.125pt x 85.31876pt>
+<Images/manage_users.png, id=82, 301.125pt x 85.31876pt>
 File: Images/manage_users.png Graphic file (type png)
 <use Images/manage_users.png>
 Package pdftex.def Info: Images/manage_users.png  used on input line 45.
@@ -495,10 +490,10 @@ Underfull \hbox (badness 10000) in paragraph at lines 71--71
 []\T1/ppl/b/n/10 Description of the
  []
 
-[14
+[12
 
  <./Images/manage_users.png (PNG copy)>]
-<Images/manage_boats.png, id=96, 302.12875pt x 85.31876pt>
+<Images/manage_boats.png, id=86, 302.12875pt x 85.31876pt>
 File: Images/manage_boats.png Graphic file (type png)
 <use Images/manage_boats.png>
 Package pdftex.def Info: Images/manage_boats.png  used on input line 87.
@@ -508,7 +503,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\T1/ppl/b/n/10 Description of the
  []
 
-<Images/view_test_history.png, id=97, 316.18124pt x 85.31876pt>
+<Images/view_test_history.png, id=87, 316.18124pt x 85.31876pt>
 File: Images/view_test_history.png Graphic file (type png)
 <use Images/view_test_history.png>
 Package pdftex.def Info: Images/view_test_history.png  used on input line 129.
@@ -518,7 +513,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 155--155
 []\T1/ppl/b/n/10 Description of the
  []
 
-[15 <./Images/manage_boats.png (PNG copy)> <./Images/view_test_history.png (PNG copy)>] [16]) [17] (./report.aux)
+[13 <./Images/manage_boats.png (PNG copy)> <./Images/view_test_history.png (PNG copy)>] [14]) [15] (./report.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -537,10 +532,10 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  79i,12n,93p,646b,489s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on report.pdf (23 pages, 1410877 bytes).
+Output written on report.pdf (20 pages, 1406328 bytes).
 PDF statistics:
- 123 PDF objects out of 1000 (max. 8388607)
- 63 compressed objects within 1 object stream
+ 114 PDF objects out of 1000 (max. 8388607)
+ 57 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  91 words of extra memory for PDF output out of 10000 (max. 10000000)
 
