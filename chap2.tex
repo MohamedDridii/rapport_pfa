@@ -1,42 +1,47 @@
-\chapter{Requirements Analysis}
+\chapter{Analyse des Exigences}
 
 \section{Introduction}
-In this chapter, we define the key requirements for the Zodiac Nautic electrical test monitoring project. 
-We focus on both functional and non-functional aspects, identify the system's actors, present a global use case diagram, and outline the product backlog detailing tasks and priorities. 
-Additionally, we provide an overview of the work environment, the development tools used, and describe the working methodology and planning guiding the project's execution.
+Dans ce chapitre, nous définissons les exigences clés pour la plateforme e-commerce multi-magasins Orbex Store. 
+Nous nous concentrons sur les aspects fonctionnels et non-fonctionnels, identifions les acteurs du système, présentons un diagramme de cas d'utilisation global, et décrivons le backlog produit détaillant les tâches et priorités. 
+De plus, nous fournissons un aperçu de l'environnement de travail, des outils de développement utilisés, et décrivons la méthodologie de travail et la planification guidant l'exécution du projet.
 
-\section{Requirements Analysis}
-The requirements analysis phase is a critical step in defining the needs and expectations for the Zodiac Nautic electrical test monitoring system. 
-This phase ensures that the system meets operational, quality, and safety standards while providing a clear understanding of stakeholder expectations. 
-Functional requirements specify the system's capabilities, while non-functional requirements address performance, reliability, usability, security, and maintainability. 
-Identifying key stakeholders ensures that all perspectives and responsibilities are considered in the design and implementation process.
+\section{Analyse des Exigences}
+La phase d'analyse des exigences est une étape critique pour définir les besoins et attentes de la plateforme e-commerce multi-magasins Orbex Store. 
+Cette phase garantit que le système répond aux standards opérationnels, de qualité et de sécurité tout en fournissant une compréhension claire des attentes des parties prenantes. 
+Les exigences fonctionnelles spécifient les capacités du système, tandis que les exigences non-fonctionnelles traitent de la performance, fiabilité, utilisabilité, sécurité et maintenabilité. 
+L'identification des parties prenantes clés assure que toutes les perspectives et responsabilités sont considérées dans le processus de conception et d'implémentation.
 
-\subsection{Functional Requirements}
-Functional requirements define the core actions and services the system must provide to achieve project objectives. These include:
-
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Real-time measurement of electrical currents:} The system must accurately measure currents in multiple circuits, including navigation lights, bilge pumps, and other critical electrical components, using current transformers.
-    \item \textbf{Centralized data storage:} All measurements must be stored in a centralized database and associated with a unique boat ID to ensure traceability and easy retrieval.
-    \item \textbf{Automatic validation of test results:} The system must automatically compare measured values against predefined thresholds to determine if the test passes or fails.
-    \item \textbf{Generation of printable reports:} For each boat, a standardized PDF report must be generated, summarizing all measurements, validations, and relevant comments.
-    \item \textbf{Operator interface:} A user-friendly interface must allow operators to visualize real-time data, validate or reject tests, and interact with the measurement system efficiently.
-    \item \textbf{Remote monitoring and trend analysis:} Authorized personnel should be able to access historical data and trends through a secure web interface for quality analysis and predictive maintenance.
-    \item \textbf{Alert notifications:} The system should provide automatic notifications or warnings when anomalies or critical values are detected during testing.
-\end{itemize}
-
-\subsection{Non-functional Requirements}
-Non-functional requirements ensure quality, reliability, and usability beyond basic functionality. Key aspects include:
+\subsection{Exigences Fonctionnelles}
+Les exigences fonctionnelles définissent les actions et services principaux que le système doit fournir pour atteindre les objectifs du projet. Celles-ci incluent :
 
 \begin{itemize}[label=\textbullet]
-    \item \textbf{User Experience:} The interface must be intuitive and easy to use for operators, minimizing training time and reducing errors.
-    \item \textbf{Performance:} Data acquisition, display, and reporting must occur in real-time with minimal latency to ensure accurate monitoring.
-    \item \textbf{Robustness:} The system must withstand marine environmental conditions such as humidity, vibrations, temperature variations, and electrical noise.
-    \item \textbf{Security:} The system must enforce access control, data integrity, and secure transmission to prevent unauthorized access or data loss.
-    \item \textbf{Scalability:} The system should support future expansion, including additional circuits, new boats, or extended monitoring features.
-    \item \textbf{Compatibility:} The solution should operate across web and local applications, providing flexibility for deployment and maintenance.
-    \item \textbf{Maintainability:} The system should be modular and easy to update, allowing for quick bug fixes and functional enhancements.
-    \item \textbf{Reliability:} Continuous operation without unexpected downtime, with automated backups and recovery procedures.
+    \item \textbf{Gestion des utilisateurs multi-rôles :} Le système permet une authentification sécurisée avec des rôles distincts (\texttt{ROLE\_OWNER}, \texttt{ROLE\_CLIENT}) et une redirection automatique vers l’interface correspondante.
+    \item \textbf{Gestion multi-magasins :} Les propriétaires peuvent créer, modifier et administrer plusieurs magasins avec leurs informations de localisation (nom, adresse, ville, pays).
+    \item \textbf{Gestion des produits :} Les opérations CRUD complètes sont disponibles pour les produits, incluant la gestion des images (upload local et URLs externes), la catégorisation et la validation des données.
+    \item \textbf{Gestion avancée des stocks :} L’inventaire est géré par magasin avec suivi en temps réel, contrôle des quantités et validation automatique lors des commandes.
+    \item \textbf{Panier d’achat dynamique :} Les clients peuvent ajouter des produits au panier avec vérification des stocks en temps réel, calcul automatique des totaux et sauvegarde persistante en session.
+    \item \textbf{Processus de commande complet :} Les utilisateurs sélectionnent un magasin de retrait, les stocks sont validés automatiquement, les numéros de commande générés et les inventaires mis à jour.
+    \item \textbf{Tableaux de bord interactifs :} Les propriétaires disposent de statistiques en temps réel (stocks disponibles, commandes du jour, profits journaliers) à travers une interface claire et visuelle.
+    \item \textbf{Génération automatique de factures PDF :} Chaque commande déclenche la création d’une facture PDF standardisée via \texttt{DomPDF}, incluant toutes les informations nécessaires (client, produits, montants TTC).
+    \item \textbf{Interface moderne et responsive :} L’interface s’adapte à tous les écrans et propose un mode sombre/clair, des transitions fluides et une expérience utilisateur optimisée.
 \end{itemize}
+
+
+
+
+
+\subsection{Exigences Non-Fonctionnelles}
+Les exigences non-fonctionnelles garantissent la qualité, la fiabilité et l'utilisabilité au-delà des fonctionnalités de base. Les aspects clés incluent :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Expérience Utilisateur :} L’interface est conçue pour être claire et intuitive, facilitant la navigation et réduisant le temps d’apprentissage pour les propriétaires comme pour les clients.
+    \item \textbf{Performance :} Le système assure un traitement rapide des commandes et une gestion des stocks en temps réel, garantissant une expérience fluide avec une latence minimale.
+    \item \textbf{Sécurité :} Des mécanismes de contrôle d’accès stricts, le chiffrement des données sensibles et une transmission sécurisée sont mis en œuvre afin de prévenir tout accès non autorisé.
+    \item \textbf{Évolutivité :} L’architecture est conçue pour supporter aisément l’ajout de nouveaux magasins, de moyens de paiement et de fonctionnalités futures sans altérer les performances du système.
+    \item \textbf{Compatibilité :} La plateforme est optimisée pour fonctionner de manière homogène sur les principaux navigateurs et appareils mobiles, assurant ainsi un accès universel.
+    \item \textbf{Maintenabilité :} Grâce à une architecture modulaire et bien structurée, les mises à jour et corrections peuvent être effectuées rapidement sans interruption du service.
+\end{itemize}
+
 
 \subsection{Identification of Actors}
 Actors represent external entities interacting with the system. 
@@ -46,36 +51,41 @@ For the electrical test monitoring system, key actors include the following:
 
 \begin{figure}[H]
     \centering
-    \includegraphics[height=2 cm]{Images/actors.png}
-    \caption{Actors of the Electrical Test Monitoring System}
+    \includegraphics[height=2 cm]{Images/acteur.png}
+    \caption{Acteurs du système de gestion e-commerce}
+
 \end{figure}
 
 \vspace{0.8cm} 
 
-Table~2.1 presents the roles of the actors.
+
 
 \begin{table}[H]
     \centering
-    \caption{Actors and their Use Cases}
+    \caption{Acteurs et leurs Cas d'Utilisation}
     \label{tab:actors_usecases}
     \vspace{0.3em}
     \begin{tabular}{|l|p{10cm}|}
     \hline
-    \textbf{Actor} & \textbf{Use Cases} \\
+    \textbf{Acteur} & \textbf{Cas d'Utilisation} \\
     \hline
-    Administrator & 
-    - Manage users \newline
-    - Manage boats \newline
-    - View test history \\
+    Admin  & 
+    - Gérer magasins et produits \newline
+    - Gérer stocks \newline
+    - Consulter commandes \\
     \hline
-    Operator & 
-    - Perform test workflow\\
+    Client & 
+    - Parcourir catalogue \newline
+    - Gérer panier \newline
+    - Passer commande \\
     \hline
     \end{tabular}
 \end{table}
 
-\subsection{Work Environment}
-The development environment for this project combines hardware and software tools to ensure efficient implementation. Hardware tools enable measurement and data acquisition, while software tools support development, testing, and version control.
+
+
+\subsection{Environnement de travail}
+L'environnement de développement de ce projet e-commerce repose entièrement sur des outils logiciels. Ceux-ci incluent l'IDE de développement, le système de gestion de base de données, ainsi que les systèmes de contrôle de version, afin de garantir une mise en œuvre efficace et organisée.
 
 \subsubsection{Hardware Environment}
 The hardware setup includes the following components:

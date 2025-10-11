@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  11 OCT 2025 18:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  12 OCT 2025 00:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -411,76 +411,84 @@ Overfull \hbox (1.35925pt too wide) in paragraph at lines 39--41
 
 ) (./chap2.tex [4]
 Chapter 2.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 18.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+)
+Overfull \hbox (10.78253pt too wide) in paragraph at lines 19--20
+[]\T1/ppl/b/n/10.95 Gestion multi-magasins : \T1/ppl/m/n/10.95 Les pro-prié-taires peu-vent créer, mod-i-fier et ad-min-istrer plusieurs
+ []
+
 [5
 
 ]
-<Images/actors.png, id=44, 230.8625pt x 85.31876pt>
-File: Images/actors.png Graphic file (type png)
-<use Images/actors.png>
-Package pdftex.def Info: Images/actors.png  used on input line 49.
-(pdftex.def)             Requested size: 153.9831pt x 56.9055pt.
- [6 <./Images/actors.png (PNG copy)>]
-<Images/current_transformer.png, id=48, 298.02061pt x 284.6097pt>
+<Images/acteur.png, id=45, 157.58875pt x 85.31876pt>
+File: Images/acteur.png Graphic file (type png)
+<use Images/acteur.png>
+Package pdftex.def Info: Images/acteur.png  used on input line 54.
+(pdftex.def)             Requested size: 105.11018pt x 56.9055pt.
+ [6 <./Images/acteur.png>]
+<Images/current_transformer.png, id=50, 298.02061pt x 284.6097pt>
 File: Images/current_transformer.png Graphic file (type png)
 <use Images/current_transformer.png>
-Package pdftex.def Info: Images/current_transformer.png  used on input line 88.
+Package pdftex.def Info: Images/current_transformer.png  used on input line 98.
 (pdftex.def)             Requested size: 119.17429pt x 113.81102pt.
-<Images/pzem004t.png, id=49, 863.225pt x 863.225pt>
+<Images/pzem004t.png, id=51, 863.225pt x 863.225pt>
 File: Images/pzem004t.png Graphic file (type png)
 <use Images/pzem004t.png>
-Package pdftex.def Info: Images/pzem004t.png  used on input line 97.
+Package pdftex.def Info: Images/pzem004t.png  used on input line 107.
 (pdftex.def)             Requested size: 113.80379pt x 113.81102pt.
-<Images/esp32.png, id=50, 501.875pt x 376.40625pt>
+ [7 <./Images/current_transformer.png (PNG copy)>]
+<Images/esp32.png, id=55, 501.875pt x 376.40625pt>
 File: Images/esp32.png Graphic file (type png)
 <use Images/esp32.png>
-Package pdftex.def Info: Images/esp32.png  used on input line 106.
+Package pdftex.def Info: Images/esp32.png  used on input line 116.
 (pdftex.def)             Requested size: 151.75064pt x 113.81102pt.
- [7 <./Images/current_transformer.png (PNG copy)> <./Images/pzem004t.png>]
-<Images/arduino_ide.png, id=54, 501.875pt x 358.33875pt>
+<Images/arduino_ide.png, id=56, 501.875pt x 358.33875pt>
 File: Images/arduino_ide.png Graphic file (type png)
 <use Images/arduino_ide.png>
-Package pdftex.def Info: Images/arduino_ide.png  used on input line 114.
+Package pdftex.def Info: Images/arduino_ide.png  used on input line 124.
 (pdftex.def)             Requested size: 159.39331pt x 113.81102pt.
-<Images/vscode_logo.png, id=55, 321.2pt x 321.2pt>
+ [8 <./Images/pzem004t.png> <./Images/esp32.png> <./Images/arduino_ide.png>]
+<Images/vscode_logo.png, id=63, 321.2pt x 321.2pt>
 File: Images/vscode_logo.png Graphic file (type png)
 <use Images/vscode_logo.png>
-Package pdftex.def Info: Images/vscode_logo.png  used on input line 126.
+Package pdftex.def Info: Images/vscode_logo.png  used on input line 136.
 (pdftex.def)             Requested size: 71.12982pt x 71.13188pt.
-<Images/react_logo.png, id=56, 501.875pt x 501.875pt>
+<Images/react_logo.png, id=64, 501.875pt x 501.875pt>
 File: Images/react_logo.png Graphic file (type png)
 <use Images/react_logo.png>
-Package pdftex.def Info: Images/react_logo.png  used on input line 133.
+Package pdftex.def Info: Images/react_logo.png  used on input line 143.
 (pdftex.def)             Requested size: 113.80533pt x 113.81102pt.
- [8 <./Images/esp32.png> <./Images/arduino_ide.png> <./Images/vscode_logo.png>]
-<Images/nodejs_logo.png, id=64, 501.875pt x 308.15125pt>
+<Images/nodejs_logo.png, id=65, 501.875pt x 308.15125pt>
 File: Images/nodejs_logo.png Graphic file (type png)
 <use Images/nodejs_logo.png>
-Package pdftex.def Info: Images/nodejs_logo.png  used on input line 140.
+Package pdftex.def Info: Images/nodejs_logo.png  used on input line 150.
 (pdftex.def)             Requested size: 92.67694pt x 56.9055pt.
-<Images/mongodb_logo.png, id=65, 427.5975pt x 306.14375pt>
+<Images/mongodb_logo.png, id=66, 427.5975pt x 306.14375pt>
 File: Images/mongodb_logo.png Graphic file (type png)
 <use Images/mongodb_logo.png>
-Package pdftex.def Info: Images/mongodb_logo.png  used on input line 147.
+Package pdftex.def Info: Images/mongodb_logo.png  used on input line 157.
 (pdftex.def)             Requested size: 158.95892pt x 113.81102pt.
-<Images/postman_logo.png, id=66, 501.875pt x 501.875pt>
+ [9 <./Images/vscode_logo.png> <./Images/react_logo.png> <./Images/nodejs_logo.png> <./Images/mongodb_logo.png>]
+<Images/postman_logo.png, id=74, 501.875pt x 501.875pt>
 File: Images/postman_logo.png Graphic file (type png)
 <use Images/postman_logo.png>
-Package pdftex.def Info: Images/postman_logo.png  used on input line 154.
+Package pdftex.def Info: Images/postman_logo.png  used on input line 164.
 (pdftex.def)             Requested size: 71.12737pt x 71.13188pt.
- [9 <./Images/react_logo.png> <./Images/nodejs_logo.png> <./Images/mongodb_logo.png> <./Images/postman_logo.png>]
-<Images/github_logo.png, id=74, 501.875pt x 501.875pt>
+<Images/github_logo.png, id=75, 501.875pt x 501.875pt>
 File: Images/github_logo.png Graphic file (type png)
 <use Images/github_logo.png>
-Package pdftex.def Info: Images/github_logo.png  used on input line 161.
+Package pdftex.def Info: Images/github_logo.png  used on input line 171.
 (pdftex.def)             Requested size: 56.89883pt x 56.9055pt.
-<Images/use_case_diagram.png, id=75, 348.30125pt x 288.07625pt>
+<Images/use_case_diagram.png, id=76, 348.30125pt x 288.07625pt>
 File: Images/use_case_diagram.png Graphic file (type png)
 <use Images/use_case_diagram.png>
-Package pdftex.def Info: Images/use_case_diagram.png  used on input line 179.
+Package pdftex.def Info: Images/use_case_diagram.png  used on input line 189.
 (pdftex.def)             Requested size: 227.62204pt x 188.26273pt.
- [10 <./Images/github_logo.png> <./Images/use_case_diagram.png (PNG copy)>]) (./chap3.tex [11]
+ [10 <./Images/postman_logo.png> <./Images/github_logo.png>]) (./chap3.tex [11 <./Images/use_case_diagram.png (PNG copy)>] [12]
 Chapter 3.
-<Images/manage_users.png, id=82, 301.125pt x 85.31876pt>
+<Images/manage_users.png, id=87, 301.125pt x 85.31876pt>
 File: Images/manage_users.png Graphic file (type png)
 <use Images/manage_users.png>
 Package pdftex.def Info: Images/manage_users.png  used on input line 45.
@@ -490,10 +498,10 @@ Underfull \hbox (badness 10000) in paragraph at lines 71--71
 []\T1/ppl/b/n/10 Description of the
  []
 
-[12
+[13
 
  <./Images/manage_users.png (PNG copy)>]
-<Images/manage_boats.png, id=86, 302.12875pt x 85.31876pt>
+<Images/manage_boats.png, id=91, 302.12875pt x 85.31876pt>
 File: Images/manage_boats.png Graphic file (type png)
 <use Images/manage_boats.png>
 Package pdftex.def Info: Images/manage_boats.png  used on input line 87.
@@ -503,7 +511,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\T1/ppl/b/n/10 Description of the
  []
 
-<Images/view_test_history.png, id=87, 316.18124pt x 85.31876pt>
+<Images/view_test_history.png, id=92, 316.18124pt x 85.31876pt>
 File: Images/view_test_history.png Graphic file (type png)
 <use Images/view_test_history.png>
 Package pdftex.def Info: Images/view_test_history.png  used on input line 129.
@@ -513,7 +521,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 155--155
 []\T1/ppl/b/n/10 Description of the
  []
 
-[13 <./Images/manage_boats.png (PNG copy)> <./Images/view_test_history.png (PNG copy)>] [14]) [15] (./report.aux)
+[14 <./Images/manage_boats.png (PNG copy)> <./Images/view_test_history.png (PNG copy)>] [15]) [16] (./report.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -524,18 +532,18 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 6574 strings out of 474222
- 106410 string characters out of 5748733
+ 6609 strings out of 474222
+ 106899 string characters out of 5748733
  1937975 words of memory out of 5000000
- 28668 multiletter control sequences out of 15000+600000
- 586108 words of font info for 98 fonts, out of 8000000 for 9000
+ 28698 multiletter control sequences out of 15000+600000
+ 586729 words of font info for 100 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 79i,12n,93p,646b,489s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on report.pdf (20 pages, 1406328 bytes).
+ 79i,11n,93p,646b,493s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
+Output written on report.pdf (21 pages, 1414196 bytes).
 PDF statistics:
- 114 PDF objects out of 1000 (max. 8388607)
- 57 compressed objects within 1 object stream
+ 123 PDF objects out of 1000 (max. 8388607)
+ 62 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  91 words of extra memory for PDF output out of 10000 (max. 10000000)
 
