@@ -1,18 +1,18 @@
-\chapter{Analyse des Exigences}
+\chapter{Analyse des Besoins}
 
 \section{Introduction}
-Dans ce chapitre, nous définissons les exigences clés pour la plateforme e-commerce multi-magasins Orbex Store. 
+Dans ce chapitre, nous définissons les besoins clés pour la plateforme e-commerce multi-magasins Orbex Store. 
 Nous nous concentrons sur les aspects fonctionnels et non-fonctionnels, identifions les acteurs du système, présentons un diagramme de cas d'utilisation global, et décrivons le backlog produit détaillant les tâches et priorités. 
 De plus, nous fournissons un aperçu de l'environnement de travail, des outils de développement utilisés, et décrivons la méthodologie de travail et la planification guidant l'exécution du projet.
 
-\section{Analyse des Exigences}
-La phase d'analyse des exigences est une étape critique pour définir les besoins et attentes de la plateforme e-commerce multi-magasins Orbex Store. 
+\section{Analyse des Besoins}
+La phase d'analyse des besoins est une étape critique pour définir les besoins et attentes de la plateforme e-commerce multi-magasins Orbex Store. 
 Cette phase garantit que le système répond aux standards opérationnels, de qualité et de sécurité tout en fournissant une compréhension claire des attentes des parties prenantes. 
-Les exigences fonctionnelles spécifient les capacités du système, tandis que les exigences non-fonctionnelles traitent de la performance, fiabilité, utilisabilité, sécurité et maintenabilité. 
+Les besoins fonctionnelles spécifient les capacités du système, tandis que les besoins non-fonctionnelles traitent de la performance, fiabilité, utilisabilité, sécurité et maintenabilité. 
 L'identification des parties prenantes clés assure que toutes les perspectives et responsabilités sont considérées dans le processus de conception et d'implémentation.
 
-\subsection{Exigences Fonctionnelles}
-Les exigences fonctionnelles définissent les actions et services principaux que le système doit fournir pour atteindre les objectifs du projet. Celles-ci incluent :
+\subsection{Besoins Fonctionnelles}
+Les besoins fonctionnelles définissent les actions et services principaux que le système doit fournir pour atteindre les objectifs du projet. Celles-ci incluent :
 
 \begin{itemize}[label=\textbullet]
     \item \textbf{Gestion des utilisateurs multi-rôles :} Le système permet une authentification sécurisée avec des rôles distincts (\texttt{ROLE\_OWNER}, \texttt{ROLE\_CLIENT}) et une redirection automatique vers l’interface correspondante.
@@ -30,8 +30,8 @@ Les exigences fonctionnelles définissent les actions et services principaux que
 
 
 
-\subsection{Exigences Non-Fonctionnelles}
-Les exigences non-fonctionnelles garantissent la qualité, la fiabilité et l'utilisabilité au-delà des fonctionnalités de base. Les aspects clés incluent :
+\subsection{Besoins Non-Fonctionnelles}
+Les besoins non-fonctionnelles garantissent la qualité, la fiabilité et l'utilisabilité au-delà des fonctionnalités de base. Les aspects clés incluent :
 
 \begin{itemize}[label=\textbullet]
     \item \textbf{Expérience Utilisateur :} L’interface est conçue pour être claire et intuitive, facilitant la navigation et réduisant le temps d’apprentissage pour les propriétaires comme pour les clients.
@@ -70,9 +70,9 @@ For the electrical test monitoring system, key actors include the following:
     \textbf{Acteur} & \textbf{Cas d'Utilisation} \\
     \hline
     Admin  & 
-    - Gérer magasins et produits \newline
+    - Gérer magasins \newline
     - Gérer stocks \newline
-    - Consulter commandes \\
+    - Gérer catégories et produits \\
     \hline
     Client & 
     - Parcourir catalogue \newline
@@ -87,143 +87,97 @@ For the electrical test monitoring system, key actors include the following:
 \subsection{Environnement de travail}
 L'environnement de développement de ce projet e-commerce repose entièrement sur des outils logiciels. Ceux-ci incluent l'IDE de développement, le système de gestion de base de données, ainsi que les systèmes de contrôle de version, afin de garantir une mise en œuvre efficace et organisée.
 
-\subsubsection{Hardware Environment}
-The hardware setup includes the following components:
+L'environnement logiciel comprend les outils suivants :
 
 \begin{itemize}[label=\textbullet]
-    \item \textbf{Current transformers:} High-precision sensors designed to measure electrical currents flowing through different circuits without physical contact. These non-invasive devices provide accurate real-time measurements essential for monitoring the electrical performance of navigation lights, bilge pumps, and other critical boat systems.
-    
-    \begin{figure}[H]
-        \centering
-        \includegraphics[height=4cm]{Images/current_transformer.png}
-        \caption{Current Transformer}
-        \label{fig:current_transformer}
-    \end{figure}
-    
-    \item \textbf{PZEM-004T:} Advanced energy monitoring module capable of measuring voltage, current, power consumption, and energy usage. This module interfaces directly with the ESP32 microcontroller to provide comprehensive electrical parameter monitoring with high accuracy and reliability in marine environments.
-    
-    \begin{figure}[H]
-        \centering
-        \includegraphics[height=4cm]{Images/pzem004t.png}
-        \caption{PZEM-004T Energy Monitoring Module}
-        \label{fig:pzem004t}
-    \end{figure}
-    
-    \item \textbf{ESP32 microcontroller:} Powerful dual-core processor with built-in Wi-Fi and Bluetooth capabilities. The ESP32 serves as the central data acquisition unit, handling sensor communications, performing preliminary data processing, and transmitting measurements to the central database. Its low power consumption and robust architecture make it ideal for continuous monitoring applications.
-    
-    \begin{figure}[H]
-        \centering
-        \includegraphics[height=4cm]{Images/esp32.png}
-        \caption{ESP32 Microcontroller}
-        \label{fig:esp32}
-    \end{figure}
-    
-    \item \textbf{Arduino IDE:} Integrated development environment used to program and configure the ESP32 microcontroller. This platform provides comprehensive libraries for sensor integration, serial communication, and wireless connectivity, enabling efficient firmware development and real-time debugging capabilities.
-    
-    \begin{center}
-        \includegraphics[height=4cm]{Images/arduino_ide.png}\\
-        \textit{Arduino IDE}
-        \end{center}
-\end{itemize}
-
-\subsubsection{Software Environment}
-The software environment includes the following tools:
-
-\begin{itemize}[label=\textbullet]
-    \item \textbf{Visual Studio Code:} Modern, lightweight, and highly extensible code editor that serves as the primary development environment for both front-end and back-end programming. With integrated terminal, debugging tools, and extensive plugin ecosystem, VS Code streamlines the development workflow and supports multiple programming languages seamlessly.
+    \item \textbf{Visual Studio Code :} Éditeur de code moderne, léger et hautement extensible qui sert d'environnement de développement principal pour la programmation front-end et back-end. Avec son terminal intégré, ses outils de débogage et son écosystème de plugins étendu, VS Code rationalise le flux de travail de développement et prend en charge plusieurs langages de programmation de manière transparente.
     
     \begin{center}
     \includegraphics[height=2.5cm]{Images/vscode_logo.png}\\
     \textit{Visual Studio Code}
     \end{center}
     
-    \item \textbf{Front-end: React.js:} Industry-leading JavaScript library for building dynamic and responsive user interfaces. React's component-based architecture enables the creation of reusable UI elements, efficient state management, and real-time data visualization, providing operators with an intuitive and interactive dashboard for monitoring electrical tests.
+   
+    
+    \item \textbf{Framework Back-end : Symfony :} Framework PHP robuste et mature qui structure le développement de l'application e-commerce. Symfony offre une architecture MVC claire, un système de composants réutilisables, et des outils avancés pour la gestion des routes, la sécurité, et l'injection de dépendances, garantissant un code maintenable et évolutif.
     
     \begin{center}
-    \includegraphics[height=4cm]{Images/react_logo.png}\\
-    \textit{React.js Library}
+    \includegraphics[height=2.5cm]{Images/symfony_logo.png}\\
+    \textit{Symfony Framework}
     \end{center}
     
-    \item \textbf{Back-end: Node.js \& Express.js:} Node.js provides a high-performance JavaScript runtime environment for server-side application development, while Express.js offers a minimal and flexible web application framework. Together, they enable the creation of robust RESTful APIs, efficient data processing, and seamless communication between the front-end interface and the database.
+    \item \textbf{Base de données : MySQL :} Système de gestion de base de données relationnelle performant et fiable utilisé pour stocker toutes les données de l'application. MySQL assure la persistance des informations des utilisateurs, produits, commandes et stocks avec des transactions ACID et une optimisation des requêtes pour des performances optimales.
     
     \begin{center}
-    \includegraphics[height=2cm]{Images/nodejs_logo.png}\\
-    \textit{Node.js Runtime Environment}
+    \includegraphics[height=2.5cm]{Images/logo_mysql.png}\\
+    \textit{MySQL Database}
     \end{center}
     
-    \item \textbf{Database: MongoDB:} Scalable NoSQL database system optimized for storing large volumes of measurement data with flexible schema design. MongoDB's document-oriented structure allows efficient storage of test results, boat information, and historical trends, while supporting complex queries and real-time analytics for quality management and predictive maintenance.
     
-    \begin{center}
-    \includegraphics[height=4cm]{Images/mongodb_logo.png}\\
-    \textit{MongoDB Database}
-    \end{center}
     
-    \item \textbf{API Testing: Postman:} Comprehensive API development and testing platform used to design, test, and document RESTful endpoints. Postman enables systematic verification of backend functionality, automated testing workflows, and collaborative API documentation, ensuring reliability and consistency across all system interfaces.
-    
-    \begin{center}
-    \includegraphics[height=2.5cm]{Images/postman_logo.png}\\
-    \textit{Postman API Testing Platform}
-    \end{center}
-    
-    \item \textbf{Version Control: GitHub:} Cloud-based version control platform built on Git, facilitating collaborative software development, code review, and project management. GitHub provides secure repository hosting, branching strategies, pull request workflows, and continuous integration capabilities, ensuring code quality and team coordination throughout the development lifecycle.
+    \item \textbf{Hébergement de code : GitHub :} Plateforme d'hébergement de dépôts Git facilitant la collaboration et la sauvegarde du code source. GitHub permet le stockage sécurisé du projet, la gestion des branches de développement, et inclut la fonctionnalité de gestion des images de produits avec des champs photo sans nécessité d'URLs externes, simplifiant l'upload et la gestion des médias.
     
     \begin{center}
     \includegraphics[height=2cm]{Images/github_logo.png}\\
-    \textit{GitHub Version Control Platform}
+    \textit{Plateforme GitHub}
     \end{center}
 \end{itemize}
 
-By implementing Scrum, we were able to remain agile, adaptable, and highly collaborative, resulting in a dynamic project environment that embraced continuous improvement and focused on delivering value to the end user.
+En implémentant la méthodologie Scrum, nous avons pu rester agiles, adaptatifs et hautement collaboratifs, créant un environnement de projet dynamique qui favorise l'amélioration continue et se concentre sur la livraison de valeur aux utilisateurs finaux.
 
-\subsection{Global Use Case Diagram}
-The use case diagram aims to determine what each user expects from the system. 
-It represents the interactions between the system's two main actors, the \textbf{Operator} 
-and the \textbf{Administrator}, and the future functions they will perform. 
+\subsection{Diagramme de Cas d'Utilisation Global}
+Le diagramme de cas d'utilisation vise à déterminer ce que chaque utilisateur attend du système. 
+Il représente les interactions entre les deux acteurs principaux du système, le \textbf{Client} 
+et le \textbf{Propriétaire de magasin}, ainsi que les fonctions qu'ils vont exécuter. 
 
-Figure~2.2 presents the Global Use Case Diagram.
+La Figure~2.2 présente le Diagramme de Cas d'Utilisation Global.
 
 \vspace*{0.4cm}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.5\textwidth]{Images/use_case_diagram.png}
-    \caption{Use Case Diagram - Zodiac Platform}
+    \includegraphics[width=0.5\textwidth]{Images/use case global.png}
+    \caption{Diagramme de Cas d'Utilisation - Plateforme E-commerce}
     \label{fig:use_case_diagram}
 \end{figure}
 
-\subsection{Product Backlog}
+\subsection{Backlog Produit}
 
-The \textbf{Product Backlog} is a structured and prioritized list of user stories derived from the project’s functional requirements. 
-It guides the development team by ensuring that the most valuable features are developed first while allowing flexibility for evolving needs.
+Le \textbf{Backlog Produit} est une liste structurée et priorisée d'histoires utilisateur dérivées des exigences fonctionnelles du projet. 
+Il guide l'équipe de développement en s'assurant que les fonctionnalités les plus précieuses sont développées en premier tout en permettant une flexibilité pour les besoins évolutifs.
 
-Each user story follows the format \textit{“As a [role], I can [action/feature]”}, emphasizing the user’s perspective and expected functionality. 
-Priorities are defined based on \textbf{business value}, \textbf{technical dependencies}, and \textbf{stakeholder feedback} — with \textbf{Priority 1} items forming the \textbf{MVP} and \textbf{Priority 2} items enhancing usability.
+Chaque histoire utilisateur suit le format \textit{"En tant que [rôle], je peux [action/fonctionnalité]"}, mettant l'accent sur la perspective de l'utilisateur et la fonctionnalité attendue. 
+Les priorités sont définies en fonction de la \textbf{valeur métier}, des \textbf{dépendances techniques}, et des \textbf{retours des parties prenantes} — les éléments de \textbf{Priorité 1} formant le \textbf{MVP} et les éléments de \textbf{Priorité 2} améliorant l'utilisabilité.
 
-The backlog also includes \textbf{effort estimations} (Strong, Medium, Weak) and \textbf{sprint planning} details, providing clear visibility over workload distribution and project progress. 
+Le backlog inclut également des \textbf{estimations d'effort} (Elevé, Moyen, Faible) et des détails de \textbf{planification de sprint}, fournissant une visibilité claire sur la répartition de la charge de travail et l'avancement du projet. 
 
-Table~2.2 presents the Product Backlog.
+Le Tableau~2.2 présente le Backlog Produit.
 
 \begin{table}[H]
     \centering
-    \caption{Product Backlog - Zodiac Platform}
+    \caption{Backlog Produit - Plateforme E-commerce Orbex Store}
     \label{tab:product_backlog}
     \small
     \begin{tabular}{|p{9cm}|c|c|c|}
     \hline
-    \textbf{User Story} & \textbf{Priority} & \textbf{Est.} & \textbf{Sprint} \\
+    \textbf{Histoire Utilisateur} & \textbf{Priorité} & \textbf{Est.} & \textbf{Sprint} \\
     \hline
-    As an Administrator, I can manage users & 1 & Strong & Sprint 0 \\
+    En tant que Propriétaire, je peux gérer mes magasins & 1 & Elevé & Sprint 0 \\
     \hline
-    As an Administrator, I can manage boats & 1 & Strong & Sprint 0 \\
+    En tant que Propriétaire, je peux gérer les catégories et produits & 1 & Elevé & Sprint 0 \\
     \hline
-    As an Administrator, I can view test history & 1 & Strong & Sprint 0 \\
+    En tant que Propriétaire, je peux gérer les stocks & 1 & Elevé & Sprint 0 \\
     \hline
-    As an Operator, I can perform test workflow & 1 & Strong & Sprint 1 \\
+    En tant que Client, je peux parcourir le catalogue & 1 & Elevé & Sprint 1 \\
+    \hline
+    En tant que Client, je peux gérer mon panier & 1 & Elevé & Sprint 1 \\
+    \hline
+    En tant que Client, je peux passer une commande & 1 & Elevé & Sprint 1 \\
     \hline
     \end{tabular}
 \end{table}
 
 \subsection{Conclusion}
-In this chapter, we outlined the functional and non-functional requirements, identified key actors, and presented the global use case diagram. We also introduced the product backlog and detailed the prioritized tasks for development. Additionally, we provided an overview of the work environment and the development tools used, followed by an explanation of the working methodology and planning approach adopted for this project. This comprehensive analysis has laid a solid foundation for understanding the system's functionality, user interactions, and technical setup.
+Dans ce chapitre, nous avons défini les besoins fonctionnels et non-fonctionnels, identifié les acteurs clés, et présenté le diagramme de cas d'utilisation global. Nous avons également introduit le backlog produit et détaillé les tâches priorisées pour le développement. De plus, nous avons fourni un aperçu de l'environnement de travail et des outils de développement utilisés, suivi d'une explication de la méthodologie de travail et de l'approche de planification adoptée pour ce projet. Cette analyse complète a établi une base solide pour comprendre la fonctionnalité du système, les interactions utilisateur, et la configuration technique.
 
 With this groundwork complete, we now proceed to the next chapter, which will focus on Sprint 0, covering backlog refinement, conception, and the implementation of the system's core components.

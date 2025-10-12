@@ -3,18 +3,15 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {2.1}{\ignorespaces Acteurs du système de gestion e-commerce}}{6}{}%
-\contentsline {figure}{\numberline {2.2}{\ignorespaces Current Transformer}}{7}{}%
-\contentsline {figure}{\numberline {2.3}{\ignorespaces PZEM-004T Energy Monitoring Module}}{8}{}%
-\contentsline {figure}{\numberline {2.4}{\ignorespaces ESP32 Microcontroller}}{8}{}%
-\contentsline {figure}{\numberline {2.5}{\ignorespaces Use Case Diagram - Zodiac Platform}}{11}{}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Diagramme de Cas d'Utilisation - Plateforme E-commerce}}{9}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {3.1}{\ignorespaces « Manage Users » Use case diagram}}{13}{}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces « Manage Boats » Use case diagram}}{14}{}%
-\contentsline {figure}{\numberline {3.3}{\ignorespaces « View Test History » Use case diagram}}{14}{}%
-\contentsline {figure}{\numberline {3.4}{\ignorespaces Class Diagram for the « Manage Users » Use Case}}{15}{}%
-\contentsline {figure}{\numberline {3.5}{\ignorespaces Sequence Diagram for the « Manage Users » Use Case}}{15}{}%
-\contentsline {figure}{\numberline {3.6}{\ignorespaces Class Diagram for the « Manage Boats » Use Case}}{15}{}%
-\contentsline {figure}{\numberline {3.7}{\ignorespaces Sequence Diagram for the « Manage Boats » Use Case}}{15}{}%
-\contentsline {figure}{\numberline {3.8}{\ignorespaces Class Diagram for the « View Test History » Use Case}}{16}{}%
-\contentsline {figure}{\numberline {3.9}{\ignorespaces Sequence Diagram for the « View Test History » Use Case}}{16}{}%
-\contentsline {figure}{\numberline {3.10}{\ignorespaces Global Class Diagram for Sprint 0}}{16}{}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces « Manage Users » Use case diagram}}{11}{}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces « Manage Boats » Use case diagram}}{12}{}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces « View Test History » Use case diagram}}{12}{}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Class Diagram for the « Manage Users » Use Case}}{13}{}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Sequence Diagram for the « Manage Users » Use Case}}{13}{}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Class Diagram for the « Manage Boats » Use Case}}{13}{}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Sequence Diagram for the « Manage Boats » Use Case}}{13}{}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Class Diagram for the « View Test History » Use Case}}{14}{}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Sequence Diagram for the « View Test History » Use Case}}{14}{}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Global Class Diagram for Sprint 0}}{14}{}%
