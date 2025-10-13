@@ -8,10 +8,9 @@
 \contentsline {figure}{\numberline {3.1}{\ignorespaces Diagramme de cas d'utilisation « Gérer les magasins »}}{11}{}%
 \contentsline {figure}{\numberline {3.2}{\ignorespaces Diagramme de cas d'utilisation « Gérer les produits »}}{12}{}%
 \contentsline {figure}{\numberline {3.3}{\ignorespaces Diagramme de cas d'utilisation « Gérer les catégories des produits »}}{13}{}%
-\contentsline {figure}{\numberline {3.4}{\ignorespaces Class Diagram for the « Manage Users » Use Case}}{13}{}%
-\contentsline {figure}{\numberline {3.5}{\ignorespaces Sequence Diagram for the « Manage Users » Use Case}}{13}{}%
-\contentsline {figure}{\numberline {3.6}{\ignorespaces Class Diagram for the « Manage Boats » Use Case}}{14}{}%
-\contentsline {figure}{\numberline {3.7}{\ignorespaces Sequence Diagram for the « Manage Boats » Use Case}}{14}{}%
-\contentsline {figure}{\numberline {3.8}{\ignorespaces Class Diagram for the « View Test History » Use Case}}{14}{}%
-\contentsline {figure}{\numberline {3.9}{\ignorespaces Sequence Diagram for the « View Test History » Use Case}}{14}{}%
-\contentsline {figure}{\numberline {3.10}{\ignorespaces Global Class Diagram for Sprint 0}}{14}{}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les magasins »}}{13}{}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les magasins »}}{14}{}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les produits »}}{14}{}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les produits »}}{15}{}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les catégories des produits »}}{15}{}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les catégories des produits »}}{16}{}%

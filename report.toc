@@ -30,8 +30,7 @@
 \contentsline {subsection}{\numberline {3.3.1}Raffinement du cas d'utilisation « Gérer les magasins »}{11}{}%
 \contentsline {subsection}{\numberline {3.3.2}Raffinement du cas d'utilisation « Gérer les produits »}{12}{}%
 \contentsline {subsection}{\numberline {3.3.3}Raffinement du cas d'utilisation « Gérer les catégories des produits »}{13}{}%
-\contentsline {section}{\numberline {3.4}Conception of Sprint 0}{13}{}%
-\contentsline {subsection}{\numberline {3.4.1}Conception of « Manage Users » Use Case}{13}{}%
-\contentsline {subsection}{\numberline {3.4.2}Conception of « Manage Boats » Use Case}{14}{}%
-\contentsline {subsection}{\numberline {3.4.3}Conception of « View Test History » Use Case}{14}{}%
-\contentsline {subsection}{\numberline {3.4.4}Global Class Diagram}{14}{}%
+\contentsline {section}{\numberline {3.4}Conception du Sprint 0}{13}{}%
+\contentsline {subsection}{\numberline {3.4.1}Conception du cas d'utilisation « Gérer les magasins »}{13}{}%
+\contentsline {subsection}{\numberline {3.4.2}Conception du cas d'utilisation « Gérer les produits »}{14}{}%
+\contentsline {subsection}{\numberline {3.4.3}Conception du cas d'utilisation « Gérer les catégories des produits »}{15}{}%

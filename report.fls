@@ -316,6 +316,36 @@ INPUT ./Images/gerer categorie .png
 INPUT ./Images/gerer categorie .png
 INPUT ./Images/gerer categorie .png
 INPUT ./Images/gerer categorie .png
+INPUT ./Images/class_gerer_magasin.png
+INPUT ./Images/class_gerer_magasin.png
+INPUT ./Images/class_gerer_magasin.png
+INPUT ./Images/class_gerer_magasin.png
+INPUT ./Images/class_gerer_magasin.png
+INPUT ./Images/gere_magasin_sequence.png
+INPUT ./Images/gere_magasin_sequence.png
+INPUT ./Images/gere_magasin_sequence.png
+INPUT ./Images/gere_magasin_sequence.png
+INPUT ./Images/gere_magasin_sequence.png
+INPUT ./Images/gerer_produit_class.png
+INPUT ./Images/gerer_produit_class.png
+INPUT ./Images/gerer_produit_class.png
+INPUT ./Images/gerer_produit_class.png
+INPUT ./Images/gerer_produit_class.png
+INPUT ./Images/gere_produit_sequence.png
+INPUT ./Images/gere_produit_sequence.png
+INPUT ./Images/gere_produit_sequence.png
+INPUT ./Images/gere_produit_sequence.png
+INPUT ./Images/gere_produit_sequence.png
+INPUT ./Images/gerer_categ_class.png
+INPUT ./Images/gerer_categ_class.png
+INPUT ./Images/gerer_categ_class.png
+INPUT ./Images/gerer_categ_class.png
+INPUT ./Images/gerer_categ_class.png
+INPUT ./Images/gere_cat_sequence.png
+INPUT ./Images/gere_cat_sequence.png
+INPUT ./Images/gere_cat_sequence.png
+INPUT ./Images/gere_cat_sequence.png
+INPUT ./Images/gere_cat_sequence.png
 INPUT report.aux
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb
