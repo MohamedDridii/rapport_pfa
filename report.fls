@@ -282,11 +282,11 @@ INPUT ./Images/github_logo.png
 INPUT ./Images/github_logo.png
 INPUT ./Images/github_logo.png
 INPUT ./Images/github_logo.png
-INPUT ./Images/use case global.png
-INPUT ./Images/use case global.png
-INPUT ./Images/use case global.png
-INPUT ./Images/use case global.png
-INPUT ./Images/use case global.png
+INPUT ./Images/usecase.png
+INPUT ./Images/usecase.png
+INPUT ./Images/usecase.png
+INPUT ./Images/usecase.png
+INPUT ./Images/usecase.png
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/latex-fonts/lasy10.tfm
@@ -301,21 +301,21 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm5.tfm
 INPUT ./chap3.tex
 INPUT ./chap3.tex
 INPUT chap3.tex
-INPUT ./Images/manage_users.png
-INPUT ./Images/manage_users.png
-INPUT ./Images/manage_users.png
-INPUT ./Images/manage_users.png
-INPUT ./Images/manage_users.png
-INPUT ./Images/manage_boats.png
-INPUT ./Images/manage_boats.png
-INPUT ./Images/manage_boats.png
-INPUT ./Images/manage_boats.png
-INPUT ./Images/manage_boats.png
-INPUT ./Images/view_test_history.png
-INPUT ./Images/view_test_history.png
-INPUT ./Images/view_test_history.png
-INPUT ./Images/view_test_history.png
-INPUT ./Images/view_test_history.png
+INPUT ./Images/gerer magasin .png
+INPUT ./Images/gerer magasin .png
+INPUT ./Images/gerer magasin .png
+INPUT ./Images/gerer magasin .png
+INPUT ./Images/gerer magasin .png
+INPUT ./Images/gerer produit.png
+INPUT ./Images/gerer produit.png
+INPUT ./Images/gerer produit.png
+INPUT ./Images/gerer produit.png
+INPUT ./Images/gerer produit.png
+INPUT ./Images/gerer categorie .png
+INPUT ./Images/gerer categorie .png
+INPUT ./Images/gerer categorie .png
+INPUT ./Images/gerer categorie .png
+INPUT ./Images/gerer categorie .png
 INPUT report.aux
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb

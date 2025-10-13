@@ -1,163 +1,163 @@
-\chapter{Sprint 0 – Admin Management Features}
+\chapter{Sprint 0 – Fonctionnalités de Gestion Admin}
 
 \section{Introduction}
 
-In this chapter, we will cover the identification and refinement of the Sprint 0 backlog, the system's design, and the creation of the global use case diagram.
+Dans ce chapitre, nous couvrirons l'identification et le raffinement du backlog Sprint 0, la conception du système, et la création du diagramme de cas d'utilisation global.
 
-\section{Identification of Sprint 0 Backlog}
+\section{Identification du Backlog Sprint 0}
 
-Table 3.1 presents the Product Backlog for Sprint 0:
+Le Tableau 3.1 présente le Backlog Produit pour le Sprint 0 :
 
 \begin{table}[H]
   \centering
-  \caption{Product Backlog For Sprint 0}
+  \caption{Backlog Produit pour le Sprint 0}
   \label{tab:product_backlog}
   \small
   \begin{tabular}{|p{9cm}|c|c|c|}
   \hline
-  \textbf{User Story} & \textbf{Priority} & \textbf{Est.} & \textbf{Sprint} \\
+  \textbf{Histoire Utilisateur} & \textbf{Priorité} & \textbf{Est.} & \textbf{Sprint} \\
   \hline
-  As an Administrator, I can manage users & 1 & Strong & Sprint 0 \\
+  En tant qu'Admin, je peux gérer mes magasins & 1 & Élevé & Sprint 0 \\
   \hline
-  As an Administrator, I can manage boats & 1 & Strong & Sprint 0 \\
+  En tant qu'Admin, je peux gérer les catégories des produits & 1 & Élevé & Sprint 0 \\
   \hline
-  As an Administrator, I can view test history & 1 & Strong & Sprint 0 \\
+  En tant qu'Admin, je peux gérer les produits & 1 & Élevé & Sprint 0 \\
   \hline
   \end{tabular}
 \end{table}
 
-\section{Refinement of Sprint 0}
+\section{Raffinement du Sprint 0}
 
-In this section, we focus on the following use cases:
+Dans cette section, nous nous concentrons sur les cas d'utilisation suivants :
 
 \begin{itemize}[label=\textbullet]
-    \item \textbf{Manage Users:} Add, edit, or delete platform users.
-    \item \textbf{Manage Boats:} Add, edit, or delete boats to be tested.
-    \item \textbf{View Test History:} Consult the history of electrical tests performed on the boats.
+    \item \textbf{Gérer les magasins :} Ajouter, modifier ou supprimer des magasins de la plateforme.
+    \item \textbf{Gérer les produits :} Ajouter, modifier ou supprimer des produits.
+    \item \textbf{Gérer les catégories des produits :} Ajouter, modifier ou supprimer des catégories.
 \end{itemize}
 
-\subsection{Refinement of « Manage Users » Use Case}
+\subsection{Raffinement du cas d'utilisation « Gérer les magasins »}
 
-Below, we illustrate the « Manage Users » use case diagram on the figure 3.1.
+Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer les magasins » sur la figure 3.1.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/manage_users.png}
-  \caption{« Manage Users » Use case diagram}
-  \label{fig:manage_users}
+  \includegraphics[width=0.55\textwidth]{Images/gerer magasin .png}
+  \caption{Diagramme de cas d'utilisation « Gérer les magasins »}
+  \label{fig:manage_stores}
 \end{figure}
 
-Table 3.2 presents the refinement of the « Manage Users » use case:
+Le Tableau 3.2 présente le raffinement du cas d'utilisation « Gérer les magasins » :
 
 \begin{table}[H]
   \centering
-  \caption{Refinement of « Manage Users » Use Case}
-  \label{tab:manage_users}
+  \caption{Raffinement du cas d'utilisation « Gérer les magasins »}
+  \label{tab:manage_stores}
   \small
   \begin{tabular}{|p{3.5cm}|p{10cm}|}
   \hline
-  \textbf{Use case} & Manage Users \\
+  \textbf{Cas d'utilisation} & Gérer les magasins \\
   \hline
-  \textbf{Actor} & Administrator \\
+  \textbf{Acteur} & Admin \\
   \hline
-  \textbf{Precondition} & 
-  - The system is operational \newline
-  - The administrator is authenticated \newline
-  - The administrator has appropriate permissions \\
+  \textbf{Précondition} & 
+  - Le système est opérationnel \newline
+  - L'admin est authentifié \newline
+  - L'admin a les permissions appropriées \\
   \hline
   \textbf{Post-condition} & 
-  The administrator successfully manages user accounts (add, edit, or delete). \\
+  L'admin gère avec succès ses magasins (ajouter, modifier ou supprimer). \\
   \hline
-  \textbf{Description of the Main Scenario} & 
-  - The administrator accesses the admin dashboard. \newline
-  - The administrator selects "Manage Users". \newline
-  - The system displays the list of users. \newline
-  - The administrator adds, edits, or deletes a user. \newline
-  - The system saves the changes and displays a confirmation. \\
+  \textbf{Description du scénario principal} & 
+  - L'admin accède au tableau de bord. \newline
+  - L'admin sélectionne "Gérer les magasins". \newline
+  - Le système affiche la liste des magasins. \newline
+  - L'admin ajoute, modifie ou supprime un magasin. \newline
+  - Le système sauvegarde les modifications et affiche une confirmation. \\
   \hline
   \end{tabular}
 \end{table}
 
-\subsection{Refinement of « Manage Boats » Use Case}
+\subsection{Raffinement du cas d'utilisation « Gérer les produits »}
 
-Below, we illustrate the « Manage Boats » use case diagram on the figure 3.2.
+Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer les produits » sur la figure 3.3.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/manage_boats.png}
-  \caption{« Manage Boats » Use case diagram}
-  \label{fig:manage_boats}
+  \includegraphics[width=0.45\textwidth]{Images/gerer produit.png}
+  \caption{Diagramme de cas d'utilisation « Gérer les produits »}
+  \label{fig:manage_products}
 \end{figure}
 
-Table 3.3 presents the refinement of the « Manage Boats » use case:
+Le Tableau 3.3 présente le raffinement du cas d'utilisation « Gérer les produits » :
 
 \begin{table}[H]
   \centering
-  \caption{Refinement of « Manage Boats » Use Case}
-  \label{tab:manage_boats}
+  \caption{Raffinement du cas d'utilisation « Gérer les produits »}
+  \label{tab:manage_products}
   \small
   \begin{tabular}{|p{3.5cm}|p{10cm}|}
   \hline
-  \textbf{Use case} & Manage Boats \\
+  \textbf{Cas d'utilisation} & Gérer les produits \\
   \hline
-  \textbf{Actor} & Administrator \\
+  \textbf{Acteur} & Admin \\
   \hline
-  \textbf{Precondition} & 
-  - The system is operational \newline
-  - The administrator is authenticated \newline
-  - The administrator has appropriate permissions \\
+  \textbf{Précondition} & 
+  - Le système est opérationnel \newline
+  - L'admin est authentifié \newline
+  - L'admin a les permissions appropriées \\
   \hline
   \textbf{Post-condition} & 
-  The administrator successfully manages boat records (add, edit, or delete). \\
+  L'admin gère avec succès les produits (ajouter, modifier ou supprimer). \\
   \hline
-  \textbf{Description of the Main Scenario} & 
-  - The administrator accesses the admin dashboard. \newline
-  - The administrator selects "Manage Boats". \newline
-  - The system displays the list of boats. \newline
-  - The administrator adds a new boat, edits boat information, or deletes a boat. \newline
-  - The system saves the changes and displays a confirmation. \\
+  \textbf{Description du scénario principal} & 
+  - L'admin accède au tableau de bord. \newline
+  - L'admin sélectionne "Gérer les produits". \newline
+  - Le système affiche la liste des produits. \newline
+  - L'admin ajoute un nouveau produit à un magasin et à une catégorie, modifie les informations d'un produit ou supprime un produit. \newline
+  - Le système sauvegarde les modifications et affiche une confirmation. \\
   \hline
   \end{tabular}
 \end{table}
 
-\subsection{Refinement of « View Test History » Use Case}
+\subsection{Raffinement du cas d'utilisation « Gérer les catégories des produits »}
 
-Below, we illustrate the « View Test History » use case diagram on the figure 3.3.
+Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer les catégories des produits » sur la figure 3.2.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/view_test_history.png}
-  \caption{« View Test History » Use case diagram}
-  \label{fig:view_test_history}
+  \includegraphics[width=0.45\textwidth]{Images/gerer categorie .png}
+  \caption{Diagramme de cas d'utilisation « Gérer les catégories des produits »}
+  \label{fig:manage_categories}
 \end{figure}
 
-Table 3.4 presents the refinement of the « View Test History » use case:
+Le Tableau 3.4 présente le raffinement du cas d'utilisation « Gérer les catégories des produits » :
 
 \begin{table}[H]
   \centering
-  \caption{Refinement of « View Test History » Use Case}
-  \label{tab:view_test_history}
+  \caption{Raffinement du cas d'utilisation « Gérer les catégories des produits »}
+  \label{tab:manage_categories}
   \small
   \begin{tabular}{|p{3.5cm}|p{10cm}|}
   \hline
-  \textbf{Use case} & View Test History \\
+  \textbf{Cas d'utilisation} & Gérer les catégories des produits \\
   \hline
-  \textbf{Actor} & Administrator \\
+  \textbf{Acteur} & Admin \\
   \hline
-  \textbf{Precondition} & 
-  - The system is operational \newline
-  - The administrator is authenticated \newline
-  - Test records exist in the database \\
+  \textbf{Précondition} & 
+  - Le système est opérationnel \newline
+  - L'admin est authentifié \newline
+  - L'admin a les permissions appropriées \\
   \hline
   \textbf{Post-condition} & 
-  The administrator successfully views the history of electrical tests performed on boats. \\
+  L'admin gère avec succès les catégories de produits (ajouter, modifier ou supprimer). \\
   \hline
-  \textbf{Description of the Main Scenario} & 
-  - The administrator accesses the admin dashboard. \newline
-  - The administrator selects "View complete history". \newline
-  - The system displays the list of all tests with details. \newline
-  - The administrator can filter tests by date, boat, operator, or test ID. \newline
-  - The administrator selects a test to view full details and can download the PDF report. \\
+  \textbf{Description du scénario principal} & 
+  - L'admin accède au tableau de bord. \newline
+  - L'admin sélectionne "Gérer les catégories". \newline
+  - Le système affiche la liste des catégories. \newline
+  - L'admin ajoute une nouvelle catégorie, modifie les informations d'une catégorie ou supprime une catégorie. \newline
+  - Le système sauvegarde les modifications et affiche une confirmation. \\
   \hline
   \end{tabular}
 \end{table}

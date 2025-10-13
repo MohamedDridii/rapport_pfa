@@ -23,15 +23,15 @@
 \contentsline {subsection}{\numberline {2.2.5}Diagramme de Cas d'Utilisation Global}{8}{}%
 \contentsline {subsection}{\numberline {2.2.6}Backlog Produit}{9}{}%
 \contentsline {subsection}{\numberline {2.2.7}Conclusion}{10}{}%
-\contentsline {chapter}{\numberline {3}Sprint 0 – Admin Management Features}{11}{}%
+\contentsline {chapter}{\numberline {3}Sprint 0 – Fonctionnalités de Gestion Admin}{11}{}%
 \contentsline {section}{\numberline {3.1}Introduction}{11}{}%
-\contentsline {section}{\numberline {3.2}Identification of Sprint 0 Backlog}{11}{}%
-\contentsline {section}{\numberline {3.3}Refinement of Sprint 0}{11}{}%
-\contentsline {subsection}{\numberline {3.3.1}Refinement of « Manage Users » Use Case}{11}{}%
-\contentsline {subsection}{\numberline {3.3.2}Refinement of « Manage Boats » Use Case}{12}{}%
-\contentsline {subsection}{\numberline {3.3.3}Refinement of « View Test History » Use Case}{12}{}%
+\contentsline {section}{\numberline {3.2}Identification du Backlog Sprint 0}{11}{}%
+\contentsline {section}{\numberline {3.3}Raffinement du Sprint 0}{11}{}%
+\contentsline {subsection}{\numberline {3.3.1}Raffinement du cas d'utilisation « Gérer les magasins »}{11}{}%
+\contentsline {subsection}{\numberline {3.3.2}Raffinement du cas d'utilisation « Gérer les produits »}{12}{}%
+\contentsline {subsection}{\numberline {3.3.3}Raffinement du cas d'utilisation « Gérer les catégories des produits »}{13}{}%
 \contentsline {section}{\numberline {3.4}Conception of Sprint 0}{13}{}%
 \contentsline {subsection}{\numberline {3.4.1}Conception of « Manage Users » Use Case}{13}{}%
-\contentsline {subsection}{\numberline {3.4.2}Conception of « Manage Boats » Use Case}{13}{}%
+\contentsline {subsection}{\numberline {3.4.2}Conception of « Manage Boats » Use Case}{14}{}%
 \contentsline {subsection}{\numberline {3.4.3}Conception of « View Test History » Use Case}{14}{}%
 \contentsline {subsection}{\numberline {3.4.4}Global Class Diagram}{14}{}%
