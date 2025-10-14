@@ -34,3 +34,16 @@
 \contentsline {subsection}{\numberline {3.4.1}Conception du cas d'utilisation « Gérer les magasins »}{13}{}%
 \contentsline {subsection}{\numberline {3.4.2}Conception du cas d'utilisation « Gérer les produits »}{14}{}%
 \contentsline {subsection}{\numberline {3.4.3}Conception du cas d'utilisation « Gérer les catégories des produits »}{15}{}%
+\contentsline {chapter}{\numberline {4}Sprint 1 – Fonctionnalités Client}{17}{}%
+\contentsline {section}{\numberline {4.1}Introduction}{17}{}%
+\contentsline {section}{\numberline {4.2}Identification du Backlog Sprint 1}{17}{}%
+\contentsline {section}{\numberline {4.3}Raffinement du Sprint 1}{17}{}%
+\contentsline {subsection}{\numberline {4.3.1}Raffinement du cas d'utilisation « Consulter les produits »}{17}{}%
+\contentsline {subsection}{\numberline {4.3.2}Raffinement du cas d'utilisation « Gérer le panier »}{18}{}%
+\contentsline {subsection}{\numberline {4.3.3}Raffinement du cas d'utilisation « Passer commande »}{19}{}%
+\contentsline {section}{\numberline {4.4}Conception du Sprint 1}{20}{}%
+\contentsline {subsection}{\numberline {4.4.1}Conception du cas d'utilisation « Consulter les produits »}{20}{}%
+\contentsline {subsection}{\numberline {4.4.2}Conception du cas d'utilisation « Gérer le panier »}{22}{}%
+\contentsline {subsection}{\numberline {4.4.3}Conception du cas d'utilisation « Passer commande »}{24}{}%
+\contentsline {subsection}{\numberline {4.4.4}Diagramme de classes global}{26}{}%
+\contentsline {section}{\numberline {4.5}Conclusion}{27}{}%

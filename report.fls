@@ -122,9 +122,6 @@ INPUT /usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ppl.fd
 INPUT /usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ppl.fd
 INPUT /usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ppl.fd
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/adobe/palatino/pplr8t.tfm
-INPUT ./report.aux
-INPUT ./report.aux
-INPUT report.aux
 OUTPUT report.aux
 INPUT /usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 INPUT /usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -212,17 +209,8 @@ INPUT /usr/share/texlive/texmf-dist/fonts/vf/adobe/palatino/pplri8t.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/adobe/palatino/pplri8r.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/adobe/palatino/pplb8t.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/adobe/palatino/pplb8r.tfm
-INPUT ./report.toc
-INPUT ./report.toc
-INPUT report.toc
 OUTPUT report.toc
-INPUT ./report.lof
-INPUT ./report.lof
-INPUT report.lof
 OUTPUT report.lof
-INPUT ./report.lot
-INPUT ./report.lot
-INPUT report.lot
 OUTPUT report.lot
 INPUT ./introduction.tex
 INPUT ./introduction.tex
@@ -316,11 +304,11 @@ INPUT ./Images/gerer categorie .png
 INPUT ./Images/gerer categorie .png
 INPUT ./Images/gerer categorie .png
 INPUT ./Images/gerer categorie .png
-INPUT ./Images/class_gerer_magasin.png
-INPUT ./Images/class_gerer_magasin.png
-INPUT ./Images/class_gerer_magasin.png
-INPUT ./Images/class_gerer_magasin.png
-INPUT ./Images/class_gerer_magasin.png
+INPUT ./Images/gere ma.png
+INPUT ./Images/gere ma.png
+INPUT ./Images/gere ma.png
+INPUT ./Images/gere ma.png
+INPUT ./Images/gere ma.png
 INPUT ./Images/gere_magasin_sequence.png
 INPUT ./Images/gere_magasin_sequence.png
 INPUT ./Images/gere_magasin_sequence.png
@@ -346,6 +334,9 @@ INPUT ./Images/gere_cat_sequence.png
 INPUT ./Images/gere_cat_sequence.png
 INPUT ./Images/gere_cat_sequence.png
 INPUT ./Images/gere_cat_sequence.png
+INPUT ./chap4.tex
+INPUT ./chap4.tex
+INPUT chap4.tex
 INPUT report.aux
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb

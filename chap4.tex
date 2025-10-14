@@ -1,0 +1,247 @@
+\chapter{Sprint 1 – Fonctionnalités Client}
+
+\section{Introduction}
+
+Dans ce chapitre, nous couvrirons l'identification et le raffinement du backlog Sprint 1, la conception du système, et la création des diagrammes de cas d'utilisation pour les fonctionnalités client.
+
+\section{Identification du Backlog Sprint 1}
+
+Le Tableau 4.1 présente le Backlog Produit pour le Sprint 1 :
+
+\begin{table}[H]
+  \centering
+  \caption{Backlog Produit pour le Sprint 1}
+  \label{tab:product_backlog_sprint1}
+  \small
+  \begin{tabular}{|p{9cm}|c|c|c|}
+  \hline
+  \textbf{Histoire Utilisateur} & \textbf{Priorité} & \textbf{Est.} & \textbf{Sprint} \\
+  \hline
+  En tant que Client, je peux consulter les produits disponibles & 1 & Élevé & Sprint 1 \\
+  \hline
+  En tant que Client, je peux gérer mon panier d'achat & 1 & Élevé & Sprint 1 \\
+  \hline
+  En tant que Client, je peux passer une commande & 1 & Élevé & Sprint 1 \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\section{Raffinement du Sprint 1}
+
+Dans cette section, nous nous concentrons sur les cas d'utilisation suivants :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Consulter les produits :} Parcourir, rechercher et filtrer les produits disponibles dans les magasins.
+    \item \textbf{Gérer le panier :} Modifier les quantités, supprimer des articles du panier.
+    \item \textbf{Passer commande :} Valider le panier et créer une commande avec sélection du magasin de retrait.
+\end{itemize}
+
+\subsection{Raffinement du cas d'utilisation « Consulter les produits »}
+
+Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Consulter les produits » sur la figure 4.1.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.55\textwidth]{Images/consulter_produits.png}
+  \caption{Diagramme de cas d'utilisation « Consulter les produits »}
+  \label{fig:browse_products}
+\end{figure}
+
+Le Tableau 4.2 présente le raffinement du cas d'utilisation « Consulter les produits » :
+
+\begin{table}[H]
+  \centering
+  \caption{Raffinement du cas d'utilisation « Consulter les produits »}
+  \label{tab:browse_products}
+  \small
+  \begin{tabular}{|p{3.5cm}|p{10cm}|}
+  \hline
+  \textbf{Cas d'utilisation} & Consulter les produits \\
+  \hline
+  \textbf{Acteur} & Client \\
+  \hline
+  \textbf{Précondition} & 
+  - Le système est opérationnel \newline
+  - Les produits sont disponibles dans la base de données \newline
+  - Les magasins ont des produits en stock \\
+  \hline
+  \textbf{Post-condition} & 
+  Le client peut consulter les produits avec leurs détails et éventuellement les ajouter au panier. \\
+  \hline
+  \textbf{Description du scénario principal} & 
+  - Le client accède à la plateforme. \newline
+  - Le client parcourt le catalogue ou recherche un produit. \newline
+  - Le système affiche les produits disponibles. \newline
+  - Le client peut filtrer les résultats par catégorie ou prix. \newline
+  - Le client consulte les détails d'un produit spécifique. \newline
+  - Le client peut ajouter le produit au panier avec la quantité souhaitée. \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\subsection{Raffinement du cas d'utilisation « Gérer le panier »}
+
+Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer le panier » sur la figure 4.2.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{Images/gerer_panier.png}
+  \caption{Diagramme de cas d'utilisation « Gérer le panier »}
+  \label{fig:manage_cart}
+\end{figure}
+
+Le Tableau 4.3 présente le raffinement du cas d'utilisation « Gérer le panier » :
+
+\begin{table}[H]
+  \centering
+  \caption{Raffinement du cas d'utilisation « Gérer le panier »}
+  \label{tab:manage_cart}
+  \small
+  \begin{tabular}{|p{3.5cm}|p{10cm}|}
+  \hline
+  \textbf{Cas d'utilisation} & Gérer le panier \\
+  \hline
+  \textbf{Acteur} & Client \\
+  \hline
+  \textbf{Précondition} & 
+  - Le système est opérationnel \newline
+  - Le client a des produits dans son panier \newline
+  - Le client est sur la page du panier \\
+  \hline
+  \textbf{Post-condition} & 
+  Le client gère avec succès son panier (modifier quantités, supprimer articles, vider panier). \\
+  \hline
+  \textbf{Description du scénario principal} & 
+  - Le client accède à son panier. \newline
+  - Le système affiche les articles du panier avec leurs détails. \newline
+  - Le client peut modifier les quantités des articles. \newline
+  - Le client peut supprimer des articles du panier. \newline
+  - Le client peut vider complètement son panier. \newline
+  - Le système met à jour le total et affiche les modifications. \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\subsection{Raffinement du cas d'utilisation « Passer commande »}
+
+Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Passer commande » sur la figure 4.3.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{Images/passer_commande.png}
+  \caption{Diagramme de cas d'utilisation « Passer commande »}
+  \label{fig:place_order}
+\end{figure}
+
+Le Tableau 4.4 présente le raffinement du cas d'utilisation « Passer commande » :
+
+\begin{table}[H]
+  \centering
+  \caption{Raffinement du cas d'utilisation « Passer commande »}
+  \label{tab:place_order}
+  \small
+  \begin{tabular}{|p{3.5cm}|p{10cm}|}
+  \hline
+  \textbf{Cas d'utilisation} & Passer commande \\
+  \hline
+  \textbf{Acteur} & Client \\
+  \hline
+  \textbf{Précondition} & 
+  - Le système est opérationnel \newline
+  - Le client est authentifié \newline
+  - Le panier contient au moins un produit \newline
+  - Les stocks sont suffisants \\
+  \hline
+  \textbf{Post-condition} & 
+  La commande est créée avec succès, les stocks sont mis à jour et une facture PDF est générée. \\
+  \hline
+  \textbf{Description du scénario principal} & 
+  - Le client accède à son panier. \newline
+  - Le client sélectionne un magasin de retrait. \newline
+  - Le système vérifie la disponibilité des stocks dans le magasin sélectionné. \newline
+  - Le client confirme la commande. \newline
+  - Le système enregistre la commande et réduit les stocks. \newline
+  - Le système génère une facture PDF. \newline
+  - Le système affiche une confirmation avec le numéro de commande. \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\section{Conception du Sprint 1}
+
+La conception est une activité importante visant à comprendre le développement d'un système pour le rendre plus fiable et aligné avec les besoins du client. Par conséquent, nous spécifierons notre système avant de le développer.
+
+\subsection{Conception du cas d'utilisation « Consulter les produits »}
+
+Le diagramme ci-dessous représente le diagramme de classes lié au cas d'utilisation « Consulter les produits » sur la figure 4.4 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Images/class_consulter_produits.png}
+  \caption{Diagramme de classes pour le cas d'utilisation « Consulter les produits »}
+  \label{fig:class_browse_products}
+\end{figure}
+
+Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'utilisation « Consulter les produits » sur la figure 4.5 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{Images/sequence_consulter_produits.png}
+  \caption{Diagramme de séquence pour le cas d'utilisation « Consulter les produits »}
+  \label{fig:sequence_browse_products}
+\end{figure}
+
+\subsection{Conception du cas d'utilisation « Gérer le panier »}
+
+Le diagramme ci-dessous représente le diagramme de classes lié au cas d'utilisation « Gérer le panier » sur la figure 4.6 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Images/class_gerer_panier.png}
+  \caption{Diagramme de classes pour le cas d'utilisation « Gérer le panier »}
+  \label{fig:class_manage_cart}
+\end{figure}
+
+Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'utilisation « Gérer le panier » sur la figure 4.7 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{Images/sequence_gerer_panier.png}
+  \caption{Diagramme de séquence pour le cas d'utilisation « Gérer le panier »}
+  \label{fig:sequence_manage_cart}
+\end{figure}
+
+\subsection{Conception du cas d'utilisation « Passer commande »}
+
+Le diagramme ci-dessous représente le diagramme de classes lié au cas d'utilisation « Passer commande » sur la figure 4.8 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Images/class_passer_commande.png}
+  \caption{Diagramme de classes pour le cas d'utilisation « Passer commande »}
+  \label{fig:class_place_order}
+\end{figure}
+
+Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'utilisation « Passer commande » sur la figure 4.9 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{Images/sequence_passer_commande.png}
+  \caption{Diagramme de séquence pour le cas d'utilisation « Passer commande »}
+  \label{fig:sequence_place_order}
+\end{figure}
+
+\subsection{Diagramme de classes global}
+
+La figure 4.10 illustre le diagramme de classes global pour le Sprint 1 :
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1\textwidth]{Images/global_class_diagram_sprint1.png}
+  \caption{Diagramme de classes global pour le Sprint 1}
+  \label{fig:global_class_diagram_sprint1}
+\end{figure}
+
+\section{Conclusion}
+
+Ce sprint a permis de mettre en place les fonctionnalités essentielles pour le client : la consultation des produits avec recherche et filtrage, la gestion complète du panier d'achat, et le processus de commande incluant la sélection du magasin de retrait et la génération automatique de factures. Ces fonctionnalités constituent le cœur du parcours client sur la plateforme e-commerce.
