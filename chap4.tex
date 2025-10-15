@@ -42,7 +42,8 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Consulter les p
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.55\textwidth]{Images/consulter_produits.png}
+
+  \includegraphics[width=0.55\textwidth]{Images/consulter_produit_cas_d'utilisation.png}
   \caption{Diagramme de cas d'utilisation « Consulter les produits »}
   \label{fig:browse_products}
 \end{figure}
@@ -85,7 +86,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer le panie
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/gerer_panier.png}
+  \includegraphics[width=0.45\textwidth]{Images/gere_panier_casd'utilisation.png}
   \caption{Diagramme de cas d'utilisation « Gérer le panier »}
   \label{fig:manage_cart}
 \end{figure}
@@ -128,7 +129,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Passer commande
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/passer_commande.png}
+  \includegraphics[width=0.45\textwidth]{Images/passer_commande_casd'utilisation.png}
   \caption{Diagramme de cas d'utilisation « Passer commande »}
   \label{fig:place_order}
 \end{figure}
@@ -177,7 +178,7 @@ Le diagramme ci-dessous représente le diagramme de classes lié au cas d'utilis
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.8\textwidth]{Images/class_consulter_produits.png}
+  \includegraphics[width=0.8\textwidth]{Images/product_class.png}
   \caption{Diagramme de classes pour le cas d'utilisation « Consulter les produits »}
   \label{fig:class_browse_products}
 \end{figure}
@@ -186,7 +187,7 @@ Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'util
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.9\textwidth]{Images/sequence_consulter_produits.png}
+  \includegraphics[width=1\textwidth]{Images/d.sequence_produit.png}
   \caption{Diagramme de séquence pour le cas d'utilisation « Consulter les produits »}
   \label{fig:sequence_browse_products}
 \end{figure}
@@ -197,7 +198,8 @@ Le diagramme ci-dessous représente le diagramme de classes lié au cas d'utilis
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.8\textwidth]{Images/class_gerer_panier.png}
+  
+  \includegraphics[width=0.8\textwidth]{Images/class_gere_panier.png}
   \caption{Diagramme de classes pour le cas d'utilisation « Gérer le panier »}
   \label{fig:class_manage_cart}
 \end{figure}
@@ -206,7 +208,7 @@ Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'util
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.9\textwidth]{Images/sequence_gerer_panier.png}
+  \includegraphics[width=1\textwidth]{Images/d.sequence_gerepanier.png}
   \caption{Diagramme de séquence pour le cas d'utilisation « Gérer le panier »}
   \label{fig:sequence_manage_cart}
 \end{figure}
@@ -217,7 +219,8 @@ Le diagramme ci-dessous représente le diagramme de classes lié au cas d'utilis
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.8\textwidth]{Images/class_passer_commande.png}
+  
+  \includegraphics[width=0.8\textwidth]{Images/d.classe_passer_commande.png}
   \caption{Diagramme de classes pour le cas d'utilisation « Passer commande »}
   \label{fig:class_place_order}
 \end{figure}
@@ -226,7 +229,7 @@ Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'util
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.9\textwidth]{Images/sequence_passer_commande.png}
+  \includegraphics[width=1\textwidth]{Images/d.sequence_passer_commande.png}
   \caption{Diagramme de séquence pour le cas d'utilisation « Passer commande »}
   \label{fig:sequence_place_order}
 \end{figure}
@@ -237,7 +240,12 @@ La figure 4.10 illustre le diagramme de classes global pour le Sprint 1 :
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=1\textwidth]{Images/global_class_diagram_sprint1.png}
+  % TODO: Créer le diagramme de classes global du Sprint 1
+  % - Classes principales: Client, Produit, Categorie, Magasin, Panier, PanierItem, Commande, CommandeItem
+  % - Services: ProduitService, PanierService, CommandeService, PaiementService
+  % - Relations: Client 1-1 Panier, Panier 1-* PanierItem, Client 1-* Commande, Commande 1-* CommandeItem
+  % - Associations: PanierItem *-1 Produit, CommandeItem *-1 Produit, Produit *-1 Categorie
+  % \includegraphics[width=1\textwidth]{Images/global_class_diagram_sprint1.png}
   \caption{Diagramme de classes global pour le Sprint 1}
   \label{fig:global_class_diagram_sprint1}
 \end{figure}

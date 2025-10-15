@@ -41,9 +41,9 @@
 \contentsline {subsection}{\numberline {4.3.1}Raffinement du cas d'utilisation « Consulter les produits »}{17}{}%
 \contentsline {subsection}{\numberline {4.3.2}Raffinement du cas d'utilisation « Gérer le panier »}{18}{}%
 \contentsline {subsection}{\numberline {4.3.3}Raffinement du cas d'utilisation « Passer commande »}{19}{}%
-\contentsline {section}{\numberline {4.4}Conception du Sprint 1}{20}{}%
+\contentsline {section}{\numberline {4.4}Conception du Sprint 1}{19}{}%
 \contentsline {subsection}{\numberline {4.4.1}Conception du cas d'utilisation « Consulter les produits »}{20}{}%
-\contentsline {subsection}{\numberline {4.4.2}Conception du cas d'utilisation « Gérer le panier »}{22}{}%
-\contentsline {subsection}{\numberline {4.4.3}Conception du cas d'utilisation « Passer commande »}{24}{}%
-\contentsline {subsection}{\numberline {4.4.4}Diagramme de classes global}{26}{}%
-\contentsline {section}{\numberline {4.5}Conclusion}{27}{}%
+\contentsline {subsection}{\numberline {4.4.2}Conception du cas d'utilisation « Gérer le panier »}{21}{}%
+\contentsline {subsection}{\numberline {4.4.3}Conception du cas d'utilisation « Passer commande »}{22}{}%
+\contentsline {subsection}{\numberline {4.4.4}Diagramme de classes global}{23}{}%
+\contentsline {section}{\numberline {4.5}Conclusion}{23}{}%
