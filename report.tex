@@ -58,7 +58,7 @@
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0.5pt}
- \fancyfoot[LO]{\textit {Summer internship report CSE2}}
+ \fancyfoot[LO]{\textit {Rapport de stage d'été}}
  \fancyfoot[RO]{\bfseries\thepage}
 }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -84,13 +84,13 @@
 \setcounter{secnumdepth}{11}  %% Avec un numero.
 \setcounter{tocdepth}{3}
 %Ceci permet davoir les noms de chapitre et de section en minuscules
-\renewcommand{\chaptermark}[1]{\markboth{Chapter ~\thechapter~:~#1}{}}
+\renewcommand{\chaptermark}[1]{\markboth{Chapitre ~\thechapter~:~#1}{}}
 %\renewcommand{\sectionmark}[1]{\markright{\thesection\#1}}
 \fancyhf{}
 %supprime les entetes et pieds existant
 %\fancyhead[LE,LO]{\bfseries{Projet de fin d'études}}
 \fancyhead[RO]{\bfseries\leftmark}
-\fancyfoot[LO]{\textit {Summer internship report CSE2 }} \fancyfoot[RO]{\bfseries\thepage}
+\fancyfoot[LO]{\textit {Rapport de stage d'été}} \fancyfoot[RO]{\bfseries\thepage}
 %\renewcommand{\headrulewidth}{0.5pt}
 %\renewcommand{\footrulewidth}{0.5pt}
 
@@ -101,7 +101,7 @@
 \renewcommand{\headrulewidth}{0pt} %et le filet
 } \pagestyle{fancy}
 
-\selectlanguage{english}
+\selectlanguage{french}
 
 {\linespread{.8}\tableofcontents}
 \newpage
@@ -128,7 +128,7 @@
 
 \pagenumbering{arabic}
 \titlespacing{\chapter}{0cm}{1cm}{2cm}
-\addcontentsline{toc}{chapter}{General introduction}
+\addcontentsline{toc}{chapter}{Introduction générale}
 \input{introduction.tex}
 
 \input{chap1.tex}
@@ -138,6 +138,9 @@
 \input{chap3.tex}
 
 \input{chap4.tex}
+
+%---- General Conclusion and Webography
+\input{conclusion_general.tex}
 
 %---- Appendix
 %\input {annexe.tex}

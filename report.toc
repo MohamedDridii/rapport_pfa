@@ -1,7 +1,7 @@
 \babel@toc {french}{}\relax 
 \contentsline {chapter}{Remerciements}{i}{}%
-\babel@toc {english}{}\relax 
-\contentsline {chapter}{General introduction}{1}{}%
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Introduction générale}{1}{}%
 \contentsline {chapter}{Introduction Générale}{1}{}%
 \contentsline {chapter}{\numberline {1}Aperçu du Projet}{3}{}%
 \contentsline {section}{\numberline {1.1}Introduction}{3}{}%
@@ -16,34 +16,52 @@
 \contentsline {chapter}{\numberline {2}Analyse des Besoins}{5}{}%
 \contentsline {section}{\numberline {2.1}Introduction}{5}{}%
 \contentsline {section}{\numberline {2.2}Analyse des Besoins}{5}{}%
-\contentsline {subsection}{\numberline {2.2.1}Besoins Fonctionnelles}{5}{}%
-\contentsline {subsection}{\numberline {2.2.2}Besoins Non-Fonctionnelles}{6}{}%
-\contentsline {subsection}{\numberline {2.2.3}Identification of Actors}{6}{}%
-\contentsline {subsection}{\numberline {2.2.4}Environnement de travail}{7}{}%
-\contentsline {subsection}{\numberline {2.2.5}Diagramme de Cas d'Utilisation Global}{8}{}%
-\contentsline {subsection}{\numberline {2.2.6}Backlog Produit}{9}{}%
-\contentsline {subsection}{\numberline {2.2.7}Conclusion}{10}{}%
-\contentsline {chapter}{\numberline {3}Sprint 0 – Fonctionnalités de Gestion Admin}{11}{}%
-\contentsline {section}{\numberline {3.1}Introduction}{11}{}%
-\contentsline {section}{\numberline {3.2}Identification du Backlog Sprint 0}{11}{}%
-\contentsline {section}{\numberline {3.3}Raffinement du Sprint 0}{11}{}%
-\contentsline {subsection}{\numberline {3.3.1}Raffinement du cas d'utilisation « Gérer les magasins »}{11}{}%
-\contentsline {subsection}{\numberline {3.3.2}Raffinement du cas d'utilisation « Gérer les produits »}{12}{}%
-\contentsline {subsection}{\numberline {3.3.3}Raffinement du cas d'utilisation « Gérer les catégories des produits »}{13}{}%
-\contentsline {section}{\numberline {3.4}Conception du Sprint 0}{13}{}%
-\contentsline {subsection}{\numberline {3.4.1}Conception du cas d'utilisation « Gérer les magasins »}{13}{}%
-\contentsline {subsection}{\numberline {3.4.2}Conception du cas d'utilisation « Gérer les produits »}{14}{}%
-\contentsline {subsection}{\numberline {3.4.3}Conception du cas d'utilisation « Gérer les catégories des produits »}{15}{}%
-\contentsline {chapter}{\numberline {4}Sprint 1 – Fonctionnalités Client}{17}{}%
-\contentsline {section}{\numberline {4.1}Introduction}{17}{}%
-\contentsline {section}{\numberline {4.2}Identification du Backlog Sprint 1}{17}{}%
-\contentsline {section}{\numberline {4.3}Raffinement du Sprint 1}{17}{}%
-\contentsline {subsection}{\numberline {4.3.1}Raffinement du cas d'utilisation « Consulter les produits »}{17}{}%
-\contentsline {subsection}{\numberline {4.3.2}Raffinement du cas d'utilisation « Gérer le panier »}{18}{}%
-\contentsline {subsection}{\numberline {4.3.3}Raffinement du cas d'utilisation « Passer commande »}{19}{}%
-\contentsline {section}{\numberline {4.4}Conception du Sprint 1}{19}{}%
-\contentsline {subsection}{\numberline {4.4.1}Conception du cas d'utilisation « Consulter les produits »}{20}{}%
-\contentsline {subsection}{\numberline {4.4.2}Conception du cas d'utilisation « Gérer le panier »}{21}{}%
-\contentsline {subsection}{\numberline {4.4.3}Conception du cas d'utilisation « Passer commande »}{22}{}%
-\contentsline {subsection}{\numberline {4.4.4}Diagramme de classes global}{23}{}%
-\contentsline {section}{\numberline {4.5}Conclusion}{23}{}%
+\contentsline {subsection}{\numberline {2.2.1}Besoins Fonctionnels}{5}{}%
+\contentsline {subsection}{\numberline {2.2.2}Besoins Non-Fonctionnels}{6}{}%
+\contentsline {subsection}{\numberline {2.2.3}Identification des Acteurs}{6}{}%
+\contentsline {section}{\numberline {2.3}Environnement de Travail}{7}{}%
+\contentsline {section}{\numberline {2.4}Méthodologie de Travail et Planification}{9}{}%
+\contentsline {subsection}{\numberline {2.4.1}Définition de la Méthodologie}{9}{}%
+\contentsline {subsection}{\numberline {2.4.2}Choix d'UML}{9}{}%
+\contentsline {subsection}{\numberline {2.4.3}Choix de Scrum}{10}{}%
+\contentsline {section}{\numberline {2.5}Diagramme de Cas d'Utilisation Global}{10}{}%
+\contentsline {section}{\numberline {2.6}Backlog Produit}{11}{}%
+\contentsline {section}{\numberline {2.7}Conclusion}{12}{}%
+\contentsline {chapter}{\numberline {3}Sprint 0 – Fonctionnalités de Gestion Admin}{13}{}%
+\contentsline {section}{\numberline {3.1}Introduction}{13}{}%
+\contentsline {section}{\numberline {3.2}Identification du Backlog Sprint 0}{13}{}%
+\contentsline {section}{\numberline {3.3}Raffinement du Sprint 0}{13}{}%
+\contentsline {subsection}{\numberline {3.3.1}Raffinement du cas d'utilisation « Gérer les magasins »}{13}{}%
+\contentsline {subsection}{\numberline {3.3.2}Raffinement du cas d'utilisation « Gérer les produits »}{14}{}%
+\contentsline {subsection}{\numberline {3.3.3}Raffinement du cas d'utilisation « Gérer les catégories des produits »}{15}{}%
+\contentsline {section}{\numberline {3.4}Conception du Sprint 0}{15}{}%
+\contentsline {subsection}{\numberline {3.4.1}Conception du cas d'utilisation « Gérer les magasins »}{15}{}%
+\contentsline {subsection}{\numberline {3.4.2}Conception du cas d'utilisation « Gérer les produits »}{16}{}%
+\contentsline {subsection}{\numberline {3.4.3}Conception du cas d'utilisation « Gérer les catégories des produits »}{17}{}%
+\contentsline {section}{\numberline {3.5}Implémentation du Sprint 0}{18}{}%
+\contentsline {subsection}{\numberline {3.5.1}Dashboard administrateur général}{18}{}%
+\contentsline {subsection}{\numberline {3.5.2}Gestion des magasins}{19}{}%
+\contentsline {subsection}{\numberline {3.5.3}Gestion des catégories}{21}{}%
+\contentsline {subsection}{\numberline {3.5.4}Gestion des produits}{22}{}%
+\contentsline {section}{\numberline {3.6}Conclusion}{24}{}%
+\contentsline {chapter}{\numberline {4}Sprint 1 – Fonctionnalités Client}{25}{}%
+\contentsline {section}{\numberline {4.1}Introduction}{25}{}%
+\contentsline {section}{\numberline {4.2}Identification du Backlog Sprint 1}{25}{}%
+\contentsline {section}{\numberline {4.3}Raffinement du Sprint 1}{25}{}%
+\contentsline {subsection}{\numberline {4.3.1}Raffinement du cas d'utilisation « Consulter les produits »}{25}{}%
+\contentsline {subsection}{\numberline {4.3.2}Raffinement du cas d'utilisation « Gérer le panier »}{26}{}%
+\contentsline {subsection}{\numberline {4.3.3}Raffinement du cas d'utilisation « Passer commande »}{27}{}%
+\contentsline {section}{\numberline {4.4}Conception du Sprint 1}{27}{}%
+\contentsline {subsection}{\numberline {4.4.1}Conception du cas d'utilisation « Consulter les produits »}{28}{}%
+\contentsline {subsection}{\numberline {4.4.2}Conception du cas d'utilisation « Gérer le panier »}{29}{}%
+\contentsline {subsection}{\numberline {4.4.3}Conception du cas d'utilisation « Passer commande »}{30}{}%
+\contentsline {subsection}{\numberline {4.4.4}Diagramme de classes global}{31}{}%
+\contentsline {section}{\numberline {4.5}Implémentation du Sprint 1}{32}{}%
+\contentsline {subsection}{\numberline {4.5.1}Dashboard client}{32}{}%
+\contentsline {subsection}{\numberline {4.5.2}Filtrage et recherche de produits}{33}{}%
+\contentsline {subsection}{\numberline {4.5.3}Panier d'achat vide}{33}{}%
+\contentsline {subsection}{\numberline {4.5.4}Panier d'achat avec produits}{34}{}%
+\contentsline {subsection}{\numberline {4.5.5}Confirmation de commande}{34}{}%
+\contentsline {section}{\numberline {4.6}Conclusion}{35}{}%
+\contentsline {chapter}{Conclusion Générale}{37}{}%
+\contentsline {chapter}{Webographie}{38}{}%

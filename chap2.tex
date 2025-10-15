@@ -1,17 +1,17 @@
 \chapter{Analyse des Besoins}
 
 \section{Introduction}
-Dans ce chapitre, nous définissons les besoins clés pour la plateforme e-commerce multi-magasins Orbex Store. 
+Dans ce chapitre, nous définissons les besoins clés pour la plateforme e-commerce multi-magasins. 
 Nous nous concentrons sur les aspects fonctionnels et non-fonctionnels, identifions les acteurs du système, présentons un diagramme de cas d'utilisation global, et décrivons le backlog produit détaillant les tâches et priorités. 
 De plus, nous fournissons un aperçu de l'environnement de travail, des outils de développement utilisés, et décrivons la méthodologie de travail et la planification guidant l'exécution du projet.
 
 \section{Analyse des Besoins}
-La phase d'analyse des besoins est une étape critique pour définir les besoins et attentes de la plateforme e-commerce multi-magasins Orbex Store. 
+La phase d'analyse des besoins est une étape critique pour définir les besoins et attentes de la plateforme e-commerce multi-magasins. 
 Cette phase garantit que le système répond aux standards opérationnels, de qualité et de sécurité tout en fournissant une compréhension claire des attentes des parties prenantes. 
 Les besoins fonctionnelles spécifient les capacités du système, tandis que les besoins non-fonctionnelles traitent de la performance, fiabilité, utilisabilité, sécurité et maintenabilité. 
 L'identification des parties prenantes clés assure que toutes les perspectives et responsabilités sont considérées dans le processus de conception et d'implémentation.
 
-\subsection{Besoins Fonctionnelles}
+\subsection{Besoins Fonctionnels}
 Les besoins fonctionnelles définissent les actions et services principaux que le système doit fournir pour atteindre les objectifs du projet. Celles-ci incluent :
 
 \begin{itemize}[label=\textbullet]
@@ -30,7 +30,7 @@ Les besoins fonctionnelles définissent les actions et services principaux que l
 
 
 
-\subsection{Besoins Non-Fonctionnelles}
+\subsection{Besoins Non-Fonctionnels}
 Les besoins non-fonctionnelles garantissent la qualité, la fiabilité et l'utilisabilité au-delà des fonctionnalités de base. Les aspects clés incluent :
 
 \begin{itemize}[label=\textbullet]
@@ -43,9 +43,9 @@ Les besoins non-fonctionnelles garantissent la qualité, la fiabilité et l'util
 \end{itemize}
 
 
-\subsection{Identification of Actors}
-Actors represent external entities interacting with the system. 
-For the electrical test monitoring system, key actors include the following:
+\subsection{Identification des Acteurs}
+Les acteurs représentent les entités externes interagissant avec le système. 
+Pour la plateforme e-commerce, les acteurs clés incluent les suivants :
 
 \vspace{0.7cm} 
 
@@ -84,13 +84,13 @@ For the electrical test monitoring system, key actors include the following:
 
 
 
-\subsection{Environnement de travail}
+\section{Environnement de Travail}
 L'environnement de développement de ce projet e-commerce repose entièrement sur des outils logiciels. Ceux-ci incluent l'IDE de développement, le système de gestion de base de données, ainsi que les systèmes de contrôle de version, afin de garantir une mise en œuvre efficace et organisée.
 
 L'environnement logiciel comprend les outils suivants :
 
 \begin{itemize}[label=\textbullet]
-    \item \textbf{Visual Studio Code :} Éditeur de code moderne, léger et hautement extensible qui sert d'environnement de développement principal pour la programmation front-end et back-end. Avec son terminal intégré, ses outils de débogage et son écosystème de plugins étendu, VS Code rationalise le flux de travail de développement et prend en charge plusieurs langages de programmation de manière transparente.
+    \item \textbf{Visual Studio Code [1] :} Éditeur de code moderne, léger et hautement extensible qui sert d'environnement de développement principal pour la programmation front-end et back-end. Avec son terminal intégré, ses outils de débogage et son écosystème de plugins étendu, VS Code rationalise le flux de travail de développement et prend en charge plusieurs langages de programmation de manière transparente.
     
     \begin{center}
     \includegraphics[height=2.5cm]{Images/vscode_logo.png}\\
@@ -99,14 +99,14 @@ L'environnement logiciel comprend les outils suivants :
     
    
     
-    \item \textbf{Framework Back-end : Symfony :} Framework PHP robuste et mature qui structure le développement de l'application e-commerce. Symfony offre une architecture MVC claire, un système de composants réutilisables, et des outils avancés pour la gestion des routes, la sécurité, et l'injection de dépendances, garantissant un code maintenable et évolutif.
+    \item \textbf{Framework Back-end : Symfony [2] :} Framework PHP robuste et mature qui structure le développement de l'application e-commerce. Symfony offre une architecture MVC claire, un système de composants réutilisables, et des outils avancés pour la gestion des routes, la sécurité, et l'injection de dépendances, garantissant un code maintenable et évolutif.
     
     \begin{center}
     \includegraphics[height=2.5cm]{Images/symfony_logo.png}\\
     \textit{Symfony Framework}
     \end{center}
     
-    \item \textbf{Base de données : MySQL :} Système de gestion de base de données relationnelle performant et fiable utilisé pour stocker toutes les données de l'application. MySQL assure la persistance des informations des utilisateurs, produits, commandes et stocks avec des transactions ACID et une optimisation des requêtes pour des performances optimales.
+    \item \textbf{Base de données : MySQL [3] :} Système de gestion de base de données relationnelle performant et fiable utilisé pour stocker toutes les données de l'application. MySQL assure la persistance des informations des utilisateurs, produits, commandes et stocks avec des transactions ACID et une optimisation des requêtes pour des performances optimales.
     
     \begin{center}
     \includegraphics[height=2.5cm]{Images/logo_mysql.png}\\
@@ -115,17 +115,82 @@ L'environnement logiciel comprend les outils suivants :
     
     
     
-    \item \textbf{Hébergement de code : GitHub :} Plateforme d'hébergement de dépôts Git facilitant la collaboration et la sauvegarde du code source. GitHub permet le stockage sécurisé du projet, la gestion des branches de développement, et inclut la fonctionnalité de gestion des images de produits avec des champs photo sans nécessité d'URLs externes, simplifiant l'upload et la gestion des médias.
+    \item \textbf{Hébergement de code : GitHub [4] :} Plateforme d'hébergement de dépôts Git facilitant la collaboration et la sauvegarde du code source. GitHub permet le stockage sécurisé du projet, la gestion des branches de développement, et inclut la fonctionnalité de gestion des images de produits avec des champs photo sans nécessité d'URLs externes, simplifiant l'upload et la gestion des médias.
     
     \begin{center}
     \includegraphics[height=2cm]{Images/github_logo.png}\\
     \textit{Plateforme GitHub}
     \end{center}
+    
+    \item \textbf{Langage de programmation : PHP [5] :} Langage de script côté serveur largement utilisé pour le développement web. PHP est le langage de base de Symfony et permet de créer des applications web dynamiques et interactives. Sa syntaxe flexible, sa large communauté et son écosystème riche en bibliothèques en font un choix idéal pour le développement backend de la plateforme e-commerce.
+    
+    \begin{center}
+    \includegraphics[height=2.5cm]{Images/php_logo.png}\\
+    \textit{PHP}
+    \end{center}
+    
+    \item \textbf{Moteur de templates : Twig [6] :} Moteur de templates moderne et sécurisé intégré à Symfony. Twig permet de séparer la logique métier de la présentation en offrant une syntaxe claire et concise pour générer du HTML dynamique. Il inclut des fonctionnalités avancées comme l'héritage de templates, les filtres et l'échappement automatique pour prévenir les failles XSS.
+    \begin{center}
+    \includegraphics[height=2.5cm]{Images/twig_logo.jpeg}\\
+    \textit{Twig Template Engine}
+    \end{center}
+    
+    \item \textbf{Framework CSS : Bootstrap [7] :} Framework front-end populaire qui facilite la création d'interfaces utilisateur responsives et modernes. Bootstrap fournit un système de grille flexible, des composants pré-stylisés (boutons, formulaires, cartes) et des utilitaires CSS qui accélèrent le développement tout en garantissant une compatibilité multi-navigateurs et une adaptation automatique aux différentes tailles d'écran.
+    \begin{center}
+    \includegraphics[height=2.5cm]{Images/bootsstrap_logo.jpeg}\\
+    \textit{Bootstrap Framework}
+    \end{center}
+    
+    \item \textbf{ORM : Doctrine [8] :} Object-Relational Mapping (ORM) puissant intégré à Symfony qui facilite l'interaction avec la base de données MySQL. Doctrine permet de manipuler les données sous forme d'objets PHP plutôt que d'écrire des requêtes SQL brutes, offrant une abstraction de la base de données, la gestion des migrations de schéma et des fonctionnalités avancées comme le lazy loading et les relations entre entités.
+    \begin{center}
+    \includegraphics[height=2.5cm]{Images/doctrine_logo.png}\\
+    \textit{Doctrine ORM}
+    \end{center}
+
+\end{itemize}
+
+
+\section{Méthodologie de Travail et Planification}
+
+Cette section décrit les méthodologies et les stratégies de planification utilisées dans notre projet. Nous définirons la notion de méthodologie, expliquerons notre choix du langage de modélisation unifié (UML) pour la modélisation du système, et discuterons des raisons pour lesquelles nous avons adopté Scrum comme approche de gestion de projet.
+
+\subsection{Définition de la Méthodologie}
+
+La méthodologie fait référence à une approche systématique et structurée qui définit les processus et techniques nécessaires pour atteindre des objectifs spécifiques dans un projet ou une étude. Elle fournit un cadre qui guide l'équipe à travers les différentes étapes du projet, de la planification et du développement aux tests et au déploiement. En définissant des étapes et des outils clairs, une méthodologie garantit la cohérence, la collaboration et la responsabilité tout au long du cycle de vie du projet.
+
+Dans le développement logiciel, une méthodologie englobe à la fois les aspects techniques et managériaux. Elle inclut non seulement les outils et modèles utilisés pour développer le système, mais aussi les approches pour gérer la dynamique d'équipe, les délais et les livrables. Le choix de la méthodologie impacte directement l'efficacité, la flexibilité et la capacité du projet à s'adapter aux changements.
+
+\subsection{Choix d'UML}
+
+Le langage de modélisation unifié (UML) a été sélectionné comme outil principal pour la modélisation du système en raison de sa polyvalence et de son adoption généralisée dans le développement logiciel. UML est un langage de modélisation standardisé qui fournit un cadre visuel complet pour concevoir et documenter les systèmes. Les principales raisons du choix d'UML dans ce projet sont :
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Clarté dans la conception du système :} UML nous permet de représenter la structure et le comportement du système à travers divers diagrammes, tels que les diagrammes de classes, les diagrammes de séquence et les diagrammes de cas d'utilisation. Cette représentation visuelle facilite une communication claire entre les membres de l'équipe et les parties prenantes, garantissant que tous partagent une compréhension commune de la fonctionnalité et de l'architecture du système.
+    
+    \item \textbf{Standardisation et flexibilité :} En tant que langage de modélisation reconnu mondialement, UML offre une notation standard, facilitant l'interprétation et le partage des modèles. De plus, il prend en charge plusieurs types de diagrammes, permettant une flexibilité dans la représentation de différents aspects du système.
+    
+    \item \textbf{Amélioration de la communication :} Les diagrammes UML servent de pont entre les membres techniques et non techniques de l'équipe. Ils aident à transmettre des idées complexes dans un format plus accessible, favorisant une meilleure collaboration et minimisant les malentendus.
+\end{itemize}
+
+En utilisant UML, nous avons pu garantir que l'équipe technique et les parties prenantes maintenaient une vision unifiée du système, conduisant à un processus de développement plus fluide.
+
+\subsection{Choix de Scrum}
+
+Scrum a été adopté comme méthodologie de gestion de projet en raison de son approche agile et itérative, qui privilégie la flexibilité, le travail d'équipe et la réactivité au changement. Contrairement aux méthodologies traditionnelles, Scrum décompose le projet en itérations plus petites et gérables appelées sprints, permettant des retours constants et une amélioration continue.
+
+\begin{itemize}[label=\textbullet]
+    \item \textbf{Adaptabilité et flexibilité :} Scrum prospère dans des environnements où les exigences du projet peuvent évoluer. En se concentrant sur des sprints courts, Scrum permet à l'équipe d'ajuster les priorités, de réagir aux retours et d'apporter les changements nécessaires sans perturber l'ensemble du projet.
+    
+    \item \textbf{Collaboration et transparence renforcées :} Scrum met l'accent sur la communication d'équipe à travers des réunions quotidiennes (daily stand-ups), des revues de sprint et des rétrospectives. Ces rituels favorisent la transparence et garantissent que chaque membre de l'équipe est aligné avec les objectifs du projet. Il encourage également la livraison continue de logiciels fonctionnels à la fin de chaque sprint, facilitant l'engagement régulier des parties prenantes.
+    
+    \item \textbf{Amélioration continue :} Scrum favorise une culture de réflexion et d'apprentissage. Après chaque sprint, l'équipe organise une rétrospective pour évaluer ce qui a bien fonctionné et ce qui doit être amélioré, permettant un raffinement constant du processus et du produit.
+    
+    \item \textbf{Orientation client :} Scrum met fortement l'accent sur la satisfaction client en impliquant les parties prenantes tout au long du projet. Cela garantit que le produit évolue en adéquation avec les besoins des utilisateurs finaux, offrant une plus grande valeur à chaque étape.
 \end{itemize}
 
 En implémentant la méthodologie Scrum, nous avons pu rester agiles, adaptatifs et hautement collaboratifs, créant un environnement de projet dynamique qui favorise l'amélioration continue et se concentre sur la livraison de valeur aux utilisateurs finaux.
 
-\subsection{Diagramme de Cas d'Utilisation Global}
+\section{Diagramme de Cas d'Utilisation Global}
 Le diagramme de cas d'utilisation vise à déterminer ce que chaque utilisateur attend du système. 
 Il représente les interactions entre les deux acteurs principaux du système, le \textbf{Client} 
 et le \textbf{Propriétaire de magasin}, ainsi que les fonctions qu'ils vont exécuter. 
@@ -141,7 +206,7 @@ La Figure~2.2 présente le Diagramme de Cas d'Utilisation Global.
     \label{fig:use_case_diagram}
 \end{figure}
 
-\subsection{Backlog Produit}
+\section{Backlog Produit}
 
 Le \textbf{Backlog Produit} est une liste structurée et priorisée d'histoires utilisateur dérivées des exigences fonctionnelles du projet. 
 Il guide l'équipe de développement en s'assurant que les fonctionnalités les plus précieuses sont développées en premier tout en permettant une flexibilité pour les besoins évolutifs.
@@ -155,7 +220,7 @@ Le Tableau~2.2 présente le Backlog Produit.
 
 \begin{table}[H]
     \centering
-    \caption{Backlog Produit - Plateforme E-commerce Orbex Store}
+    \caption{Backlog Produit - Plateforme E-commerce}
     \label{tab:product_backlog}
     \small
     \begin{tabular}{|p{9cm}|c|c|c|}
@@ -177,7 +242,7 @@ Le Tableau~2.2 présente le Backlog Produit.
     \end{tabular}
 \end{table}
 
-\subsection{Conclusion}
+\section{Conclusion}
 Dans ce chapitre, nous avons défini les besoins fonctionnels et non-fonctionnels, identifié les acteurs clés, et présenté le diagramme de cas d'utilisation global. Nous avons également introduit le backlog produit et détaillé les tâches priorisées pour le développement. De plus, nous avons fourni un aperçu de l'environnement de travail et des outils de développement utilisés, suivi d'une explication de la méthodologie de travail et de l'approche de planification adoptée pour ce projet. Cette analyse complète a établi une base solide pour comprendre la fonctionnalité du système, les interactions utilisateur, et la configuration technique.
 
-With this groundwork complete, we now proceed to the next chapter, which will focus on Sprint 0, covering backlog refinement, conception, and the implementation of the system's core components.
+Avec ces fondations complètes, nous passons maintenant au chapitre suivant, qui se concentrera sur le Sprint 0, couvrant le raffinement du backlog, la conception, et l'implémentation des composants de base du système.

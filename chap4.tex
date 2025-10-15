@@ -245,9 +245,77 @@ La figure 4.10 illustre le diagramme de classes global pour le Sprint 1 :
   % - Services: ProduitService, PanierService, CommandeService, PaiementService
   % - Relations: Client 1-1 Panier, Panier 1-* PanierItem, Client 1-* Commande, Commande 1-* CommandeItem
   % - Associations: PanierItem *-1 Produit, CommandeItem *-1 Produit, Produit *-1 Categorie
-  % \includegraphics[width=1\textwidth]{Images/global_class_diagram_sprint1.png}
+  \includegraphics[width=1\textwidth]{Images/d.class_global.png}
   \caption{Diagramme de classes global pour le Sprint 1}
   \label{fig:global_class_diagram_sprint1}
+\end{figure}
+
+\section{Implémentation du Sprint 1}
+
+Cette section présente les captures d'écran de l'implémentation réelle de la plateforme pour les fonctionnalités client développées durant le Sprint 1.
+
+\subsection{Dashboard client}
+
+La figure 4.11 illustre le tableau de bord principal du client avec l'interface de consultation des produits :
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth]{\includegraphics[width=1.15\textwidth]{implementaion_client/dashboard_client.png}}
+  \caption{Dashboard client - Interface de consultation des produits}
+  \label{fig:impl_client_dashboard}
+\end{figure}
+
+\subsection{Filtrage et recherche de produits}
+
+La figure 4.12 illustre l'interface de filtrage et de recherche de produits :
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth]{\includegraphics[width=1.15\textwidth]{implementaion_client/filtrage_produit.png}}
+  \caption{Interface de filtrage et recherche de produits}
+  \label{fig:impl_product_filter}
+\end{figure}
+
+\subsection{Panier d'achat vide}
+
+La figure 4.13 illustre l'interface du panier lorsqu'il est vide :
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth]{\includegraphics[width=1.15\textwidth]{implementaion_client/panier_vide.png}}
+  \caption{Interface du panier d'achat vide}
+  \label{fig:impl_empty_cart}
+\end{figure}
+
+\subsection{Panier d'achat avec produits}
+
+La figure 4.14 illustre l'interface du panier d'achat contenant des produits :
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth]{\includegraphics[width=1.15\textwidth]{implementaion_client/panier_avec_produit.png}}
+  \caption{Interface du panier d'achat avec produits}
+  \label{fig:impl_cart_with_products}
+\end{figure}
+
+\subsection{Confirmation de commande}
+
+La figure 4.15 illustre la page de confirmation de commande :
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth]{\includegraphics[width=1.15\textwidth]{implementaion_client/order_confirme1.png}}
+  \caption{Confirmation de commande - Vue 1}
+  \label{fig:impl_order_confirm1}
+\end{figure}
+
+La figure 4.16 présente une autre vue de la confirmation de commande :
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth]{\includegraphics[width=1.15\textwidth]{implementaion_client/order_comfirme2.png}}
+  \caption{Confirmation de commande - Vue 2}
+  \label{fig:impl_order_confirm2}
 \end{figure}
 
 \section{Conclusion}

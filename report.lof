@@ -1,27 +1,44 @@
 \babel@toc {french}{}\relax 
-\babel@toc {english}{}\relax 
+\babel@toc {french}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {2.1}{\ignorespaces Acteurs du système de gestion e-commerce}}{6}{}%
-\contentsline {figure}{\numberline {2.2}{\ignorespaces Diagramme de Cas d'Utilisation - Plateforme E-commerce}}{9}{}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Diagramme de Cas d'Utilisation - Plateforme E-commerce}}{11}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {3.1}{\ignorespaces Diagramme de cas d'utilisation « Gérer les magasins »}}{11}{}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces Diagramme de cas d'utilisation « Gérer les produits »}}{12}{}%
-\contentsline {figure}{\numberline {3.3}{\ignorespaces Diagramme de cas d'utilisation « Gérer les catégories des produits »}}{13}{}%
-\contentsline {figure}{\numberline {3.4}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les magasins »}}{13}{}%
-\contentsline {figure}{\numberline {3.5}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les magasins »}}{14}{}%
-\contentsline {figure}{\numberline {3.6}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les produits »}}{14}{}%
-\contentsline {figure}{\numberline {3.7}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les produits »}}{15}{}%
-\contentsline {figure}{\numberline {3.8}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les catégories des produits »}}{15}{}%
-\contentsline {figure}{\numberline {3.9}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les catégories des produits »}}{16}{}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Diagramme de cas d'utilisation « Gérer les magasins »}}{13}{}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Diagramme de cas d'utilisation « Gérer les produits »}}{14}{}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Diagramme de cas d'utilisation « Gérer les catégories des produits »}}{15}{}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les magasins »}}{15}{}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les magasins »}}{16}{}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les produits »}}{16}{}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les produits »}}{17}{}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer les catégories des produits »}}{17}{}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer les catégories des produits »}}{18}{}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Dashboard administrateur - Vue générale}}{19}{}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces Dashboard administrateur - Vue détaillée}}{19}{}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces Interface de gestion des magasins}}{20}{}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Formulaire de création d'un magasin}}{20}{}%
+\contentsline {figure}{\numberline {3.14}{\ignorespaces Formulaire de modification d'un magasin}}{21}{}%
+\contentsline {figure}{\numberline {3.15}{\ignorespaces Interface de gestion des catégories}}{21}{}%
+\contentsline {figure}{\numberline {3.16}{\ignorespaces Formulaire de création d'une catégorie}}{22}{}%
+\contentsline {figure}{\numberline {3.17}{\ignorespaces Formulaire de modification d'une catégorie existante}}{22}{}%
+\contentsline {figure}{\numberline {3.18}{\ignorespaces Interface de gestion des produits}}{23}{}%
+\contentsline {figure}{\numberline {3.19}{\ignorespaces Formulaire de création d'un produit}}{23}{}%
+\contentsline {figure}{\numberline {3.20}{\ignorespaces Formulaire de modification d'un produit existant}}{24}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Diagramme de cas d'utilisation « Consulter les produits »}}{18}{}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Diagramme de cas d'utilisation « Gérer le panier »}}{18}{}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Diagramme de cas d'utilisation « Passer commande »}}{19}{}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Consulter les produits »}}{20}{}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Consulter les produits »}}{20}{}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer le panier »}}{21}{}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer le panier »}}{21}{}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Passer commande »}}{22}{}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Passer commande »}}{23}{}%
-\contentsline {figure}{\numberline {4.10}{\ignorespaces Diagramme de classes global pour le Sprint 1}}{23}{}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Diagramme de cas d'utilisation « Consulter les produits »}}{26}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Diagramme de cas d'utilisation « Gérer le panier »}}{26}{}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Diagramme de cas d'utilisation « Passer commande »}}{27}{}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Consulter les produits »}}{28}{}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Consulter les produits »}}{28}{}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Gérer le panier »}}{29}{}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Gérer le panier »}}{29}{}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Diagramme de classes pour le cas d'utilisation « Passer commande »}}{30}{}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Diagramme de séquence pour le cas d'utilisation « Passer commande »}}{31}{}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Diagramme de classes global pour le Sprint 1}}{32}{}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Dashboard client - Interface de consultation des produits}}{33}{}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Interface de filtrage et recherche de produits}}{33}{}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Interface du panier d'achat vide}}{34}{}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Interface du panier d'achat avec produits}}{34}{}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Confirmation de commande - Vue 1}}{35}{}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Confirmation de commande - Vue 2}}{35}{}%

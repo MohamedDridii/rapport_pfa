@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  14 OCT 2025 18:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.28)  15 OCT 2025 17:29
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -374,238 +374,322 @@ Package pdftex.def Info: Images/FullStack_logo.png  used on input line 53.
 \tf@toc=\write3
 \openout3 = `report.toc'.
 
- [3] (./report.lof)
-\tf@lof=\write4
-\openout4 = `report.lof'.
 
- [4
-
-] (./report.lot)
-\tf@lot=\write5
-\openout5 = `report.lot'.
-
- [5
-
-] (./introduction.tex
-Overfull \hbox (1.97406pt too wide) in paragraph at lines 9--10
-[]\T1/ppl/m/n/10.95 Le pro-jet de \T1/ppl/b/n/10.95 plate-forme e-commerce multi-magasins Or-bex Store\T1/ppl/m/n/10.95 , développé avec le frame-
- []
-
-LaTeX Font Info:    Trying to load font information for TS1+ppl on input line 30.
-(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ppl.fd
-File: ts1ppl.fd 2001/06/04 font definitions for TS1/ppl.
-)) [1
-
-] (./chap1.tex [2]
-Chapter 1.
-File: Images/FullStack_logo.png Graphic file (type png)
-<use Images/FullStack_logo.png>
-Package pdftex.def Info: Images/FullStack_logo.png  used on input line 18.
-(pdftex.def)             Requested size: 136.5746pt x 31.67404pt.
-[3
-
-]
-Overfull \hbox (1.35925pt too wide) in paragraph at lines 39--41
-[]\T1/ppl/m/n/10.95 Cette plate-forme re-pose sur une ar-chi-tec-ture multi-tenant ro-buste ca-pa-ble de gérer plusieurs
- []
-
-) (./chap2.tex [4]
-Chapter 2.
-LaTeX Font Info:    Trying to load font information for T1+pcr on input line 18.
-(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1pcr.fd
-File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
-)
-Overfull \hbox (10.78253pt too wide) in paragraph at lines 19--20
-[]\T1/ppl/b/n/10.95 Gestion multi-magasins : \T1/ppl/m/n/10.95 Les pro-prié-taires peu-vent créer, mod-i-fier et ad-min-istrer plusieurs
- []
-
-[5
-
-]
-<Images/acteur.png, id=48, 157.58875pt x 85.31876pt>
-File: Images/acteur.png Graphic file (type png)
-<use Images/acteur.png>
-Package pdftex.def Info: Images/acteur.png  used on input line 54.
-(pdftex.def)             Requested size: 105.11018pt x 56.9055pt.
- [6 <./Images/acteur.png (PNG copy)>]
-<Images/vscode_logo.png, id=52, 321.2pt x 321.2pt>
-File: Images/vscode_logo.png Graphic file (type png)
-<use Images/vscode_logo.png>
-Package pdftex.def Info: Images/vscode_logo.png  used on input line 96.
-(pdftex.def)             Requested size: 71.12982pt x 71.13188pt.
-<Images/symfony_logo.png, id=53, 565.11125pt x 680.5425pt>
-File: Images/symfony_logo.png Graphic file (type png)
-<use Images/symfony_logo.png>
-Package pdftex.def Info: Images/symfony_logo.png  used on input line 105.
-(pdftex.def)             Requested size: 59.0668pt x 71.13188pt.
-<Images/logo_mysql.png, id=54, 276.03125pt x 183.68625pt>
-File: Images/logo_mysql.png Graphic file (type png)
-<use Images/logo_mysql.png>
-Package pdftex.def Info: Images/logo_mysql.png  used on input line 112.
-(pdftex.def)             Requested size: 106.8936pt x 71.13188pt.
- [7 <./Images/vscode_logo.png> <./Images/symfony_logo.png>]
-<Images/github_logo.png, id=61, 501.875pt x 501.875pt>
-File: Images/github_logo.png Graphic file (type png)
-<use Images/github_logo.png>
-Package pdftex.def Info: Images/github_logo.png  used on input line 121.
-(pdftex.def)             Requested size: 56.89883pt x 56.9055pt.
-<Images/usecase.png, id=62, 351.3125pt x 407.5225pt>
-File: Images/usecase.png Graphic file (type png)
-<use Images/usecase.png>
-Package pdftex.def Info: Images/usecase.png  used on input line 139.
-(pdftex.def)             Requested size: 227.62204pt x 264.04701pt.
- [8 <./Images/logo_mysql.png> <./Images/github_logo.png>] [9 <./Images/usecase.png (PNG copy)>]) (./chap3.tex [10]
-Chapter 3.
-<Images/gerer magasin .png, id=73, 545.03625pt x 188.705pt>
-File: Images/gerer magasin .png Graphic file (type png)
-<use Images/gerer magasin .png>
-Package pdftex.def Info: Images/gerer magasin .png  used on input line 45.
-(pdftex.def)             Requested size: 250.38562pt x 86.69017pt.
-
-Underfull \hbox (badness 5316) in paragraph at lines 71--71
-[]\T1/ppl/b/n/10 Description du scé-
- []
-
-[11
-
- <./Images/gerer magasin .png (PNG copy)>]
-<Images/gerer produit.png, id=77, 534.99875pt x 184.69pt>
-File: Images/gerer produit.png Graphic file (type png)
-<use Images/gerer produit.png>
-Package pdftex.def Info: Images/gerer produit.png  used on input line 87.
-(pdftex.def)             Requested size: 204.85844pt x 70.72118pt.
-
-Underfull \hbox (badness 5316) in paragraph at lines 113--113
-[]\T1/ppl/b/n/10 Description du scé-
- []
-
-<Images/gerer categorie .png, id=78, 643.40375pt x 192.72pt>
-File: Images/gerer categorie .png Graphic file (type png)
-<use Images/gerer categorie .png>
-Package pdftex.def Info: Images/gerer categorie .png  used on input line 129.
-(pdftex.def)             Requested size: 204.85844pt x 61.35994pt.
 
 Package Fancyhdr Warning: \headheight is too small (14.0pt): 
  Make it at least 14.23604pt.
  We now make it that large for the rest of the document.
  This may cause the page layout to be inconsistent, however.
 
-[12 <./Images/gerer produit.png (PNG copy)>]
-Underfull \hbox (badness 5316) in paragraph at lines 155--155
-[]\T1/ppl/b/n/10 Description du scé-
+[3] (./report.lof)
+\tf@lof=\write4
+\openout4 = `report.lof'.
+
+ [4
+
+] [5] (./report.lot)
+\tf@lot=\write5
+\openout5 = `report.lot'.
+
+ [6
+
+] (./introduction.tex
+LaTeX Font Info:    Trying to load font information for TS1+ppl on input line 30.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ppl.fd
+File: ts1ppl.fd 2001/06/04 font definitions for TS1/ppl.
+)) [1
+
+] (./chap1.tex [2]
+Chapitre 1.
+File: Images/FullStack_logo.png Graphic file (type png)
+<use Images/FullStack_logo.png>
+Package pdftex.def Info: Images/FullStack_logo.png  used on input line 18.
+(pdftex.def)             Requested size: 136.5746pt x 31.67404pt.
+[3
+
+]) (./chap2.tex [4]
+Chapitre 2.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 18.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+) [5
+
+]
+<Images/acteur.png, id=51, 157.58875pt x 85.31876pt>
+File: Images/acteur.png Graphic file (type png)
+<use Images/acteur.png>
+Package pdftex.def Info: Images/acteur.png  used on input line 54.
+(pdftex.def)             Requested size: 105.11018pt x 56.9055pt.
+ [6 <./Images/acteur.png (PNG copy)>]
+<Images/vscode_logo.png, id=56, 321.2pt x 321.2pt>
+File: Images/vscode_logo.png Graphic file (type png)
+<use Images/vscode_logo.png>
+Package pdftex.def Info: Images/vscode_logo.png  used on input line 96.
+(pdftex.def)             Requested size: 71.12982pt x 71.13188pt.
+<Images/symfony_logo.png, id=57, 565.11125pt x 680.5425pt>
+File: Images/symfony_logo.png Graphic file (type png)
+<use Images/symfony_logo.png>
+Package pdftex.def Info: Images/symfony_logo.png  used on input line 105.
+(pdftex.def)             Requested size: 59.0668pt x 71.13188pt.
+<Images/logo_mysql.png, id=58, 276.03125pt x 183.68625pt>
+File: Images/logo_mysql.png Graphic file (type png)
+<use Images/logo_mysql.png>
+Package pdftex.def Info: Images/logo_mysql.png  used on input line 112.
+(pdftex.def)             Requested size: 106.8936pt x 71.13188pt.
+ [7 <./Images/vscode_logo.png> <./Images/symfony_logo.png> <./Images/logo_mysql.png>]
+<Images/github_logo.png, id=65, 501.875pt x 501.875pt>
+File: Images/github_logo.png Graphic file (type png)
+<use Images/github_logo.png>
+Package pdftex.def Info: Images/github_logo.png  used on input line 121.
+(pdftex.def)             Requested size: 56.89883pt x 56.9055pt.
+<Images/php_logo.png, id=66, 161.60374pt x 148.555pt>
+File: Images/php_logo.png Graphic file (type png)
+<use Images/php_logo.png>
+Package pdftex.def Info: Images/php_logo.png  used on input line 128.
+(pdftex.def)             Requested size: 77.38397pt x 71.13188pt.
+<Images/twig_logo.jpeg, id=67, 301.125pt x 168.63pt>
+File: Images/twig_logo.jpeg Graphic file (type jpg)
+<use Images/twig_logo.jpeg>
+Package pdftex.def Info: Images/twig_logo.jpeg  used on input line 134.
+(pdftex.def)             Requested size: 127.023pt x 71.13188pt.
+<Images/bootsstrap_logo.jpeg, id=68, 252.945pt x 200.75pt>
+File: Images/bootsstrap_logo.jpeg Graphic file (type jpg)
+<use Images/bootsstrap_logo.jpeg>
+Package pdftex.def Info: Images/bootsstrap_logo.jpeg  used on input line 140.
+(pdftex.def)             Requested size: 89.6282pt x 71.13188pt.
+ [8 <./Images/github_logo.png> <./Images/php_logo.png> <./Images/twig_logo.jpeg> <./Images/bootsstrap_logo.jpeg>]
+<Images/doctrine_logo.png, id=73, 231.86626pt x 148.555pt>
+File: Images/doctrine_logo.png Graphic file (type png)
+<use Images/doctrine_logo.png>
+Package pdftex.def Info: Images/doctrine_logo.png  used on input line 146.
+(pdftex.def)             Requested size: 111.02917pt x 71.13188pt.
+ [9 <./Images/doctrine_logo.png>]
+Overfull \hbox (3.10689pt too wide) in paragraph at lines 186--187
+[]\T1/ppl/b/n/10.95 Amélioration conti-nue : \T1/ppl/m/n/10.95 Scrum fa-vo-rise une culture de ré-flexion et d'ap-pren-tis-sage. Après
  []
 
-<Images/gere ma.png, id=82, 680.5425pt x 190.7125pt>
+<Images/usecase.png, id=78, 351.3125pt x 407.5225pt>
+File: Images/usecase.png Graphic file (type png)
+<use Images/usecase.png>
+Package pdftex.def Info: Images/usecase.png  used on input line 204.
+(pdftex.def)             Requested size: 227.62204pt x 264.04701pt.
+[10] [11 <./Images/usecase.png (PNG copy)>]) (./chap3.tex [12]
+Chapitre 3.
+<Images/gerer magasin .png, id=89, 545.03625pt x 188.705pt>
+File: Images/gerer magasin .png Graphic file (type png)
+<use Images/gerer magasin .png>
+Package pdftex.def Info: Images/gerer magasin .png  used on input line 45.
+(pdftex.def)             Requested size: 250.38562pt x 86.69017pt.
+[13
+
+ <./Images/gerer magasin .png (PNG copy)>]
+<Images/gerer produit.png, id=93, 534.99875pt x 184.69pt>
+File: Images/gerer produit.png Graphic file (type png)
+<use Images/gerer produit.png>
+Package pdftex.def Info: Images/gerer produit.png  used on input line 87.
+(pdftex.def)             Requested size: 204.85844pt x 70.72118pt.
+<Images/gerer categorie .png, id=94, 643.40375pt x 192.72pt>
+File: Images/gerer categorie .png Graphic file (type png)
+<use Images/gerer categorie .png>
+Package pdftex.def Info: Images/gerer categorie .png  used on input line 129.
+(pdftex.def)             Requested size: 204.85844pt x 61.35994pt.
+ [14 <./Images/gerer produit.png (PNG copy)>]
+<Images/gere ma.png, id=98, 680.5425pt x 190.7125pt>
 File: Images/gere ma.png Graphic file (type png)
 <use Images/gere ma.png>
 Package pdftex.def Info: Images/gere ma.png  used on input line 175.
 (pdftex.def)             Requested size: 364.19664pt x 102.06071pt.
-[13 <./Images/gerer categorie .png (PNG copy)> <./Images/gere ma.png (PNG copy)>]
-<Images/gere_magasin_sequence.png, id=87, 849.1725pt x 627.34375pt>
+ [15 <./Images/gerer categorie .png (PNG copy)> <./Images/gere ma.png (PNG copy)>]
+<Images/gere_magasin_sequence.png, id=102, 849.1725pt x 627.34375pt>
 File: Images/gere_magasin_sequence.png Graphic file (type png)
 <use Images/gere_magasin_sequence.png>
 Package pdftex.def Info: Images/gere_magasin_sequence.png  used on input line 185.
 (pdftex.def)             Requested size: 409.71689pt x 302.69145pt.
-<Images/d.class_gerer_produit.png, id=88, 1177.39874pt x 348.30125pt>
+<Images/d.class_gerer_produit.png, id=103, 1177.39874pt x 348.30125pt>
 File: Images/d.class_gerer_produit.png Graphic file (type png)
 <use Images/d.class_gerer_produit.png>
 Package pdftex.def Info: Images/d.class_gerer_produit.png  used on input line 197.
 (pdftex.def)             Requested size: 364.19664pt x 107.73842pt.
-<Images/d.sequence_gerer_produit.png, id=89, 1378.14874pt x 480.79625pt>
+<Images/d.sequence_gerer_produit.png, id=104, 1378.14874pt x 480.79625pt>
 File: Images/d.sequence_gerer_produit.png Graphic file (type png)
 <use Images/d.sequence_gerer_produit.png>
 Package pdftex.def Info: Images/d.sequence_gerer_produit.png  used on input line 207.
 (pdftex.def)             Requested size: 409.71689pt x 142.93411pt.
- [14 <./Images/gere_magasin_sequence.png (PNG copy)> <./Images/d.class_gerer_produit.png (PNG copy)>]
-<Images/gerer_categ_class.png, id=93, 758.835pt x 214.8025pt>
+ [16 <./Images/gere_magasin_sequence.png (PNG copy)> <./Images/d.class_gerer_produit.png (PNG copy)>]
+<Images/gerer_categ_class.png, id=108, 758.835pt x 214.8025pt>
 File: Images/gerer_categ_class.png Graphic file (type png)
 <use Images/gerer_categ_class.png>
 Package pdftex.def Info: Images/gerer_categ_class.png  used on input line 219.
 (pdftex.def)             Requested size: 364.19664pt x 103.0942pt.
-<Images/gere_cat_sequence.png, id=94, 930.47626pt x 627.34375pt>
+<Images/gere_cat_sequence.png, id=109, 930.47626pt x 627.34375pt>
 File: Images/gere_cat_sequence.png Graphic file (type png)
 <use Images/gere_cat_sequence.png>
 Package pdftex.def Info: Images/gere_cat_sequence.png  used on input line 229.
 (pdftex.def)             Requested size: 409.71689pt x 276.23312pt.
- [15 <./Images/d.sequence_gerer_produit.png (PNG copy)> <./Images/gerer_categ_class.png (PNG copy)>]) (./chap4.tex [16 <./Images/gere_cat_sequence.png (PNG copy)>]
-Chapter 4.
-
-Underfull \hbox (badness 3724) in paragraph at lines 20--20
-[]\T1/ppl/m/n/10 En tant que Client, je peux con-sul-ter les pro-duits
- []
-
-<Images/consulter_produit_cas_d'utilisation.png, id=101, 898.35625pt x 281.05pt>
+ [17 <./Images/d.sequence_gerer_produit.png (PNG copy)> <./Images/gerer_categ_class.png (PNG copy)>]
+<implementaion/admin_dashboard1.png, id=113, 1842.885pt x 851.18pt>
+File: implementaion/admin_dashboard1.png Graphic file (type png)
+<use implementaion/admin_dashboard1.png>
+Package pdftex.def Info: implementaion/admin_dashboard1.png  used on input line 244.
+(pdftex.def)             Requested size: 523.52791pt x 241.79655pt.
+ [18 <./Images/gere_cat_sequence.png (PNG copy)>]
+<implementaion/admin_dashboard2.png, id=118, 1842.885pt x 902.37125pt>
+File: implementaion/admin_dashboard2.png Graphic file (type png)
+<use implementaion/admin_dashboard2.png>
+Package pdftex.def Info: implementaion/admin_dashboard2.png  used on input line 253.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion/store_dashboard.png, id=119, 1842.885pt x 902.37125pt>
+File: implementaion/store_dashboard.png Graphic file (type png)
+<use implementaion/store_dashboard.png>
+Package pdftex.def Info: implementaion/store_dashboard.png  used on input line 264.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [19 <./implementaion/admin_dashboard1.png> <./implementaion/admin_dashboard2.png>]
+<implementaion/create_store.png, id=125, 1842.885pt x 902.37125pt>
+File: implementaion/create_store.png Graphic file (type png)
+<use implementaion/create_store.png>
+Package pdftex.def Info: implementaion/create_store.png  used on input line 273.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion/edit_store.png, id=126, 1842.885pt x 902.37125pt>
+File: implementaion/edit_store.png Graphic file (type png)
+<use implementaion/edit_store.png>
+Package pdftex.def Info: implementaion/edit_store.png  used on input line 282.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [20 <./implementaion/store_dashboard.png> <./implementaion/create_store.png>]
+<implementaion/category_dashboard.png, id=132, 1842.885pt x 902.37125pt>
+File: implementaion/category_dashboard.png Graphic file (type png)
+<use implementaion/category_dashboard.png>
+Package pdftex.def Info: implementaion/category_dashboard.png  used on input line 293.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion/create_category.png, id=133, 1842.885pt x 902.37125pt>
+File: implementaion/create_category.png Graphic file (type png)
+<use implementaion/create_category.png>
+Package pdftex.def Info: implementaion/create_category.png  used on input line 302.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [21 <./implementaion/edit_store.png> <./implementaion/category_dashboard.png>]
+<implementaion/edit_category.png, id=139, 1842.885pt x 902.37125pt>
+File: implementaion/edit_category.png Graphic file (type png)
+<use implementaion/edit_category.png>
+Package pdftex.def Info: implementaion/edit_category.png  used on input line 311.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion/produc_dashboard_general.png, id=140, 1842.885pt x 902.37125pt>
+File: implementaion/produc_dashboard_general.png Graphic file (type png)
+<use implementaion/produc_dashboard_general.png>
+Package pdftex.def Info: implementaion/produc_dashboard_general.png  used on input line 322.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [22 <./implementaion/create_category.png> <./implementaion/edit_category.png>]
+<implementaion/createproduct.png, id=146, 1842.885pt x 902.37125pt>
+File: implementaion/createproduct.png Graphic file (type png)
+<use implementaion/createproduct.png>
+Package pdftex.def Info: implementaion/createproduct.png  used on input line 331.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion/edit_product.png, id=147, 1842.885pt x 902.37125pt>
+File: implementaion/edit_product.png Graphic file (type png)
+<use implementaion/edit_product.png>
+Package pdftex.def Info: implementaion/edit_product.png  used on input line 340.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [23 <./implementaion/produc_dashboard_general.png> <./implementaion/createproduct.png>]) (./chap4.tex [24 <./implementaion/edit_product.png>]
+Chapitre 4.
+<Images/consulter_produit_cas_d'utilisation.png, id=158, 898.35625pt x 281.05pt>
 File: Images/consulter_produit_cas_d'utilisation.png Graphic file (type png)
 <use Images/consulter_produit_cas_d'utilisation.png>
 Package pdftex.def Info: Images/consulter_produit_cas_d'utilisation.png  used on input line 46.
 (pdftex.def)             Requested size: 250.38562pt x 78.33322pt.
-[17
+[25
 
 ]
-Underfull \hbox (badness 2088) in paragraph at lines 70--71
-[]\T1/ppl/m/n/10 Le client peut con-sul-ter les pro-duits avec leurs dé-tails et
- []
-
-
-Underfull \hbox (badness 5316) in paragraph at lines 72--72
-[]\T1/ppl/b/n/10 Description du scé-
- []
-
-<Images/gere_panier_casd'utilisation.png, id=105, 548.0475pt x 261.97874pt>
+<Images/gere_panier_casd'utilisation.png, id=162, 548.0475pt x 261.97874pt>
 File: Images/gere_panier_casd'utilisation.png Graphic file (type png)
 <use Images/gere_panier_casd'utilisation.png>
 Package pdftex.def Info: Images/gere_panier_casd'utilisation.png  used on input line 89.
 (pdftex.def)             Requested size: 204.85844pt x 97.92598pt.
-
-Underfull \hbox (badness 5316) in paragraph at lines 115--115
-[]\T1/ppl/b/n/10 Description du scé-
- []
-
-[18 <./Images/consulter_produit_cas_d'utilisation.png (PNG copy)> <./Images/gere_panier_casd'utilisation.png (PNG copy)>]
-<Images/passer_commande_casd'utilisation.png, id=109, 591.20876pt x 202.7575pt>
+ [26 <./Images/consulter_produit_cas_d'utilisation.png (PNG copy)> <./Images/gere_panier_casd'utilisation.png (PNG copy)>]
+<Images/passer_commande_casd'utilisation.png, id=166, 591.20876pt x 202.7575pt>
 File: Images/passer_commande_casd'utilisation.png Graphic file (type png)
 <use Images/passer_commande_casd'utilisation.png>
 Package pdftex.def Info: Images/passer_commande_casd'utilisation.png  used on input line 132.
 (pdftex.def)             Requested size: 204.85844pt x 70.25461pt.
-
-Underfull \hbox (badness 5316) in paragraph at lines 159--159
-[]\T1/ppl/b/n/10 Description du scé-
+ [27 <./Images/passer_commande_casd'utilisation.png (PNG copy)>]
+Overfull \hbox (7.21866pt too wide) in paragraph at lines 177--178
+[]\T1/ppl/m/n/10.95 Le dia-gramme ci-dessous re-pré-sente le dia-gramme de classes lié au cas d'uti-li-sa-tion ^^S Consul-
  []
 
-[19 <./Images/passer_commande_casd'utilisation.png (PNG copy)>]
-<Images/product_class.png, id=114, 1128.215pt x 497.86pt>
+<Images/product_class.png, id=170, 1128.215pt x 497.86pt>
 File: Images/product_class.png Graphic file (type png)
 <use Images/product_class.png>
 Package pdftex.def Info: Images/product_class.png  used on input line 181.
 (pdftex.def)             Requested size: 364.19664pt x 160.71625pt.
-<Images/d.sequence_produit.png, id=115, 1551.7975pt x 1051.93pt>
+<Images/d.sequence_produit.png, id=171, 1551.7975pt x 1051.93pt>
 File: Images/d.sequence_produit.png Graphic file (type png)
 <use Images/d.sequence_produit.png>
 Package pdftex.def Info: Images/d.sequence_produit.png  used on input line 190.
 (pdftex.def)             Requested size: 455.24408pt x 308.59918pt.
-<Images/class_gere_panier.png, id=116, 895.345pt x 335.2525pt>
+<Images/class_gere_panier.png, id=172, 895.345pt x 335.2525pt>
 File: Images/class_gere_panier.png Graphic file (type png)
 <use Images/class_gere_panier.png>
 Package pdftex.def Info: Images/class_gere_panier.png  used on input line 202.
 (pdftex.def)             Requested size: 364.19664pt x 136.36992pt.
- [20 <./Images/product_class.png (PNG copy)> <./Images/d.sequence_produit.png (PNG copy)>]
-<Images/d.sequence_gerepanier.png, id=120, 1243.64626pt x 952.55875pt>
+[28 <./Images/product_class.png (PNG copy)> <./Images/d.sequence_produit.png (PNG copy)>]
+<Images/d.sequence_gerepanier.png, id=176, 1243.64626pt x 952.55875pt>
 File: Images/d.sequence_gerepanier.png Graphic file (type png)
 <use Images/d.sequence_gerepanier.png>
 Package pdftex.def Info: Images/d.sequence_gerepanier.png  used on input line 211.
 (pdftex.def)             Requested size: 455.24408pt x 348.69122pt.
-<Images/d.classe_passer_commande.png, id=121, 936.49875pt x 508.90125pt>
+<Images/d.classe_passer_commande.png, id=177, 936.49875pt x 508.90125pt>
 File: Images/d.classe_passer_commande.png Graphic file (type png)
 <use Images/d.classe_passer_commande.png>
 Package pdftex.def Info: Images/d.classe_passer_commande.png  used on input line 223.
 (pdftex.def)             Requested size: 364.19664pt x 197.91159pt.
- [21 <./Images/class_gere_panier.png (PNG copy)> <./Images/d.sequence_gerepanier.png (PNG copy)>]
-<Images/d.sequence_passer_commande.png, id=125, 1562.83875pt x 1111.15125pt>
+ [29 <./Images/class_gere_panier.png (PNG copy)> <./Images/d.sequence_gerepanier.png (PNG copy)>]
+<Images/d.sequence_passer_commande.png, id=181, 1562.83875pt x 1111.15125pt>
 File: Images/d.sequence_passer_commande.png Graphic file (type png)
 <use Images/d.sequence_passer_commande.png>
 Package pdftex.def Info: Images/d.sequence_passer_commande.png  used on input line 232.
 (pdftex.def)             Requested size: 455.24408pt x 323.66676pt.
- [22 <./Images/d.classe_passer_commande.png (PNG copy)>]) [23 <./Images/d.sequence_passer_commande.png (PNG copy)>] (./report.aux)
+ [30 <./Images/d.classe_passer_commande.png (PNG copy)>]
+<Images/d.class_global.png, id=186, 810.02625pt x 766.865pt>
+File: Images/d.class_global.png Graphic file (type png)
+<use Images/d.class_global.png>
+Package pdftex.def Info: Images/d.class_global.png  used on input line 248.
+(pdftex.def)             Requested size: 455.24408pt x 430.99777pt.
+ [31 <./Images/d.sequence_passer_commande.png (PNG copy)>]
+<implementaion_client/dashboard_client.png, id=190, 1842.885pt x 902.37125pt>
+File: implementaion_client/dashboard_client.png Graphic file (type png)
+<use implementaion_client/dashboard_client.png>
+Package pdftex.def Info: implementaion_client/dashboard_client.png  used on input line 263.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [32 <./Images/d.class_global.png (PNG copy)>]
+<implementaion_client/filtrage_produit.png, id=194, 1842.885pt x 902.37125pt>
+File: implementaion_client/filtrage_produit.png Graphic file (type png)
+<use implementaion_client/filtrage_produit.png>
+Package pdftex.def Info: implementaion_client/filtrage_produit.png  used on input line 274.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion_client/panier_vide.png, id=195, 1842.885pt x 902.37125pt>
+File: implementaion_client/panier_vide.png Graphic file (type png)
+<use implementaion_client/panier_vide.png>
+Package pdftex.def Info: implementaion_client/panier_vide.png  used on input line 285.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [33 <./implementaion_client/dashboard_client.png> <./implementaion_client/filtrage_produit.png>]
+<implementaion_client/panier_avec_produit.png, id=201, 1842.885pt x 902.37125pt>
+File: implementaion_client/panier_avec_produit.png Graphic file (type png)
+<use implementaion_client/panier_avec_produit.png>
+Package pdftex.def Info: implementaion_client/panier_avec_produit.png  used on input line 296.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+<implementaion_client/order_confirme1.png, id=202, 1842.885pt x 902.37125pt>
+File: implementaion_client/order_confirme1.png Graphic file (type png)
+<use implementaion_client/order_confirme1.png>
+Package pdftex.def Info: implementaion_client/order_confirme1.png  used on input line 307.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+ [34 <./implementaion_client/panier_vide.png> <./implementaion_client/panier_avec_produit.png>]
+<implementaion_client/order_comfirme2.png, id=208, 1842.885pt x 902.37125pt>
+File: implementaion_client/order_comfirme2.png Graphic file (type png)
+<use implementaion_client/order_comfirme2.png>
+Package pdftex.def Info: implementaion_client/order_comfirme2.png  used on input line 316.
+(pdftex.def)             Requested size: 523.52791pt x 256.33856pt.
+) [35 <./implementaion_client/order_confirme1.png> <./implementaion_client/order_comfirme2.png>] (./conclusion_general.tex [36] [37
+
+]) [38
+
+] (./report.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -616,18 +700,18 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 6685 strings out of 474222
- 110043 string characters out of 5748733
- 1936975 words of memory out of 5000000
- 28771 multiletter control sequences out of 15000+600000
- 586729 words of font info for 100 fonts, out of 8000000 for 9000
+ 6857 strings out of 474222
+ 116572 string characters out of 5748733
+ 1939975 words of memory out of 5000000
+ 28938 multiletter control sequences out of 15000+600000
+ 588979 words of font info for 102 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 79i,12n,93p,740b,547s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 79i,12n,93p,740b,529s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on report.pdf (29 pages, 1041131 bytes).
+Output written on report.pdf (45 pages, 2633952 bytes).
 PDF statistics:
- 152 PDF objects out of 1000 (max. 8388607)
- 79 compressed objects within 1 object stream
+ 247 PDF objects out of 1000 (max. 8388607)
+ 116 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
- 136 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 246 words of extra memory for PDF output out of 10000 (max. 10000000)
 
