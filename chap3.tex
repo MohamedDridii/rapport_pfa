@@ -42,7 +42,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer les maga
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.55\textwidth]{Images/gerer magasin .png}
+  \includegraphics[width=0.7\textwidth]{Images/gerer magasin .png}
   \caption{Diagramme de cas d'utilisation « Gérer les magasins »}
   \label{fig:manage_stores}
 \end{figure}
@@ -75,6 +75,10 @@ Le Tableau 3.2 présente le raffinement du cas d'utilisation « Gérer les magas
   - L'admin ajoute, modifie ou supprime un magasin. \newline
   - Le système sauvegarde les modifications et affiche une confirmation. \\
   \hline
+  \textbf{Exceptions} & 
+  - Données invalides ou incomplètes lors de l'ajout/modification \newline
+  - Impossible de supprimer un magasin contenant des produits \\
+  \hline
   \end{tabular}
 \end{table}
 
@@ -84,7 +88,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer les prod
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/gerer produit.png}
+  \includegraphics[width=0.7\textwidth]{Images/gerer produit.png}
   \caption{Diagramme de cas d'utilisation « Gérer les produits »}
   \label{fig:manage_products}
 \end{figure}
@@ -117,6 +121,11 @@ Le Tableau 3.3 présente le raffinement du cas d'utilisation « Gérer les produ
   - L'admin ajoute un nouveau produit à un magasin et à une catégorie, modifie les informations d'un produit ou supprime un produit. \newline
   - Le système sauvegarde les modifications et affiche une confirmation. \\
   \hline
+  \textbf{Exceptions} & 
+  - Données invalides (prix négatif, quantité incorrecte) \newline
+  - Image du produit trop volumineuse ou format non supporté \newline
+  - Impossible de supprimer un produit présent dans des commandes \\
+  \hline
   \end{tabular}
 \end{table}
 
@@ -126,7 +135,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer les cat�
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/gerer categorie .png}
+  \includegraphics[width=0.7\textwidth]{Images/gerer categorie .png}
   \caption{Diagramme de cas d'utilisation « Gérer les catégories des produits »}
   \label{fig:manage_categories}
 \end{figure}
@@ -158,6 +167,11 @@ Le Tableau 3.4 présente le raffinement du cas d'utilisation « Gérer les caté
   - Le système affiche la liste des catégories. \newline
   - L'admin ajoute une nouvelle catégorie, modifie les informations d'une catégorie ou supprime une catégorie. \newline
   - Le système sauvegarde les modifications et affiche une confirmation. \\
+  \hline
+  \textbf{Exceptions} & 
+  - Nom de catégorie déjà existant \newline
+  - Données invalides ou incomplètes \newline
+  - Impossible de supprimer une catégorie contenant des produits \\
   \hline
   \end{tabular}
 \end{table}
@@ -204,7 +218,7 @@ Le diagramme ci-dessous représente le diagramme de séquence pour le cas d'util
 \begin{figure}[H]
   \centering
   % TODO: Insérer le diagramme de séquence pour le cas d'utilisation Gérer les produits
-  \includegraphics[width=0.9\textwidth]{Images/d.sequence_gerer_produit.png}
+  \includegraphics[width=1\textwidth]{Images/d.sequence_gerer_produit.png}
   \caption{Diagramme de séquence pour le cas d'utilisation « Gérer les produits »}
   \label{fig:sequence_manage_products}
 \end{figure}

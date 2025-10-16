@@ -43,7 +43,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Consulter les p
 \begin{figure}[H]
   \centering
 
-  \includegraphics[width=0.55\textwidth]{Images/consulter_produit_cas_d'utilisation.png}
+  \includegraphics[width=0.7\textwidth]{Images/consulter_produit_cas_d'utilisation.png}
   \caption{Diagramme de cas d'utilisation « Consulter les produits »}
   \label{fig:browse_products}
 \end{figure}
@@ -77,6 +77,13 @@ Le Tableau 4.2 présente le raffinement du cas d'utilisation « Consulter les pr
   - Le client consulte les détails d'un produit spécifique. \newline
   - Le client peut ajouter le produit au panier avec la quantité souhaitée. \\
   \hline
+  \textbf{Exceptions} & 
+  
+  - Aucun produit disponible dans le catalogue \newline
+  - Produit en rupture de stock \newline
+  - Erreur lors du chargement des images des produits \newline
+  - Problème de filtrage ou de recherche \\
+  \hline
   \end{tabular}
 \end{table}
 
@@ -86,7 +93,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Gérer le panie
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/gere_panier_casd'utilisation.png}
+  \includegraphics[width=0.7\textwidth]{Images/gere_panier_casd'utilisation.png}
   \caption{Diagramme de cas d'utilisation « Gérer le panier »}
   \label{fig:manage_cart}
 \end{figure}
@@ -120,6 +127,13 @@ Le Tableau 4.3 présente le raffinement du cas d'utilisation « Gérer le panier
   - Le client peut vider complètement son panier. \newline
   - Le système met à jour le total et affiche les modifications. \\
   \hline
+  \textbf{Exceptions} & 
+  - Panier vide \newline
+  - Quantité demandée supérieure au stock disponible \newline
+  - Erreur lors de la mise à jour du panier \newline
+  - Produit supprimé du catalogue entre temps \newline
+  - Session expirée \\
+  \hline
   \end{tabular}
 \end{table}
 
@@ -129,7 +143,7 @@ Ci-dessous, nous illustrons le diagramme de cas d'utilisation « Passer commande
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.45\textwidth]{Images/passer_commande_casd'utilisation.png}
+  \includegraphics[width=0.7\textwidth]{Images/passer_commande_casd'utilisation.png}
   \caption{Diagramme de cas d'utilisation « Passer commande »}
   \label{fig:place_order}
 \end{figure}
@@ -164,6 +178,13 @@ Le Tableau 4.4 présente le raffinement du cas d'utilisation « Passer commande 
   - Le système enregistre la commande et réduit les stocks. \newline
   - Le système génère une facture PDF. \newline
   - Le système affiche une confirmation avec le numéro de commande. \\
+  \hline
+  \textbf{Exceptions} & 
+  - Panier vide \newline
+  - Stock insuffisant dans le magasin sélectionné \newline
+  - Erreur lors de la génération de la facture PDF \newline
+  - Échec de l'enregistrement de la commande \newline
+  - Erreur lors de la mise à jour des stocks \\
   \hline
   \end{tabular}
 \end{table}
